@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "43 * * * *"
   workflow_dispatch:
+    inputs:
+      notification_test:
+        description: Send and close a labeled notification test
+        type: boolean
+        default: false
 permissions:
   issues: write
 concurrency: tegan-homepage-watch
@@ -15,18 +20,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          DRILL: ${{ inputs.notification_test }}
           OWNER: ${{ github.repository_owner }}
         shell: bash
         run: |
           set -eu
           title="Homepage TikTok refresh is stale"
-          issue=$(gh issue list --state open --json number,title,author --jq '.[] | select(.title=="Homepage TikTok refresh is stale" and .author.login=="app/github-actions") | .number' | head -1)
+          if [[ "$DRILL" == "true" ]]; then title="Homepage refresh notification test"; fi
+          issue=$(gh api --paginate "repos/$GH_REPO/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" | jq -sr --arg title "$title" 'add | map(select(.title==$title)) | first | .number // empty')
           stamp=$(curl -fsS --retry 2 --max-time 15 "https://brianandtegan.com/last-refresh.txt?check=$(date +%s)" || true)
           epoch=$(date -d "$stamp" +%s 2>/dev/null || echo 0)
           age=$(( $(date +%s) - epoch ))
-          if [[ "$stamp" != 20??-??-??T* || "$age" -lt -300 || "$age" -gt 45000 ]]; then
+          if [[ "$DRILL" == "true" || "$stamp" != 20??-??-??T* || "$age" -lt -300 || "$age" -gt 45000 ]]; then
             if [[ -z "$issue" ]]; then
-              gh issue create --title "$title" --assignee "$OWNER" --body "The public website has no successful refresh within 12 hours and 30 minutes. Check the tegan-site timer and journal on glance-services, then check the latest Pages deployment."
+              body="The published homepage refresh is overdue. Check the publisher and the latest website deployment."
+              if [[ "$DRILL" == "true" ]]; then body="Requested delivery test of the homepage refresh alert. No outage was detected."; fi
+              issue=$(gh issue create --title "$title" --assignee "$OWNER" --body "$body")
+            fi
+            if [[ "$DRILL" == "true" ]]; then
+              gh issue close "$issue" --comment "Notification test completed."
+              exit 0
             fi
             exit 1
           fi
