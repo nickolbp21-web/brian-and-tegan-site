@@ -1,0 +1,34 @@
+name: Watch homepage refresh
+on:
+  schedule:
+    - cron: "43 * * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+concurrency: tegan-homepage-watch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the published refresh timestamp
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+        shell: bash
+        run: |
+          set -eu
+          title="Homepage TikTok refresh is stale"
+          issue=$(gh issue list --state open --json number,title,author --jq '.[] | select(.title=="Homepage TikTok refresh is stale" and .author.login=="app/github-actions") | .number' | head -1)
+          stamp=$(curl -fsS --retry 2 --max-time 15 "https://brianandtegan.com/last-refresh.txt?check=$(date +%s)" || true)
+          epoch=$(date -d "$stamp" +%s 2>/dev/null || echo 0)
+          age=$(( $(date +%s) - epoch ))
+          if [[ "$stamp" != 20??-??-??T* || "$age" -lt -300 || "$age" -gt 45000 ]]; then
+            if [[ -z "$issue" ]]; then
+              gh issue create --title "$title" --assignee "$OWNER" --body "The public website has no successful refresh within 12 hours and 30 minutes. Check the tegan-site timer and journal on glance-services, then check the latest Pages deployment."
+            fi
+            exit 1
+          fi
+          if [[ -n "$issue" ]]; then gh issue close "$issue" --comment "The public homepage refresh is current again."; fi
+          echo "Last successful refresh was $age seconds ago."
