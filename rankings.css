@@ -1,0 +1,19 @@
+/* Separate platform charts. The TikTok player, theme and channel buttons are unchanged. */
+.platform-ranking{--rank-accent:#79beff;--rank-border:#416b94;padding:clamp(2.25rem,5vw,4.4rem) max(5vw,calc((100vw - var(--max))/2));border-top:1px solid var(--edge)}
+.ranking--instagram{--rank-accent:#d5bbff;--rank-border:#77599a;background:linear-gradient(120deg,#17192d,var(--base) 68%)}
+.ranking--youtube{--rank-accent:#ffc2ca;--rank-border:#9d5364;background:linear-gradient(120deg,#211824,var(--base) 68%)}
+.ranking--facebook{--rank-accent:#a9d6ff;--rank-border:#426d9a;background:linear-gradient(120deg,#11253c,var(--base) 68%)}
+.rank-heading .kicker{color:var(--rank-accent);margin-bottom:.4rem}
+.rank-heading>p{color:var(--soft);line-height:1.5}
+.platform-ranking article{display:flex;flex-direction:column;gap:.7rem;border-color:var(--rank-border);min-width:0}
+.platform-ranking h3{margin:0;min-height:2.35em}
+.rank-meta{display:flex;align-items:center;justify-content:space-between;color:var(--rank-accent);gap:.6rem;font-size:.82rem;font-weight:750;font-variant-numeric:tabular-nums}
+.rank-meta span:first-child{padding:.18rem .48rem;border:1px solid var(--rank-border);border-radius:.44rem}
+.rank-media{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;max-height:31rem;border-radius:.65rem;background:#040a12;border:0;overflow:hidden;margin-inline:auto}
+.rank-poster img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.rank-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:#071222e8;color:#fff;border:1px solid #fff9;padding-left:.13rem}
+.rank-poster:hover .rank-play{background:#0e2038;border-color:var(--rank-accent)}
+.rank-button{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;min-height:44px;padding:.55rem .75rem;background:#101b2c;border:1px solid var(--rank-border);border-radius:.6rem;color:#fff;text-decoration:none;line-height:1.2}
+.rank-button span{color:var(--rank-accent)}.rank-button:hover{color:var(--rank-accent);border-color:var(--rank-accent)}
+.platform-ranking a:focus-visible{outline:3px solid var(--rank-accent);outline-offset:3px}
+@media(max-width:680px){.platform-ranking h3{min-height:0}.rank-heading>p{margin-top:.6rem}.rank-media{max-height:26rem}}
