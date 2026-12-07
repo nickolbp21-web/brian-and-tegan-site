@@ -1,0 +1,15 @@
+/* Channel buttons. The rest of the site keeps its blue palette. */
+#follow .social{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+#follow .social-link{--tile:#13263d;--rim:#426079;--mark:#0b508d;--spark:#b2d8ff;display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;align-items:center;gap:.68rem;min-height:3.6rem;padding:.45rem .65rem;color:#fff;background:var(--tile);border:1px solid var(--rim);border-radius:.75rem;font-weight:750;text-decoration:none;transition:background-color .15s,border-color .15s}
+#follow .social-link:hover{border-color:var(--spark);background:#1b314c}
+#follow .social-link:focus-visible{outline:3px solid #b2ddff;outline-offset:3px}
+#follow .social-icon{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:.55rem;background:var(--mark);color:#fff}
+#follow .social-arrow{font-size:1rem;color:var(--spark);justify-self:end}
+#follow .social-link--tiktok{--tile:#10191f;--rim:#367177;--mark:#101010;--spark:#66e6e0}
+#follow .social-link--tiktok .social-icon{color:#66e6e0;border:1px solid #367177}
+#follow .social-link--instagram{--tile:#221b34;--rim:#765289;--mark:linear-gradient(145deg,#5943ca,#8f2d83 58%,#b64b25);--spark:#e5b8ff}
+#follow .social-link--youtube{--tile:#2c1721;--rim:#92526a;--mark:#c90022;--spark:#ffa9b7}
+#follow .social-link--facebook{--tile:#132941;--rim:#3f6d9f;--mark:#0866ff;--spark:#9fc9ff}
+@media(max-width:900px){#follow .social{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:365px){#follow .social{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){#follow .social-link{transition:none}}
