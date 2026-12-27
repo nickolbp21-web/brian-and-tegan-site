@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103e39">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Free cat sitting report card &amp; visit update generator | Brian &amp; Tegan</title>
+<meta name="description" content="Write a cat sitting update for one or two cats. Keep sightings and meals separate, include a shared bowl or a hiding spot and copy a message for the owner. Free, no login.">
+<link rel="canonical" href="https://brianandtegan.com/tools/cat-visit/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/cat-visit/">
+<meta property="og:title" content="Two cats. One shared bowl. What goes in the visit note?">
+<meta property="og:description" content="Make a cat sitter report for one or two cats, including shy ones. Free to use, with no account.">
+<meta property="og:image" content="https://brianandtegan.com/tools/cat-visit/card.png">
+<meta property="og:image:alt" content="A black and white cat at a bowl, a gray cat peeking out under a chair and an invitation to write a cat visit note.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="stylesheet" href="cat.css">
+<script defer src="visit.js"></script>
+</head>
+<body>
+<a href="#editor" class="skip">Skip to the report writer</a>
+<header>
+  <a href="/" class="brand"><svg viewBox="0 0 34 28" width="29" height="25" aria-hidden="true"><path fill="#2045f3" d="M1 21V2l10 7h12l10-7v19l-5 6H6z"/><g fill="#fff"><circle cx="11" cy="17" r="1.5"/><circle cx="23" cy="17" r="1.5"/></g></svg>Brian &amp; Tegan</a>
+  <nav aria-label="More tools"><a href="#editions">Sitter tools</a><a href="/#workshop">Shop ↗</a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="page">
+<div>
+  <span class="eyebrow">Free tool &nbsp; / &nbsp; No sign-up</span>
+  <h1 id="page">Cat sitting report card</h1>
+  <p>Pip ate. Rue hid. They share a bowl. Give each cat a line of their own, then copy one message for the owner.</p>
+  <div class="actions"><a class="primary" href="#editor">Write a visit note ↓</a><button id="sample" class="plain" hidden>See Pip &amp; Rue’s example</button></div>
+</div>
+<img src="cats.svg" width="1040" height="490" alt="Pip at the bowl and Rue under the armchair.">
+</section>
+<noscript><p>Turn on JavaScript to build a message, or use the example below as a template.</p></noscript>
+<section id="editor" aria-label="Cat visit note builder" hidden>
+<div class="edit">
+  <div class="bar"><h2>What did you see?</h2><button id="clear" class="plain">Clear visit</button></div>
+  <p class="hint">Choose only what you observed. Leave optional fields blank. Use cat names only and keep keys, phone numbers and addresses out.</p>
+  <p class="sample" id="sampleNotice" hidden>Fictional sample. <button id="real" class="plain">Start your own note</button></p>
+  <div class="inputs">
+    <label>Visit date<input id="day" type="date" min="2000-01-01" max="2099-12-31"></label>
+    <label>Time of day<select id="period"><option value="">Skip time</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Night</option></select></label>
+  </div>
+  <div id="cats"></div>
+  <template id="one">
+    <fieldset>
+      <legend>Cat 1</legend>
+      <div class="inputs">
+        <label>Name<input data-entry="name" maxlength="34" placeholder="Pip" autocomplete="off"></label>
+        <label>Sighting<select data-entry="seen"><option value="">Choose one</option><option value="here">Seen</option><option value="brief">Seen briefly</option><option value="sound">Heard only</option><option value="out">Not seen</option></select></label>
+      </div>
+      <label>Meal <span>optional</span><select data-entry="meal"><option value="">Skip food</option><option value="ate">Saw this cat eat</option><option value="served">Served, intake unknown</option><option value="shared">Shared bowl, intake unknown</option><option value="none">No meal scheduled</option></select></label>
+      <label>One detail <span>optional</span><textarea data-entry="detail" rows="2" maxlength="160" autocomplete="off" placeholder="The green mouse went under the fridge again."></textarea></label>
+      <label class="next" hidden>What did you check or agree to do next?<textarea data-entry="next" maxlength="220" rows="2" autocomplete="off" placeholder="I checked the usual spots. Where else should I look?"></textarea></label>
+    </fieldset>
+  </template>
+  <button class="secondary" id="toggle">Add a second cat</button>
+  <label class="shared">Shared tasks or a question <span>optional</span><textarea id="tasks" maxlength="280" rows="2" autocomplete="off" placeholder="I rinsed the water bowls and scooped the hall box."></textarea></label>
+</div>
+<div class="proof" id="proof">
+  <div class="bar"><h2>Owner’s message</h2><span id="state" class="eyebrow">Draft</span></div>
+  <div id="note" aria-label="Your message" role="region"></div>
+  <button id="fresh" class="plain" hidden>Write your own note ↑</button>
+  <ul id="issues" aria-live="polite"></ul>
+  <div class="actions"><button class="primary" id="copy" disabled>Copy message</button><button class="secondary" id="print" disabled>Print / PDF</button></div>
+  <p id="status" role="status"></p>
+  <textarea id="fallback" aria-label="Select and copy the message" rows="5" hidden readonly></textarea>
+  <p class="hint">Check your message and recipient. This page sends nothing for you. It has no file storage. Copy the message before you close the page.</p>
+  <div class="nudge"><strong>Writing updates for repeat clients?</strong> <a href="#editions">Compare the offline editions ↓</a></div>
+</div>
+</section>
+<section id="editions" aria-labelledby="paid-title">
+  <span class="eyebrow">For solo sitters</span>
+  <h2 id="paid-title">Keep the names for next time.</h2>
+  <p>The free writer is yours to use as often as you like. If you need saved visits, choose one of these downloads. The $29 edition includes the $19 one.</p>
+  <div class="choices">
+    <article>
+      <h3>Cat Visit Notes <strong>$19</strong></h3>
+      <p>For reports after a drop-in. Save an editable visit for up to six cats. Start the next one with names and markings in place. Keep your own reminder out of the owner’s copy.</p>
+      <a href="https://brianandtegan-shop.fourthwall.com/products/cat-visit-notes-offline-reports-for-multi-cat-sitters?utm_source=brianandtegan&amp;utm_medium=tool&amp;utm_campaign=cat_visit&amp;utm_content=notes">See Cat Visit Notes on Fourthwall ↗</a>
+    </article>
+    <article>
+      <h3>Sitter Desk <strong>$29</strong></h3>
+      <p>For repeat clients. Add reusable handoffs and a booking log. Enter two visits a day for a week in one go. Check for overlaps and see paid and outstanding fees separately.</p>
+      <a href="https://brianandtegan-shop.fourthwall.com/products/sitter-desk-cat-visit-reports-care-plans-and-bookings?utm_source=brianandtegan&amp;utm_medium=tool&amp;utm_campaign=cat_visit&amp;utm_content=desk">See Sitter Desk on Fourthwall ↗</a>
+    </article>
+  </div>
+  <p class="hint">Both are one-time USD purchases through Fourthwall. Download the ZIP by email and extract it. Tested in current Windows desktop Chrome, Brave and Edge. Save files manually and privately. No automatic messages, cloud sync or subscription.</p>
+  <p class="owner"><strong>Leaving instructions for your sitter?</strong> <a href="https://brianandtegan-shop.fourthwall.com/products/pet-sitter-handoff-and-visit-log-fillable-pdfs?utm_source=brianandtegan&amp;utm_medium=tool&amp;utm_campaign=cat_visit&amp;utm_content=handoff">See the $7 fillable handoff PDFs ↗</a></p>
+</section>
+<section class="answers" aria-labelledby="guide">
+  <div><span class="eyebrow">An example to borrow</span><h2 id="guide">What to write when one cat hides</h2></div>
+  <div><blockquote>“Pip came into the kitchen. I saw him eat. I heard a chirp behind the chair, but I couldn’t see Rue. The food bowl is shared, so I can’t tell how much Rue ate. I checked the spots we talked about. Is there somewhere else you’d like me to look?”</blockquote>
+  <p>In a multi-cat home, an empty bowl tells you something about the bowl. It may tell you very little about the cat behind the chair.</p>
+  <p>If you don’t know which cat made the noise, choose “Not seen” and describe the sound separately. For anything time-sensitive, use the owner’s contact and emergency plan directly.</p>
+  <h3>Can I send this as a PDF?</h3><p>Choose Print / PDF and then Save as PDF if your browser offers it. Check the preview first. Only your report goes into the printable area.</p></div>
+</section>
+</main>
+<footer><a href="/">Brian &amp; Tegan</a><span>Made with AI assistance. Entered notes stay in this page.</span><a href="/#workshop">More tools ↗</a></footer>
+<div id="paper"></div>
+</body>
+</html>
