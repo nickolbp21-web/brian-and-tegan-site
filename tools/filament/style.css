@@ -60,3 +60,4 @@ footer{padding:1.45rem 0;border-top:1px solid var(--line);flex-wrap:wrap;font-si
   input[type=number]{background:white;border:none;padding:.14rem;font-size:10pt}.pair,fieldset,dl,#alternates{margin:.65rem 0}
   .goal label{border:0!important;padding:0}#explain{min-height:0}
 }
+aside a.case{display:inline;background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:0;font-size:inherit;line-height:inherit;margin:0}
