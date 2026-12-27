@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Free homelab backup and restore exercise | The missing card reader</title>
+<meta name="description" content="Open three practice backups in your browser. See how a working site can hide a missing or stale record. Free files and a six-page homelab book sample. No login.">
+<link rel="canonical" href="https://brianandtegan.com/tools/homelab/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/homelab/">
+<meta property="og:title" content="All three backups open. Which one would you keep?">
+<meta property="og:description" content="Track a missing card reader through three copies of a camera catalogue. Try a restore exercise in your browser or keep the files for later.">
+<meta property="og:image" content="https://brianandtegan.com/tools/homelab/book.png">
+<meta property="og:image:alt" content="The cover of A Homelab You Can Rebuild. Two small computers sit on a wooden shelf.">
+<link rel="stylesheet" href="shelf.css">
+<script defer src="shelf.js"></script>
+</head>
+<body>
+<header><a href="/#workshop">← Workshop</a><nav aria-label="On this page"><a href="#files">Free files</a><a href="#book">Book &amp; planner</a></nav></header>
+<main>
+<div class="title">
+<p class="flag">Homelab / A practice restore</p>
+<h1>All three backups open.<br>Which one would you keep?</h1>
+<p class="lead">Somebody borrowed the spare card reader. The paper slip at the desk says <strong>42, map room.</strong> Find the backup with the catalogue and a matching record.</p>
+</div>
+<noscript><p>Use the free practice files below to do the exercise without JavaScript.</p></noscript>
+<section id="bench" hidden aria-label="Inspect three practice backups">
+<div class="shelf">
+  <h2>Open a backup</h2>
+  <div class="buttons" role="group" aria-label="Choose a practice backup">
+    <button type="button" data-copy="A" aria-pressed="true">A<span>1 file</span></button>
+    <button type="button" data-copy="B" aria-pressed="false">B<span>2 files</span></button>
+    <button type="button" data-copy="C" aria-pressed="false">C<span>2 files</span></button>
+  </div>
+  <div class="files" aria-live="polite">
+    <h3 id="folder">Backup A</h3>
+    <p><code>site/index.html</code><span>1,859 bytes</span></p>
+    <p id="record"><code>records/loan.txt</code><span id="weight">Missing</span></p>
+  </div>
+  <p class="micro">Each copy opens the same front page. Check the slip beside it.</p>
+</div>
+<div class="compare">
+  <div class="page">
+    <p class="fig">Camera shelf <span>Catalogue</span></p>
+    <table>
+      <thead><tr><th scope="col">No.</th><th scope="col">Item</th><th scope="col">Usual place</th></tr></thead>
+      <tbody><tr><td>04</td><td>Short tripod</td><td>Wall hook</td></tr>
+      <tr><td>05</td><td>Spare card reader</td><td>Top drawer</td></tr></tbody>
+    </table>
+  </div>
+  <div class="slip" aria-live="polite" aria-atomic="true"><h3 id="slipno"></h3><p id="place"></p></div>
+  <button type="button" id="choose">Check A against the desk slip</button>
+  <div id="result" role="status" aria-atomic="true"></div>
+</div>
+</section>
+<section id="files">
+  <div>
+    <h2>Try the actual files.</h2>
+    <p>Extract the outer ZIP, then unpack A, B and C into three separate, empty folders. Open each <code>site/index.html</code> and look for the loan slip next to the site folder. You can check your answer inside the ZIP.</p>
+    <p><a href="camera-shelf.zip" download>Get the practice files</a> <small>ZIP · 5 KB</small></p>
+    <p><a href="sample.pdf">Read six pages of the book</a> <small>PDF · 3.3 MB</small></p>
+  </div>
+  <aside>
+    <h2>Take it to your own lab.</h2>
+    <p>Pick a record you can verify somewhere else. Write down what you expect to see. Restore a copy in a separate test location, open it with the application and compare that record.</p>
+    <p>Keep the originals. One matching record tells you about that record alone. Repeat the test for other data, settings and permissions that matter.</p>
+  </aside>
+</section>
+<section id="drill" hidden>
+  <p class="flag">A second exercise / At home</p>
+  <h2>Where did you put the link to the spare album?</h2>
+  <p>Suppose the photo server goes down. A second copy of the photos is safe on the internet. Try changing the household plan below. Nothing here connects to your devices.</p>
+  <fieldset><legend>What can the household still use?</legend>
+    <label><input type="checkbox" id="server"> The server with the instructions</label>
+    <label><input type="checkbox" id="data" checked> A phone with an internet connection</label>
+    <label><input type="checkbox" id="paper"> A printed copy of the web address</label>
+  </fieldset>
+  <p id="route" role="status" aria-atomic="true"></p>
+</section>
+<section id="book">
+  <a href="sample.pdf" aria-label="Open the book sample"><img src="book.png" alt="A Homelab You Can Rebuild, first edition" loading="lazy" width="1350" height="1800"></a>
+  <div>
+    <p class="flag">The full book</p>
+    <h2>A Homelab You Can Rebuild</h2>
+    <p>Start with a spare PC. Choose Ubuntu Server or a Proxmox guest, host a page, follow the data behind a Docker container and bring a copy back. See why a running app missed its backup and why a stopped guest held up maintenance.</p>
+    <p>The 68-page PDF comes with a browser edition, 18 separate quick starts, six worksheets and the practice files.</p>
+    <a class="buy" href="https://brianandtegan-shop.fourthwall.com/products/a-homelab-you-can-rebuild-68-page-guide-and-18-quick-starts?utm_source=brianandtegan&amp;utm_medium=website&amp;utm_campaign=restore">Get the book for $19 ↗</a>
+    <h3>Want to try your own outage?</h3>
+    <p>Home Outage Rehearsal lets you list household routines, try failures on screen and print a handoff. It includes the whole book, a practice workbook and an offline app for desktop Brave, Chrome or Edge on Windows.</p>
+    <a class="buy dark" href="https://brianandtegan-shop.fourthwall.com/products/home-outage-rehearsal-offline-homelab-planner?utm_source=brianandtegan&amp;utm_medium=website&amp;utm_campaign=restore">Get the planner and book for $39 ↗</a>
+    <p class="micro"><strong>Buy one edition only.</strong> One-time prices in USD. Fourthwall emails your download after purchase. One household per copy.</p>
+  </div>
+</section>
+</main>
+<footer><a href="/#workshop">More free tools</a><span>Fictional data. No account or uploads.</span></footer>
+</body></html>

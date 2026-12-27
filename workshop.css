@@ -3,7 +3,16 @@
 .free-tools strong{font:720 .88rem/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.06em}
 .free-tools a{color:#1939b5;font-weight:690}.free-tools span{color:#6a789e}
 .sitter-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin-bottom:2rem;color:#173f3c}
-.cat-spot{display:flex;align-items:center;justify-content:space-between;background:#ffe6c9;padding:2rem clamp(1.25rem,2vw,2.2rem);gap:.6rem;container-type:inline-size}
+.cat-spot{display:flex;align-items:center;justify-content:space-between;background:#f2eee5;padding:1.75rem;gap:.9rem;container-type:inline-size}
+.restore-sample{display:grid;grid-template-columns:minmax(9rem,16.25rem) minmax(0,1fr);align-items:center;gap:clamp(1.2rem,5vw,4.5rem);padding:clamp(1.2rem,3.35vw,3rem);margin:1.6rem 0 2.4rem;color:#242c29;background:#eeece5}
+.restore-sample img{width:100%;height:auto;display:block;outline:1px solid #cbc8bd}
+.restore-sample h3{margin:0;font:400 clamp(1.9rem,3.45vw,3.2rem)/1.06 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}
+#workshop .restore-sample p{margin:.82rem 0 0;max-width:55ch;color:#2e3a33;font-size:1.03rem;line-height:1.5}
+#workshop .restore-sample p a{font-weight:700;color:#174634;text-decoration:underline;text-underline-offset:.21em}
+#workshop .try-restore{display:inline-block;color:white;background:#183f33;padding:.8rem 1.12rem;margin:1.17rem 0 .55rem;text-decoration:none;font-weight:680}
+#workshop .try-restore:hover{text-decoration:underline;background:#215d48}
+@media(max-width:48rem){.restore-sample{display:block;max-width:35rem;margin:1.25rem auto 1.95rem}.restore-art{width:9rem;display:block;margin-bottom:1.6rem}.free-tools{gap:.25rem 1.1rem}.free-tools span{display:none}.free-tools strong{width:100%}.free-tools a{padding-block:.35rem}}
+@media(max-width:27rem){.free-tools a{display:block;width:100%}.restore-sample h3{font-size:1.8rem}}
 .cat-spot h3{font:700 clamp(1.7rem,7.4cqw,2.55rem)/1.02 Georgia,serif;letter-spacing:-.048em;margin:.63rem 0 0}
 .cat-spot img{width:54%;height:auto}
 .sitter-choices{display:flex;align-items:start;flex-direction:column;justify-content:center;background:#e3eee7;padding:1.5rem clamp(1.25rem,2vw,2.2rem)}
