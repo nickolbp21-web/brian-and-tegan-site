@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free 3D bag tag maker | Initials and jersey number to STL</title>
+<meta name="description" content="Make a printable bag tag with 1–3 initials and an optional number. Check the 3D preview and download a free STL for personal use. No account or upload.">
+<link rel="canonical" href="https://brianandtegan.com/tools/initials/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Print a bag tag with your initials and jersey number">
+<meta property="og:description" content="Preview your tag and save an STL for personal use. Free and private in your browser.">
+<meta property="og:url" content="https://brianandtegan.com/tools/initials/">
+<meta property="og:image" content="https://brianandtegan.com/tools/initials/example.jpg">
+<meta property="og:image:alt" content="A preview of three initials and the number 07 on a 3D bag tag">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f7f3">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'">
+<link rel="stylesheet" href="maker.css">
+<script defer src="tiles.js"></script>
+<script defer src="single-tag.js"></script>
+<script defer src="viewer.js"></script>
+<script defer src="maker.js"></script>
+</head>
+<body>
+<header>
+  <a class="name" href="/shop/roster-tags/">Roster Tags</a>
+  <nav aria-label="Workshop"><a href="/tools/filament/">Batch planner</a><a href="/shop/">Shop</a></nav>
+</header>
+<main>
+  <div class="above">
+    <div><p class="overline">Personal use &nbsp; / &nbsp; Free STL</p>
+      <h1>Make a bag tag.</h1>
+    </div>
+    <p class="size">22 mm high &nbsp;·&nbsp; 6.3 mm hole</p>
+  </div>
+  <noscript><p>Turn on JavaScript to design a tag or <a href="/shop/roster-tags/#sample">download a finished example</a>.</p></noscript>
+  <div id="studio" hidden>
+    <section class="press" aria-labelledby="stamp">
+      <h2 id="stamp">Your lettering</h2>
+      <div class="fields">
+        <div>
+          <label for="initials">Initials</label>
+          <input type="text" id="initials" autocomplete="off" autocapitalize="characters" spellcheck="false" value="ARC" aria-describedby="ih problem">
+          <small id="ih">1–3 letters, A–Z</small>
+        </div>
+        <div>
+          <label for="jersey">Number</label>
+          <input type="text" id="jersey" inputmode="numeric" autocomplete="off" spellcheck="false" value="07" aria-describedby="jh problem">
+          <small id="jh">Optional, 0–99</small>
+        </div>
+      </div>
+      <p id="problem" role="alert" hidden></p>
+      <div class="save">
+        <button type="button" id="get" disabled>Download STL</button>
+        <p id="feedback" role="status">Free for personal prints. The file is made on your device.</p>
+      </div>
+    </section>
+    <section class="display" aria-label="Model preview">
+      <div class="paper">
+        <canvas id="view" width="1024" height="500" role="img" aria-label="Preview of your bag tag"></canvas>
+        <span id="empty" hidden>Check the lettering to see your tag.</span>
+        <p class="dimensions" id="mm" aria-live="polite"></p>
+      </div>
+      <div class="switches">
+        <div role="group" aria-label="Preview color" id="color">
+          <button type="button" aria-pressed="true" aria-label="Navy with ivory letters" title="Navy with ivory letters"><span></span></button>
+          <button type="button" aria-pressed="false" aria-label="Clay with ivory letters" title="Clay with ivory letters"><span></span></button>
+          <button type="button" aria-pressed="false" aria-label="Ivory with navy letters" title="Ivory with navy letters"><span></span></button>
+        </div>
+        <div role="group" aria-label="Viewing angle" id="angle">
+          <button type="button" aria-pressed="true">Angle</button>
+          <button type="button" aria-pressed="false">Top</button>
+          <button type="button" aria-pressed="false">Low</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <p class="strip">Colors are a preview. Set filament in your slicer. <a href="#setup">See print settings ↓</a></p>
+  <section class="shop">
+    <div>
+      <h2>Making tags for the team?</h2>
+      <p>The $12 desktop edition takes full names from a spreadsheet. Print a proof for the coach and make only the replacements when the roster changes. Includes physical sales rights for one shop.</p>
+    </div>
+    <a href="/shop/roster-tags/" id="worked">See an eight-tag order <span aria-hidden="true">→</span></a>
+  </section>
+  <section class="how" id="setup">
+    <div><p class="overline">In the slicer</p><h2>Start with one.</h2>
+    <p>Open the STL in millimetres. Check the flat back sits on the bed, with the lettering facing up. Measure your ring or cord before printing.</p>
+    <p>For ARC 07, Bambu Studio estimated 4.45 g and about 15 minutes on an A1 mini with a 0.4 mm nozzle and one PLA color. This is a test slice. Physical fit is unverified.</p></div>
+    <ol>
+      <li><strong>Check the size.</strong> Tags are 22 mm high and 3.4 mm thick, including 0.8 mm of raised lettering. The width varies. The preview shows millimetres, not actual size.</li>
+      <li><strong>Inspect the first letter layer.</strong> At 0.20 mm with a 0.20 mm first layer, the 2.6 mm base takes 13 layers. For a second color, preview the filament change before layer 14. Check the result for your own settings.</li>
+      <li><strong>Check the fit.</strong> Start with a single test. The opening is 6.3 mm in the model. Printed dimensions depend on your setup. Decorative use only. Keep small parts away from young children.</li>
+    </ol>
+  </section>
+  <details><summary>What can I do with the file?</summary>
+    <p>Use this free example for personal prints and evaluation. For customer orders, the <a href="/shop/roster-tags/#details">$12 edition</a> includes a license to sell the physical pieces you make with it. Keep the digital files private. You can share a link to this tool.</p>
+  </details>
+  <details><summary>Where do my initials go?</summary>
+    <p>Your browser builds the geometry locally. This page has no analytics, storage or upload service. The lettering stays in the model and its downloaded filename. Keep those files in a folder you trust.</p>
+  </details>
+</main>
+<footer><a href="/shop/roster-tags/#sample">Sample team files</a><a href="/visits/">Visitor privacy</a><a href="/">Brian &amp; Tegan</a></footer>
+</body>
+</html>
