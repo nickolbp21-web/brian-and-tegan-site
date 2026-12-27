@@ -31,6 +31,7 @@
 .work-name{display:flex;justify-content:space-between;gap:.6rem;margin:1.1rem 0 .6rem;align-items:baseline}
 .work-name h3,.work-name strong{margin:0;font-size:clamp(1.2rem,6cqw,1.55rem);font-weight:830;letter-spacing:-.04em;line-height:1.14}
 .work-name strong{font-size:1.08rem;font-variant-numeric:tabular-nums}
+#workshop .work-free{margin-top:1rem;line-height:1.5}#workshop .work-free a{font-weight:670;color:#1738c8}
 .work-product p{color:#394662}
 .work-link{display:inline-block;padding-top:.95rem;margin-top:auto;color:#1539d0;text-decoration:underline;font-weight:700}
 #workshop .work-note{color:var(--muted);font-size:.88rem;margin-top:1.7rem;padding-top:1rem;border-top:1px solid var(--line)}
