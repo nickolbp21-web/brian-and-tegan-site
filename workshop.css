@@ -1,0 +1,40 @@
+/* The feed refresh owns style.css. Keep Workshop styles independent. */
+.site-header nav .work-nav,.all-tools{background:var(--blue);color:white;font-weight:760;text-decoration:none;display:inline-flex;gap:.55rem;align-items:center;justify-content:center;min-height:2.75rem;padding:.58rem 1.1rem}
+.site-header nav .work-nav:hover,.all-tools:hover{background:#0b2bc1;text-decoration:underline}
+#workshop{display:block;background:transparent;padding:0;margin-top:clamp(3rem,7vw,6rem);scroll-margin-top:1rem}
+#workshop .work-heading{display:flex;gap:1rem;justify-content:space-between;align-items:end;margin-bottom:1.45rem;flex-wrap:wrap}
+#workshop .kicker{margin-bottom:.28rem}
+#workshop p{max-width:none}
+.work-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.45rem)}
+.work-shelf article{display:flex;container-type:inline-size;min-width:0}
+.work-product{display:flex;width:100%;flex-direction:column;text-decoration:none;line-height:1.45}
+.work-product:hover .work-name h3,.work-product:focus-visible .work-name h3{text-decoration:underline;text-decoration-thickness:2px}
+.work-sample{aspect-ratio:2.04;display:flex;position:relative;align-items:center;overflow:hidden;isolation:isolate;line-height:1.13}
+.work-sample svg{display:block;position:absolute;z-index:-1}
+.work-sample b,.work-sample em,.work-sample small{display:block}
+.work-sample small{font:700 clamp(.64rem,3.2cqw,.85rem)/1.2 ui-monospace,Consolas,monospace;letter-spacing:.07em;text-transform:uppercase}
+.work-sample em{font-size:4.4cqw;font-style:normal}
+.hiding{background:#f6d4ad;color:#163f3a}
+.hiding svg{width:40%;right:2.8%;bottom:4%}
+.hiding div{margin-left:6%}
+.hiding b{font:700 6.3cqw/1.14 Georgia,serif;letter-spacing:-.035em;margin:3cqw 0}
+.coiled{background:#b6dbe8;color:#102f4b;justify-content:end}
+.coiled svg{inset:0;height:100%;width:100%}
+.coiled div{transform:rotate(-6deg);width:65%;margin-right:5%;padding:4.3cqw 3cqw 4.7cqw 9cqw;background:#fffcf2;clip-path:polygon(0 25%,11% 0,100% 0,100% 100%,11% 100%,0 75%)}
+.coiled div:before{content:"";position:absolute;left:3cqw;top:calc(50% - 1.45cqw);width:2.9cqw;height:2.9cqw;border-radius:50%;background:#163650}
+.coiled b{font-size:6.2cqw;letter-spacing:-.04em;margin:2.3cqw 0 1.8cqw;border-bottom:1px solid;padding-bottom:1.2cqw}
+.work-ticket{background:#17223d;color:#a8f0db;justify-content:center}
+.work-ticket div{width:82%;border-block:1px dashed #84b2c3;position:relative;padding:3.4cqw 0}
+.work-ticket b{font-size:5.65cqw;letter-spacing:-.04em;margin:3.7cqw 0 1.5cqw;color:white}
+.work-ticket em{font:400 4.1cqw/1.3 ui-monospace,Consolas,monospace;color:white}
+.work-ticket strong{font-size:7.7cqw;font-variant-numeric:tabular-nums;position:absolute;right:0;bottom:4.65cqw;letter-spacing:-.06em}
+.work-name{display:flex;justify-content:space-between;gap:.6rem;margin:1.1rem 0 .6rem;align-items:baseline}
+.work-name h3,.work-name strong{margin:0;font-size:clamp(1.2rem,6cqw,1.55rem);font-weight:830;letter-spacing:-.04em;line-height:1.14}
+.work-name strong{font-size:1.08rem;font-variant-numeric:tabular-nums}
+.work-product p{color:#394662}
+.work-link{display:inline-block;padding-top:.95rem;margin-top:auto;color:#1539d0;text-decoration:underline;font-weight:700}
+#workshop .work-note{color:var(--muted);font-size:.88rem;margin-top:1.7rem;padding-top:1rem;border-top:1px solid var(--line)}
+@media (max-width:57rem){.work-shelf{gap:1rem}.work-name h3{font-size:1.15rem}.work-product p,.work-link{font-size:.94rem}}
+@media(max-width:48rem){.work-shelf{grid-template-columns:minmax(0,1fr);gap:1.7rem}.work-product{max-width:35rem;margin:auto}.work-name h3{font-size:1.4rem}.work-product p,.work-link{font-size:1rem}.work-name{margin-top:.75rem}.work-link{padding-top:.65rem}}
+@media(max-width:40rem){.site-header{flex-wrap:wrap;position:relative;padding:.7rem 0 .75rem}.site-header nav{width:100%;justify-content:flex-start;gap:clamp(.7rem,6vw,2.25rem)}.site-header nav .work-nav{position:absolute;right:0;top:.42rem;min-height:2.45rem}.site-header .brand{min-height:2rem}}
+@media(max-width:26rem){#workshop .work-heading{gap:.7rem}.all-tools{font-size:.88rem;padding:.5rem .75rem}.work-name h3{font-size:1.27rem}}
