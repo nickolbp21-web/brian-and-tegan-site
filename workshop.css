@@ -1,4 +1,5 @@
 /* The feed refresh owns style.css. Keep Workshop styles independent. */
+body>footer{flex-wrap:wrap}
 .free-tools{display:flex;gap:.3rem 1.1rem;flex-wrap:wrap;align-items:center;background:#e7edff;padding:.62rem 1.12rem;margin-bottom:.68rem;font-size:.96rem}
 .free-tools strong{font:720 .88rem/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.06em}
 .free-tools a{color:#1939b5;font-weight:690}.free-tools span{color:#6a789e}
