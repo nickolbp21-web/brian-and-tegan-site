@@ -1,9 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
-    <g:title>Brian &amp;amp; Tegan | Merch &amp;amp; Digital Downloads</g:title>
+    <g:title>Brian &amp; Tegan | Merchandise</g:title>
     <g:link>https://brianandtegan-shop.fourthwall.com</g:link>
-    <g:description>Brian &amp;amp; Tegan | Merch &amp;amp; Digital Downloads</g:description>
+    <g:description>Original cat-inspired apparel, mugs, accessories and stickers</g:description>
     <item>
       <g:id>8ba8301a-8856-4aaf-b10d-dadd3fe6a65c</g:id>
       <g:title>Treat Connoisseur | 11 oz Ceramic Mug</g:title>
@@ -27,6 +27,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>7.19 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>20e96a21-ba9c-4a0f-b821-59f00e4b0595</g:id>
@@ -52,6 +61,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>8195abb5-3d27-4f55-a5a2-ff56d4a90378</g:id>
@@ -77,6 +95,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>e37ffb08-614c-45c5-8ddd-4a835181a73e</g:id>
@@ -102,6 +129,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>37cfbe2b-2acd-47d8-86bb-f29f0e8ccdd9</g:id>
@@ -127,6 +163,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>db8a1bf1-e43c-48ba-b4d1-94f8d41aa95e</g:id>
@@ -152,6 +197,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>db4cbb36-9fbd-4e6f-a88d-b064a769ed96</g:id>
@@ -177,6 +231,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>97db0328-bc41-4962-b68e-70e7c662d537</g:id>
@@ -202,6 +265,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>c62822b7-1845-4ad0-9537-d5274e3aff9f</g:id>
@@ -227,6 +299,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>25486440-a3f3-4bb7-b6ca-e7ed9c3ad710</g:id>
@@ -252,6 +333,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>a22a38f5-88ca-410d-9780-07726dba764a</g:id>
@@ -277,6 +367,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>3ec33819-bf2d-4a7d-8099-1e5a3ea76835</g:id>
@@ -302,6 +401,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>7a2c420d-6857-4878-aca5-3651f53fa23a</g:id>
@@ -327,6 +435,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>5683dfa0-5654-442c-b5f3-0fe27024b47a</g:id>
@@ -352,6 +469,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>245be2ef-81ba-4283-9077-327c88e11cf9</g:id>
@@ -377,6 +503,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>056378ec-4666-4488-aa58-e7f46acb165e</g:id>
@@ -402,6 +537,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>12b36448-c8a8-474e-ab6f-128ec01c33fe</g:id>
@@ -427,6 +571,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>ae51731d-0e95-4b96-9296-788ff3aeb3d4</g:id>
@@ -452,6 +605,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>228dec56-36f5-4a81-bb88-85d4ac4829e2</g:id>
@@ -477,6 +639,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>8f28a6f5-5111-403a-bb8e-4353c877d0ff</g:id>
@@ -502,6 +673,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>b81bfb20-87b6-4c35-ab60-5eead95c61d5</g:id>
@@ -527,6 +707,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>2737d64c-cdd5-455c-b9e3-ac79a3baeba1</g:id>
@@ -552,6 +741,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>fa4cc55a-58da-430e-9ea0-db53b73f363b</g:id>
@@ -577,6 +775,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>3e817365-278b-4ccc-88fa-8b35ec2a21c2</g:id>
@@ -602,6 +809,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>61fd56ca-dfdb-40d8-98b6-bb6cbd57bd4b</g:id>
@@ -627,6 +843,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>2352b56e-6ee6-40e2-9a7a-5352187349a3</g:id>
@@ -652,6 +877,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>a579e088-bf46-4914-b94e-50c116f5d300</g:id>
@@ -677,6 +911,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>d52fde24-5d88-499f-9ea5-60b5f41585f8</g:id>
@@ -702,6 +945,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>faa41b61-5db0-4f38-92da-168a178101fb</g:id>
@@ -727,6 +979,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>619c5aca-085d-4cd3-94bf-2a769cccbea8</g:id>
@@ -752,6 +1013,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>0683633f-7e5d-4493-94a1-3ef5abebeae3</g:id>
@@ -777,6 +1047,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>752acf20-2eaf-4a73-b628-ff8cf92a5b22</g:id>
@@ -802,6 +1081,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>83be68e8-d0b8-4b8c-b449-62fc4d43a6f7</g:id>
@@ -827,6 +1115,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>bd123be7-8f32-4530-bd6a-aa49444ef988</g:id>
@@ -852,6 +1149,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>87e3a8f2-ef67-4e83-a1b8-ab5e9eb9abf8</g:id>
@@ -877,6 +1183,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>c8c58e83-7a65-4b53-8757-e0bf0c87d056</g:id>
@@ -902,6 +1217,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>37f6a7da-b74e-4d92-bee7-1f578dfd5078</g:id>
@@ -927,6 +1251,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>09879ad5-924d-4d24-bbee-4ff0c1b41c28</g:id>
@@ -952,6 +1285,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>e9e7a505-abe5-425a-9315-0961ef6fe306</g:id>
@@ -977,6 +1319,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>41c5d518-c02c-4322-bb00-653d5bd43070</g:id>
@@ -1002,6 +1353,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>e3ff0db3-cc09-460a-b1aa-eb9d5ebde571</g:id>
@@ -1027,6 +1387,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>67ce50e6-fcb3-415e-8c97-cd23b6f5bb4d</g:id>
@@ -1052,6 +1421,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>09247799-df04-443d-a4c6-74f0254931ff</g:id>
@@ -1077,6 +1455,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>0716662d-be9e-492c-a52d-dbf3585ca0d2</g:id>
@@ -1101,6 +1488,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>7.19 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>0b493265-7148-4b65-a8c7-f3d6c0092bff</g:id>
@@ -1125,6 +1521,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>7.19 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>8616aa6b-0621-4dd6-9ce3-4620505afd52</g:id>
@@ -1150,6 +1555,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>42feb2d9-aead-411b-8358-668e9eb504cd</g:id>
@@ -1175,6 +1589,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>3cc103a1-f522-4572-84cf-82e55c7b834c</g:id>
@@ -1200,6 +1623,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>b90040d3-f75d-43e0-b027-8fc75b64d8b6</g:id>
@@ -1225,6 +1657,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>a906da54-9328-454b-a55e-936fe162309f</g:id>
@@ -1250,6 +1691,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>d19e57fe-306d-4b02-a8f5-2a04e3d03c4b</g:id>
@@ -1275,6 +1725,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>ff7141ac-1894-407d-8b28-b5b44c7ee3b1</g:id>
@@ -1300,6 +1759,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>cdffb694-5720-47bb-b0f8-217c29a15723</g:id>
@@ -1325,6 +1793,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>10855070-bf4b-446d-b0af-56383ff28dcb</g:id>
@@ -1350,6 +1827,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>801693ca-1257-4dc5-915b-0add9b5489dd</g:id>
@@ -1375,6 +1861,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>fe6275b8-eaed-4129-acce-dbe83fd615be</g:id>
@@ -1400,6 +1895,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>4a603ee5-56aa-49a9-83cb-8b48c2586b2d</g:id>
@@ -1425,6 +1929,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>8.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>15</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>68cd1ba7-09dc-44e6-b0e8-32e331a80863</g:id>
@@ -1449,6 +1962,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.99 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>49c4f110-674e-464e-8a52-9dbfbace2c29</g:id>
@@ -1474,6 +1996,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>584e4356-0ef2-491a-b258-0dbf89fac7d8</g:id>
@@ -1499,6 +2030,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>10cc8829-b5c7-49ac-a505-46c2184d0be6</g:id>
@@ -1524,6 +2064,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>3b26ff18-7c47-4e3a-8b8c-d109b518334f</g:id>
@@ -1549,6 +2098,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>d2fbf919-f981-4245-8c7b-7e41ace83012</g:id>
@@ -1574,6 +2132,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.79 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>70cbeed0-4c50-4e1b-be19-f660b7f5bc7f</g:id>
@@ -1598,6 +2165,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>5.19 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>9c96e2e1-1f7b-4896-bb79-9641f96217fa</g:id>
@@ -1622,6 +2198,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>5.19 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>7</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>2ef05995-fdc9-4630-9773-c9dbcd44eda8</g:id>
@@ -1646,6 +2231,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.99 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
     <item>
       <g:id>609c1839-32f8-4ed3-9f79-d29efce4835c</g:id>
@@ -1670,6 +2264,15 @@
       <g:excluded_destination>Display_ads</g:excluded_destination>
       <g:excluded_destination>Local_inventory_ads</g:excluded_destination>
       <g:excluded_destination>Free_local_listings</g:excluded_destination>
+      <g:shipping>
+        <g:country>US</g:country>
+        <g:service>Standard</g:service>
+        <g:price>4.99 USD</g:price>
+        <g:min_handling_time>2</g:min_handling_time>
+        <g:max_handling_time>5</g:max_handling_time>
+        <g:min_transit_time>3</g:min_transit_time>
+        <g:max_transit_time>10</g:max_transit_time>
+      </g:shipping>
     </item>
   </channel>
 </rss>
