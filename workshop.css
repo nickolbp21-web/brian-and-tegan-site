@@ -1,5 +1,5 @@
 /* The feed refresh owns style.css. Keep Workshop styles independent. */
-.work-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:.28rem 0 1.12rem;padding-block:.92rem;border-block:1px solid #c6c9cd;color:#121d31;text-align:left}
+.work-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:.28rem 0 1.12rem;padding-block:.92rem;border-block:1px solid #c6c9cd;color:#121d31;text-align:left}
 .work-pair{padding-left:1.16rem;border-left:1px solid #c6c9cd}
 .work-pair:first-child{border:none;padding-left:0}
 .work-pair strong{display:block;font:600 clamp(1.06rem,1.48vw,1.32rem)/1.22 Georgia,serif;letter-spacing:-.024em;margin-bottom:.23rem}
