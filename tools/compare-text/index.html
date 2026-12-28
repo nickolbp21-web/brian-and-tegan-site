@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Compare text online | Find line edits, spaces and CRLF vs LF</title>
+<meta name="description" content="Compare two texts or UTF-8 files side by side. See changed lines, hidden spaces and CRLF vs LF. Both copies stay in your browser. Free, no account.">
+<link rel="canonical" href="https://brianandtegan.com/tools/compare-text/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:title" content="Compare text and find the change that matters">
+<meta property="og:description" content="Three line endings changed. So did the screw length. Try a parts list or compare two copies on your device.">
+<meta property="og:url" content="https://brianandtegan.com/tools/compare-text/">
+<meta property="og:image" content="https://brianandtegan.com/tools/compare-text/parts-list.png">
+<meta property="og:image:alt" content="A comparison of two parts lists shows a screw changing from 12 mm to 16 mm on line 3.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="compare.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Compare text",
+  "url":"https://brianandtegan.com/tools/compare-text/",
+  "description":"Compare text line by line. Check UTF-8 byte order marks, line breaks and hidden spaces separately from changes to a parts list.",
+  "image":"https://brianandtegan.com/tools/compare-text/parts-list.png",
+  "applicationCategory":"UtilitiesApplication",
+  "operatingSystem":"Any",
+  "browserRequirements":"A current browser with JavaScript",
+  "isAccessibleForFree":true,
+  "inLanguage":"en",
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "breadcrumb":{
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+        {"@type":"ListItem","position":2,"name":"Compare text","item":"https://brianandtegan.com/tools/compare-text/"}
+      ]
+    }
+  }
+}
+</script>
+<script src="proof.js" defer></script>
+<script src="compare.js" defer></script>
+</head>
+<body>
+<a href="#copies" class="skip">Skip to text fields</a>
+<header>
+  <a href="/tools/">Free workshop tools</a>
+  <a href="/tools/compare-two-files/">Check binary files</a>
+</header>
+<main>
+  <div class="opening">
+    <div><h1>Compare text</h1>
+    <p>Paste two versions or open UTF-8 files. See which lines changed and which just end differently.<span class="mobile"> No upload.</span></p></div>
+    <p class="quiet">Runs on this device<br> No uploads or sign-up</p>
+  </div>
+  <noscript><p class="warn">Turn on JavaScript to compare your own text. The example and instructions below work without it.</p></noscript>
+  <section id="copies" aria-label="Compare the original and revision" inert>
+    <div class="examples">
+      <span>Try an example</span>
+      <button type="button" id="parts">Parts list</button>
+      <button type="button" id="spaces">Hidden space</button>
+      <button type="button" id="breaks">CRLF vs LF</button>
+      <button type="button" class="flat" id="undo" hidden>Restore my text</button>
+    </div>
+    <p id="sampleNote" class="tip" hidden></p>
+    <div id="inputs">
+      <section class="sheet" id="sheetA">
+        <div class="top">
+          <label for="textA"><span>A</span> Original</label>
+          <label class="load">Open file<input id="fileA" type="file" aria-label="Open original file" aria-describedby="limits"></label>
+        </div>
+        <textarea id="textA" placeholder="Paste original here or drop a text file" aria-describedby="factsA limits" dir="auto" spellcheck="false" autocorrect="off" autocomplete="off" autocapitalize="off"></textarea>
+        <div class="facts"><bdi id="nameA" hidden></bdi><span id="factsA">No text yet</span></div>
+      </section>
+      <section class="sheet" id="sheetB">
+        <div class="top">
+          <label for="textB"><span>B</span> Revision</label>
+          <label class="load">Open file<input id="fileB" type="file" aria-label="Open revised file" aria-describedby="limits"></label>
+        </div>
+        <textarea id="textB" placeholder="Paste revision here or drop a text file" aria-describedby="factsB limits" dir="auto" spellcheck="false" autocorrect="off" autocomplete="off" autocapitalize="off"></textarea>
+        <div class="facts"><bdi id="nameB" hidden></bdi><span id="factsB">No text yet</span></div>
+      </section>
+    </div>
+    <div class="toolbar">
+      <button type="button" class="primary" id="run">Compare text</button>
+      <button type="button" id="swap">Swap sides</button>
+      <button type="button" id="clear">Clear both</button>
+      <span id="limits">Per side &nbsp; 256 KiB · 2,000 lines</span>
+    </div>
+    <p class="tip" id="format">Open the files to check original line endings. Pasting or editing in a text box turns line breaks into LF.</p>
+    <p role="status" id="notice" aria-live="polite" aria-atomic="true"></p>
+    <section id="result" aria-labelledby="verdict" hidden>
+      <div class="answer">
+        <h2 tabindex="-1" id="verdict"></h2>
+        <p id="details"></p>
+        <p id="byteMark" hidden></p>
+      </div>
+      <div class="switches">
+        <label>Show <select id="filter">
+          <option value="changed">All differences</option>
+          <option value="edits">Text edits only</option>
+          <option value="all">All lines</option>
+        </select></label>
+        <label><input type="checkbox" id="visible"> Mark spaces and tabs</label>
+        <button id="save" class="flat" type="button" aria-describedby="saveHelp">Save summary (.txt)</button>
+      </div>
+      <div class="comparison" id="comparison">
+        <div id="headings" aria-hidden="true"><span>A &nbsp; Original</span><span>B &nbsp; Revision</span></div>
+        <div id="diff"></div>
+      </div>
+      <div class="paging">
+        <p id="range" aria-live="polite" aria-atomic="true"></p>
+        <div id="arrows"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+      </div>
+      <p class="tip" id="legend">CRLF, LF and CR mark line breaks. “End” means the last line has no break. A colored dash marks a gap.</p>
+      <details id="clue"><summary>First differing character</summary><p id="codepoint"></p></details>
+      <p class="tip" id="saveHelp">The summary lists counts and changed line numbers. It leaves out file names and text.</p>
+    </section>
+  </section>
+  <section class="story" aria-labelledby="screws">
+    <div>
+      <h2 id="screws">Did the screw length change?</h2>
+      <p>One copy of this parts list came from Windows. The second uses a single line feed (LF) where the first uses a carriage return and line feed (CRLF). All three lines look different to a byte checker.</p>
+      <p>Choose <b>Parts list</b>, then <b>Text edits only</b>. The first two rows disappear. The last one still shows a change from 12 mm to 16 mm. Check the drawing before ordering.</p>
+    </div>
+    <figure>
+      <img src="parts-list.png" width="1200" height="630" loading="lazy" alt="The screw on line 3 changes from 12 mm in the original to 16 mm in the revision.">
+      <figcaption>Line 3 needs review even after you account for the different line breaks.</figcaption>
+    </figure>
+  </section>
+  <section class="help" aria-label="Reading the result">
+    <h2>Reading a text comparison</h2>
+    <details><summary>Can I ignore line endings without losing the original result?</summary>
+      <p>Yes. Choose <b>Text edits only</b> to hide rows whose only difference is a line ending. This also hides a missing final newline. The verdict and saved summary always use the exact inputs, including the byte order mark. Switch to <b>All lines</b> to see the surrounding text.</p>
+      <p>A program can care about line endings or a missing final newline. <a href="https://docs.github.com/en/get-started/git-basics/configuring-git-to-handle-line-endings">Git’s line ending guide</a> explains why a copy can change between systems.</p>
+    </details>
+    <details><summary>Why do two identical-looking lines differ?</summary>
+      <p>A nonbreaking space (U+00A0) can look like a regular space (U+0020). A tab can look like several spaces. Choose <b>Hidden space</b> and open <b>First differing character</b> to see the exact codes. With space marks on, a dot shows a plain space and an arrow shows a tab.</p>
+      <p>Accented letters can have more than one <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/normalize">Unicode spelling</a>. The comparison preserves the characters you supplied. A <a href="https://www.w3.org/International/questions/qa-byte-order-mark.en">byte order mark (BOM)</a> is a leading U+FEFF. In UTF-8 it adds three bytes before the first line.</p>
+    </details>
+    <details><summary>How are lines paired?</summary>
+      <p>The tool aligns the longest sequence of matching lines in order, then pairs the remaining lines in each gap. A moved line can appear as a removal and addition. Repeated lines may have several valid alignments. Highlighting runs from the first changed character to the last on each paired line.</p>
+      <p>Only CR, LF and CRLF start new lines here. An empty side counts as zero lines. Select an empty file or leave one side blank to see additions or removals.</p>
+    </details>
+    <details><summary>What stays on this device?</summary>
+      <p>The page reads only your selections. It has no analytics, upload or account storage. Choose <b>Clear both</b> to clear this page’s working copies. Clipboard history, saved reports, browser extensions and files on disk are separate. Opening a cloud file may download it first.</p>
+      <p>Use plain UTF-8 with no binary control bytes. For a PDF, image, archive or larger file, <a href="/tools/compare-two-files/">check the bytes of two files</a>. That test can confirm an exact copy without reading its contents as text.</p>
+    </details>
+  </section>
+  <aside>
+    <div><h2>Comparing a whole drive?</h2>
+    <p>In the Windows folder example, both folders have the same number of files. One interview is missing and a caption has changed.</p></div>
+    <a href="/shop/backup-folder-check/">See the folder report <span aria-hidden="true">→</span></a>
+  </aside>
+</main>
+<footer><a href="/shop/">Browse the shop</a><a href="/workshop.xml">Workshop RSS</a></footer>
+</body>
+</html>

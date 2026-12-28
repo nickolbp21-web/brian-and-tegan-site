@@ -102,7 +102,7 @@
   <div>
     <h2>Same name, same size</h2>
     <p>Both copies of <code>Labels.csv</code> in the example have 27 bytes. The first 21 match, including the column names and a line break. Then one caption says Nora and the other says Cora. The first difference is byte 22, or offset 21 when counting from zero.</p>
-    <p>The checker stops at the first difference. If sizes differ, it can rule out an exact match immediately. For edits across a whole document, use a line-by-line text comparison.</p>
+    <p>The checker stops at the first difference. If sizes differ, it can rule out an exact match immediately. For plain text, <a href="/tools/compare-text/">compare the lines and check for hidden spaces or CRLF changes</a>.</p>
     <h2>On Windows</h2>
     <p>To make a binary comparison in PowerShell, open the folder with both files and replace the example filenames in this command.</p>
     <pre><code>fc.exe /b "Original.mp4" "Copy.mp4"</code></pre>

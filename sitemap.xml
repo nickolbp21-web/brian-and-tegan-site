@@ -12,6 +12,9 @@
     <image:image>
       <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/compare-text/parts-list.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/home-network-diagram/</loc>
@@ -27,6 +30,13 @@
   <url>
     <loc>https://brianandtegan.com/tools/compare-two-files/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/tools/compare-text/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/compare-text/parts-list.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/initials/</loc>
