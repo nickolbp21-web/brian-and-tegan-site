@@ -24,6 +24,6 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 
 ## Optional
 
-- [Tegan apparel and cat gifts](https://brianandtegan.com/shop/cat-gifts/)
+- [Gifts for cat lovers by budget](https://brianandtegan.com/shop/cat-gifts/) — Compare 18 designs, including stickers, 11 oz mugs, shirts by size and a sleeping cat throw.
 - [Workshop updates in RSS](https://brianandtegan.com/workshop.xml)
 - [Visitor privacy and limits of site statistics](https://brianandtegan.com/visits/)
