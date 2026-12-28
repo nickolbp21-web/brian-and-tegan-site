@@ -1,12 +1,18 @@
 # Brian & Tegan
 
-> [Brian & Tegan](https://brianandtegan.com/) publishes short films about Tegan the cat. The workshop hosts browser tools for small print runs, network diagrams, checking backups and reviewing client posts.
+> Short films about Tegan the cat and a workshop with tools for small print runs, spreadsheets, backup checks, network diagrams and client reports.
 
-The free tools use the visitor’s browser. The workshop examples use sample data. Prices on the [shop pages](https://brianandtegan.com/shop/) are in US dollars. Fourthwall handles checkout. The examples and free files have their own use limits.
+The tools run in your browser. Try the sample data first. Download prices are in US dollars. Fourthwall handles checkout. The examples and free files have their own use limits.
+
+## Start here
+
+- [Tegan's short films](https://brianandtegan.com/)
+- [Choose a free tool by task](https://brianandtegan.com/tools/)
+- [Shop for one-time downloads](https://brianandtegan.com/shop/)
+- [Plain text guide with examples, file limits, prices and links to sample files](https://brianandtegan.com/llms-full.txt)
 
 ## Free tools
 
-- [Choose a tool by task](https://brianandtegan.com/tools/)
 - [Convert 3MF to separate STLs, inspect a single part or open an STL to check dimensions in millimetres](https://brianandtegan.com/tools/3mf-to-stl/)
 - [Convert an STL to 3MF in millimeters using inches, centimeters or one known dimension](https://brianandtegan.com/tools/stl-to-3mf/)
 - [One plate of ten or two of five? Compare 30 Bambu Studio slices with a downloadable CSV and one-plate retry test](https://brianandtegan.com/tools/3d-print-batch-times/)
@@ -32,6 +38,10 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 
 ## Optional
 
-- [Gifts for cat lovers by budget](https://brianandtegan.com/shop/cat-gifts/) — Compare 18 designs, including stickers, 11 oz mugs, shirts by size and a sleeping cat throw.
+- [Gifts for cat lovers by budget](https://brianandtegan.com/shop/cat-gifts/) - Compare 18 designs, including stickers, 11 oz mugs, shirts by size and a sleeping cat throw.
 - [Workshop updates in RSS](https://brianandtegan.com/workshop.xml)
+- [3D printing RSS feed](https://brianandtegan.com/printing.xml)
+- [File checks and backups RSS feed](https://brianandtegan.com/file-checks.xml)
+- [Workshop updates in Atom](https://brianandtegan.com/workshop-atom.xml)
+- [Workshop updates in JSON Feed](https://brianandtegan.com/workshop.json)
 - [Visitor privacy and limits of site statistics](https://brianandtegan.com/visits/)

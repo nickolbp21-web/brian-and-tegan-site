@@ -1,0 +1,161 @@
+# Brian & Tegan workshop
+
+> A plain text guide to the [free tools](https://brianandtegan.com/tools/), worked examples and downloads. Try the examples with the sample data before using your own files.
+
+December 28, 2026
+
+Start with the job in front of you. For rows that changed order, match on a stable ID. For two files that should be identical, compare the bytes first. When a 3D model looks the right shape but prints at the wrong size, check a known dimension.
+
+Print examples use estimates and sample rates. Actual runs can vary. The customer, team, album and loan records in the examples are fictional.
+
+## [What changed after the roster was sorted?](https://brianandtegan.com/tools/compare-excel-files/)
+
+Both orders call for eight tags. Match on ID, then compare the Name, Number and Qty fields. T02 moves from row 3 to row 2. AVERI in B3 becomes AVERY in A2. T03 goes from one copy to two. T04 drops from two copies to one. Parker joins the list and Jordan leaves. Five of the original tags are still useful.
+
+To repeat this, choose Team order. For the actual rows, open the [two-sheet workbook](https://brianandtegan.com/tools/compare-excel-files/sample-roster.xlsx) in the one-file mode and select Before and After. On a price sheet, use SKU and size if one code covers several sizes. In Price list, only the medium TS-9 increases, from 9.00 to 9.50.
+
+Look at Review first. Repeated and blank keys need a decision. A formula, cell error or recognized date in a selected field also calls for review. The comparison does not calculate formulas. Hidden rows and columns on the selected sheet count. To share only where edits occurred, choose the report with cell addresses.
+
+Use unencrypted XLSX or UTF-8 CSV or TSV. Each file can be up to 6 MiB. A table can have up to 10,000 data rows, 100 columns and 100,000 populated cells. See Table limits for text length and expanded workbook limits.
+
+## [Which physical tags should the shop replace?](https://brianandtegan.com/shop/roster-tags/)
+
+In the eight-tag example, keep five. Make one each for Avery, Reed and Parker. The evaluation pack includes a proof, a change list, a three-part 3MF and an individual STL. Bambu Studio estimated 16.32 g and about 37 minutes for all three on an A1 mini at 0.20 mm layers, with a 0.4 mm nozzle and one PLA color. Check hole clearance and margins in the slicer. Physical fit has not been tested.
+
+The $12 Roster Tags download works offline in current desktop Brave, Chrome or Edge. Import a roster, compare revisions and lay out the missing pieces. One shop can sell its physical prints. Keep the app and exported digital files private. The sample files are for evaluation.
+
+## [How do I extract just one part from a 3MF?](https://brianandtegan.com/tools/3mf-to-stl/)
+
+Load the example and choose Avery 12. Including the raised letters, it measures 97.28 x 22 x 3.40 mm. Download the selected STL and open it in millimeters. To compare the original placements, open the [three-tag model](https://brianandtegan.com/tools/3mf-to-stl/three-tags.3mf).
+
+The converter reads mesh geometry and applies placements. An STL export leaves out colors, materials, printer settings and plate assignments. A full layout contains the triangles together without joining intersecting solids. For slicer cuts and modifiers, export a finished solid from the original slicer. G-code alone cannot supply the original model.
+
+The viewer also accepts ASCII and binary STLs. Use one file up to 32 MiB. There are separate limits for expanded data and model complexity.
+
+## [Why did a three-inch part open at 3 mm?](https://brianandtegan.com/tools/stl-to-3mf/)
+
+STL stores coordinates without a unit. Set the original unit to inches for the sample spacer. Three inches multiplied by 25.4 gives 76.2 mm. The quarter-inch thickness becomes 6.35 mm. If the original unit is uncertain, use a dimension from the drawing to check the scale.
+
+Open the resulting 3MF as geometry at 100% scale. Expect 76.2 x 25.4 x 6.35 mm. The preview fits the model to the frame, so read the dimensions before exporting. The limit is one STL up to 16 MiB and 180,000 triangles.
+
+## [Can I make one small bag tag?](https://brianandtegan.com/tools/initials/)
+
+Use one to three letters from A to Z and try the number 07. The ARC 07 example measures 79.4 x 22 x 3.4 mm with a 6.3 mm hole. With a 0.20 mm first layer and the same layer height throughout, the 2.6 mm base takes 13 layers. Preview a second color before layer 14 if you want contrasting letters. Pick the actual filament in your slicer.
+
+The A1 mini test slice estimated 4.45 g and about 15 minutes for one color. Check the fit before relying on it. The free STL is for personal printing and evaluation.
+
+## [Which combination fills a seven-piece order?](https://brianandtegan.com/tools/filament/)
+
+Slice a single part and a plate of six. Enter each whole plate's weight and time once. Count any supports and purge included by your slicer. In the example a plate of six and a single use 171 g. Two full plates of six use 252 g and leave five spares.
+
+Compare the fastest mix with the lightest one. Include a spare in the requested quantity only when you need it. A partial plate can have a different overhead, so give it its own slice.
+
+## [One plate of ten or two of five?](https://brianandtegan.com/tools/3d-print-batch-times/)
+
+Choose the A1 mini and zero wait between runs. In the [30 slicer estimates](https://brianandtegan.com/tools/3d-print-batch-times/spacer-times.csv), use total_seconds rather than just model time. Five spacers take 3,283 seconds and ten take 6,145 seconds.
+
+Two plates of five take 6,566 seconds. That is 7 minutes 1 second longer than the single batch. Now lose one plate at the end of its run. Three five-piece runs take 9,849 seconds. Two ten-piece runs take 12,290 seconds. The split saves 40 minutes 41 seconds in that case.
+
+Try another printer profile or add a wait between runs. The tool compares all 42 ways to split ten identical pieces by batch size. The [spacer in millimeters](https://brianandtegan.com/tools/3d-print-batch-times/spacer-mm.3mf) is the model behind the estimates. These figures describe one printer working in sequence. They do not measure the likelihood of failure.
+
+## [Why are two 9.2 g prints sometimes $2?](https://brianandtegan.com/tools/library-3d-printing-cost/)
+
+Suppose the rate is five cents per whole gram rounded up, with a $1 minimum per bill. Each job rounds to 10 g and starts at 50 cents. Two separate minimum charges bring the pair to $2. On one eligible bill, 18.4 g rounds to 19 g. The 95-cent charge rises to $1 once.
+
+Choose the right billing unit and minimum. Check the library's own policy before combining work. The machine time and weight can change when parts share a plate. The linked library examples have their own dates and rules.
+
+## [Can a $24 order cover a failed plate?](https://brianandtegan.com/tools/3d-print-cost-calculator/)
+
+Six cable guides use 126 g and take 5 hours 15 minutes. At $22 per kilogram with 8% extra, the material comes to $2.99. Machine time is $4.20, power is $0.09, hands-on time is $9.17 and other costs are $1.50. That totals $17.95. Enter a zero allowance for any extra material already included in the slicer total.
+
+At a selling fee of 5% plus $0.30, the buyer's $24 leaves $4.55 before tax. One full retry adds $9.36, including five extra minutes of work. The order then loses $4.81. Replace the sample rates with yours and check that power is counted only once.
+
+## [Which of four prices still works after a reprint?](https://brianandtegan.com/watch/3d-print-pricing/)
+
+The 38-second video includes a transcript and table. With one full retry and the sample fee, $24.00 loses $4.81, $28.08 loses $0.93, $29.06 breaks even and $42.48 leaves $12.75 before tax. Each figure covers the entire six-part order.
+
+## [How do I quote another order?](https://brianandtegan.com/shop/3d-printing-costs/)
+
+Start with the cost of the whole run, include time for packing, and apply the selling fee to the order price. Try the $28.08 quote in the six-part example. It aims for a 30% margin if the first run succeeds. A full retry changes the answer even though the customer receives the same quantity.
+
+The $12 desktop 3D Print Quote Calculator lets a shop reuse rates and prepare a customer quote offline. The one-plate calculator and the four-price comparison are free.
+
+## [How can two 27-byte files have different contents?](https://brianandtegan.com/tools/compare-two-files/)
+
+Choose two local copies from different locations on healthy drives. The checker reads one mebibyte at a time from each. A difference in size stops the check early. For two files of the same size, it can show how far they match before the first different byte.
+
+In the sample, both files are called Labels.csv. The first 21 bytes match. Byte 22 starts the name Nora in one file and Cora in the other. If your editor counts from zero, look at offset 21.
+
+A match proves that the two selections contained the same bytes during the check. The page cannot tell whether you picked one file twice. Try opening the restored copy before relying on it.
+
+## [Was it just a change in line endings?](https://brianandtegan.com/tools/compare-text/)
+
+Try Parts list. One file ends its lines with CRLF and the other uses LF. Choose Text edits only. Two rows disappear, leaving a change from 12 mm to 16 mm on line 3. Check that part against the drawing.
+
+Open both files to preserve their line endings. Pasting or editing in a text box turns line breaks into LF. The filter can hide a missing final newline, but the verdict and summary still use the full inputs, including a leading byte order mark. Each side accepts up to 256 KiB and 2,000 lines of plain UTF-8 text.
+
+## [Seven files in each folder. Where is the interview?](https://brianandtegan.com/shop/backup-folder-check/)
+
+The original album has seven files. Copy A has seven and B has five. Only three originals have a separate match in both. Neither copy has the 70 bytes of Interview 02.txt. The extra timetable Times.csv explains why A's count looked right.
+
+Look at the captions next. A has Labels.csv with Cora. B has the original text under a different name, June.csv. Keep both versions until you know which caption belongs with the photo.
+
+Before You Retire a Drive costs $24. It compares a selected original folder with one or two copies in desktop Brave, Chrome or Edge on Windows. The full report contains paths. Use the printable summary to leave those out. Keep the originals and test a restore separately.
+
+## [Can I still print if the internet goes out?](https://brianandtegan.com/tools/home-network-diagram/)
+
+Trace the laptop's Wi-Fi connection to the router. From there a cable reaches the desk switch, then the printer. Take internet service out of the drawing. The local path stays open. Put it back and take out the desk switch. The laptop can still reach the internet, but the printer drops off the path.
+
+A printer that depends on a cloud service may still fail even with a local path. The drawing checks your connections on paper. It never scans the network. Try the file server example, then label the equipment in your rooms and print the map. Keep the saved diagram private.
+
+## [Which copy can account for the missing card reader?](https://brianandtegan.com/tools/homelab/)
+
+In the camera shelf exercise the spare card reader is item 05. It normally lives in the top drawer. The slip on the desk says 42, map room. Unpack A, B and C into separate empty folders. Open each site/index.html and check the neighboring records/loan.txt against the slip.
+
+All three front pages work. A has no loan record. B has slip 41. C has the right slip and location. B and C even have the same file count and byte counts.
+
+To try the exercise on your own equipment, pick something you can verify independently. Write down the expected result. Restore into a separate test location and check that record in the application. Repeat for other records, settings and permissions that matter.
+
+## [Which guide includes the outage exercise?](https://brianandtegan.com/shop/homelab-disaster-recovery/)
+
+The [six-page sample](https://brianandtegan.com/tools/homelab/sample.pdf) introduces A Homelab You Can Rebuild. The $19 edition includes the 68-page book in PDF and HTML, 18 quick starts, six worksheets and practice files.
+
+Home Outage Rehearsal costs $39 and includes that entire edition. Choose it if you also want the offline Windows planner, practice workbook and handoff sheet. In the sample, four routines depend on one server. Take it out of the plan. Three routines lose their last working path. The school bulletin still works until you remove phone data too.
+
+Home Tech Inventory is a separate $9 download for recording equipment, accessories and maintenance. It has four fillable PDF pages in both Letter and A4.
+
+## [Do two links point to the same post?](https://brianandtegan.com/tools/post-links/)
+
+Paste up to 500 public links. Use direct HTTPS addresses for Instagram, Facebook, TikTok and YouTube. The checker reads the IDs in your browser without opening the links. A YouTube watch link and a Shorts link can refer to one video.
+
+Expand shortened share links yourself. Check Stories separately. Some cleaned paths still identify the posting account. Review links before sharing. A valid-looking ID alone cannot tell you whether a post is live.
+
+## [Why do six rows count as four posts?](https://brianandtegan.com/shop/social-media-deliverables/)
+
+Maple Room is a fictional client. Two June 10 entries share the same Instagram ID, visible in /reel/windowR02/ and /p/windowR02/. The June 18 Facebook Reel is still scheduled. After checking the four distinct live posts, report four out of six. An extra Short for another client cannot fill the gap.
+
+Did This Reel Actually Publish? costs $19. You verify posts yourself and mark them Seen live. Save your private work file separately from each client's HTML report. You can print the report to PDF. The app runs offline in desktop Brave, Chrome or Edge on Windows. It reads CSV or TSV imports up to 5 MB at a time and holds up to 500 targets and 6,000 records per month.
+
+## [Which downloads go together?](https://brianandtegan.com/shop/)
+
+The shop features seven one-time downloads. Roster Tags takes a corrected list into production. The 3D Print Quote Calculator prices the job. For backups, use Before You Retire a Drive to compare files and the homelab book to practice restoring them. Pick just one edition of the book. The inventory sheets and monthly post tracker are separate purchases.
+
+Prices in this guide are in US dollars as of December 28, 2026. Check the current price, system requirements and use terms on the product page. Fourthwall emails the download after purchase.
+
+## [Where can I see Tegan?](https://brianandtegan.com/)
+
+The home page collects short films of Tegan the cat and links to the original posts. The workshop is a separate part of the same site.
+
+## [Which items feature the cat?](https://brianandtegan.com/shop/cat-gifts/)
+
+The gift guide covers 18 designs. There are stickers, 11 oz ceramic mugs, shirts and a 50 by 60 inch throw. Open a size link for a specific shirt. Fourthwall shows current availability and calculates shipping at checkout.
+
+## [What leaves my browser?](https://brianandtegan.com/visits/)
+
+Loading a page requests it from the host. The free tools work on the files or text you select in your browser. Cloud storage may fetch a copy when you open a file. Saved reports and clipboard history can keep personal information after you leave the page.
+
+The homepage and shopping guides use Cloudflare Web Analytics for aggregate visits and performance. They skip that script when your browser signals Global Privacy Control or Do Not Track. The free tools and offline downloads leave the script out.
+
+## [How can I follow a single subject?](https://brianandtegan.com/tools/#follow)
+
+Use [3D printing](https://brianandtegan.com/printing.xml) or [file checks and backups](https://brianandtegan.com/file-checks.xml) in an RSS reader. For all workshop entries, choose one format from [RSS](https://brianandtegan.com/workshop.xml), [Atom](https://brianandtegan.com/workshop-atom.xml) or [JSON Feed](https://brianandtegan.com/workshop.json). The three complete feeds carry the same stories.
