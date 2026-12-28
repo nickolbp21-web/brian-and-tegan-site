@@ -70,6 +70,14 @@ Two plates of five take 6,566 seconds. That is 7 minutes 1 second longer than th
 
 Try another printer profile or add a wait between runs. The tool compares all 42 ways to split ten identical pieces by batch size. The [spacer in millimeters](https://brianandtegan.com/tools/3d-print-batch-times/spacer-mm.3mf) is the model behind the estimates. These figures describe one printer working in sequence. They do not measure the likelihood of failure.
 
+## [Can I reprint a plate before pickup?](https://brianandtegan.com/tools/3d-print-finish-time/)
+
+The free 3D print finish time calculator compares two plans for one printer. Use the total time of one sliced plate, the number of identical plates and a changeover between runs. Add finishing once at the end. A full repeat adds one plate and one changeover. Subtract the total from pickup for the last possible start.
+
+Ten A1 mini spacers starting at 13:30 with five minutes between plates and ten to pack are ready at 15:22:25 in one run or 15:34:26 in two runs of five. Repeat a whole plate and the times become 17:09:50 and 16:34:09. For a 17:00 pickup, the last starts allowing a repeat are 13:20:10 and 13:55:51. These are slicer estimates.
+
+Enter the time manually or read a Bambu Studio G-code header or sliced 3MF locally. The text download lists starts and stops in the device time zone. It omits file names and printer instructions.
+
 ## [Why are two 9.2 g prints sometimes $2?](https://brianandtegan.com/tools/library-3d-printing-cost/)
 
 Suppose the rate is five cents per whole gram rounded up, with a $1 minimum per bill. Each job rounds to 10 g and starts at 50 cents. Two separate minimum charges bring the pair to $2. On one eligible bill, 18.4 g rounds to 19 g. The 95-cent charge rises to $1 once.

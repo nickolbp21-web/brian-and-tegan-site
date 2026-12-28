@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>3D print finish time calculator | Latest start with a retry</title>
+<meta name="description" content="Calculate when your 3D print will finish and how late you can start. Compare two batch sizes with a full retry. Type a time or open a Bambu slice locally.">
+<link rel="canonical" href="https://brianandtegan.com/tools/3d-print-finish-time/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/3d-print-finish-time/">
+<meta property="og:title" content="Can you reprint a failed plate before pickup?">
+<meta property="og:description" content="One plate of ten or two plates of five? Try the same order two ways and see the latest start allowing a full reprint.">
+<meta property="og:image" content="https://brianandtegan.com/tools/3d-print-finish-time/deadline.png">
+<meta property="og:image:alt" content="Pickup at 17:00. With a repeat, printing ten spacers at once misses by 9 min 50 s. Plates of five finish 25 min 51 s early.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="stylesheet" href="plan.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "3D print finish time calculator",
+  "url": "https://brianandtegan.com/tools/3d-print-finish-time/",
+  "description": "Calculate a print finish time and latest start before pickup. Compare two batch sizes on one printer and allow a full plate repeat, changeovers and finishing.",
+  "image": "https://brianandtegan.com/tools/3d-print-finish-time/deadline.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "browserRequirements": "Current browser with JavaScript. Web Workers needed to import a slice.",
+  "isAccessibleForFree": true,
+  "publisher": {"@type":"Organization","@id":"https://brianandtegan.com/#publisher","name":"Brian & Tegan","url":"https://brianandtegan.com/"},
+  "offers": {"@type":"Offer","price":0,"priceCurrency":"USD","url":"https://brianandtegan.com/tools/3d-print-finish-time/"},
+  "inLanguage": "en",
+  "mainEntityOfPage": {"@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+    {"@type":"ListItem","position":2,"name":"3D print finish time calculator","item":"https://brianandtegan.com/tools/3d-print-finish-time/"}
+  ]}}
+}
+</script>
+<script type="module" src="plan.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to calculator</a>
+<header><a href="/tools/">← Free workshop tools</a><a href="#example">The 5 pm test</a><a href="#files">File limits</a></header>
+<main>
+ <div class="intro">
+  <h1>3D print finish time calculator</h1>
+  <p>When can you promise pickup if a whole plate goes wrong? Compare two ways to run the same order on one printer. Free, no login. Files stay on your device.</p>
+ </div>
+ <section id="work" aria-label="Print schedule" tabindex="-1">
+  <p id="fallback">Turn on JavaScript to calculate a schedule, or use the <a href="#example">worked example and formula</a>.</p>
+  <div id="app" hidden>
+   <div class="row">
+    <button type="button" id="new">New job</button>
+    <button type="button" id="exampleLoad" class="plain">Load 5 pm example</button>
+    <a class="jump" href="#times">See times ↓</a>
+    <span id="zone"></span>
+   </div>
+   <p id="short" aria-hidden="true"></p>
+   <div class="split">
+    <form id="inputs" autocomplete="off" novalidate>
+     <fieldset id="deadline">
+      <legend>Job window</legend>
+      <div class="date">
+       <span>Start</span>
+       <input id="startDate" type="date" min="2000-01-01" max="2099-12-31" aria-label="Start date" required>
+       <input id="startTime" type="time" aria-label="Start time" required>
+       <span>Pickup</span>
+       <input id="dueDate" type="date" min="2000-01-01" max="2099-12-31" aria-label="Pickup date" required>
+       <input id="dueTime" type="time" aria-label="Pickup time" required>
+      </div>
+      <button type="button" id="now" class="plain">Start next minute</button>
+      <div class="amounts">
+       <label>Between plates <small>(min)</small><input id="gap" type="text" inputmode="numeric" value="5"></label>
+       <label>After last plate <small>(min)</small><input id="finish" type="text" inputmode="numeric" value="10"></label>
+      </div>
+     </fieldset>
+     <p class="note">Enter the slicer’s <strong>total time for one plate</strong> and how many of that plate you need. Include the changeover between runs and finishing once at the end.</p>
+     <fieldset id="planA" class="plan">
+      <legend>Plan A<span id="Aexample" class="caption"> · Ten spacers on one plate</span></legend>
+      <div class="parts">
+       <label>Hours<input id="AHours" type="text" inputmode="numeric" value="1"></label>
+       <label>Minutes<input id="AMin" type="text" inputmode="numeric" value="42"></label>
+       <label>Seconds<input id="ASec" type="text" inputmode="numeric" value="25"></label>
+       <label>Plates<input id="ACount" type="text" inputmode="numeric" value="1"></label>
+      </div>
+      <div class="picker">
+       <input type="file" id="Afile" accept=".gcode,.3mf" hidden>
+       <button type="button" id="Aopen" class="plain" aria-label="Open a Bambu slice for plan A">Open a Bambu slice</button>
+       <button type="button" id="Acancel" class="plain" hidden>Use manual time</button>
+       <label id="Awhich" hidden>Use one plate’s time<select id="Aplate"></select></label>
+       <p id="Astatus" class="fileStatus" role="status"></p>
+      </div>
+     </fieldset>
+     <label class="tick"><input id="compare" type="checkbox" checked aria-controls="planB">Compare another batch size</label>
+     <fieldset id="planB" class="plan">
+      <legend>Plan B<span id="Bexample" class="caption"> · Five spacers per plate</span></legend>
+      <div class="parts">
+       <label>Hours<input id="BHours" type="text" inputmode="numeric" value="0"></label>
+       <label>Minutes<input id="BMin" type="text" inputmode="numeric" value="54"></label>
+       <label>Seconds<input id="BSec" type="text" inputmode="numeric" value="43"></label>
+       <label>Plates<input id="BCount" type="text" inputmode="numeric" value="2"></label>
+      </div>
+      <div class="picker">
+       <input type="file" id="Bfile" accept=".gcode,.3mf" hidden>
+       <button type="button" id="Bopen" class="plain" aria-label="Open a Bambu slice for plan B">Open a Bambu slice</button>
+       <button type="button" id="Bcancel" class="plain" hidden>Use manual time</button>
+       <label id="Bwhich" hidden>Use one plate’s time<select id="Bplate"></select></label>
+       <p id="Bstatus" class="fileStatus" role="status"></p>
+      </div>
+     </fieldset>
+     <p id="inline" aria-hidden="true" hidden></p>
+     <p class="hint">Type times from any slicer or drop one Bambu .3mf or .gcode on a plan. <a href="#files">Which files work?</a></p>
+     <a class="jump" href="#times">See times ↓</a>
+    </form>
+    <section id="times" aria-label="Results" tabindex="-1">
+     <p role="status" id="problem" hidden></p>
+     <div id="valid" hidden>
+      <div id="exampleInfo">Ten spacers · A1 mini · Slicer estimates</div>
+      <p id="range"></p>
+      <h2 id="headline" aria-live="polite" aria-atomic="true"></h2>
+      <p id="clocks" hidden>Times include the local UTC offset because the clock changes. The bars show elapsed time.</p>
+      <div class="legend"><span class="run">Print</span><span class="gap">Changeover</span><span class="retry">Retry</span><span class="finish">Finish</span><span class="mark">Pickup</span></div>
+      <div id="tracks"></div>
+      <div class="save">
+       <button type="button" id="save">Save schedule (.txt)</button>
+       <a href="#inputs">Edit times ↑</a>
+      </div>
+      <p class="hint">24-hour local time. The text file includes every start and stop. Estimates assume someone can change the plate on time. Allow extra time for delays.</p>
+      <p id="saved" role="status"></p>
+     </div>
+    </section>
+   </div>
+  </div>
+ </section>
+ <section class="story" id="example">
+  <div>
+   <h2>Ten spacers by 5 pm</h2>
+   <p>The printer is free from 1:30 pm. You need five minutes to turn it around between plates and ten minutes to finish and pack the order. Do you print ten together or five at a time?</p>
+   <p>One plate of ten wins by <strong>12 min 1 s</strong> if all goes well. Repeat a whole plate and the smaller batch is ready <strong>35 min 41 s sooner</strong>.</p>
+   <p>The times come from <a href="/tools/3d-print-batch-times/">30 Bambu Studio slices</a>. These two use the A1 mini profile, a 0.4 mm nozzle, 0.2 mm Standard and Bambu PLA Basic. They’re software estimates. We haven’t printed these parts.</p>
+  </div>
+  <div class="records">
+   <table>
+    <caption>Pickup at 17:00 · One printer</caption>
+    <thead><tr><th scope="col">Schedule</th><th scope="col">1 × 10</th><th scope="col">2 × 5</th></tr></thead>
+    <tbody>
+     <tr><th scope="row">Per plate</th><td>1:42:25</td><td>0:54:43</td></tr>
+     <tr><th scope="row">Printer stops</th><td>15:12:25</td><td>15:24:26</td></tr>
+     <tr><th scope="row">Packed</th><td>15:22:25</td><td>15:34:26</td></tr>
+     <tr><th scope="row">Packed after a retry</th><td>17:09:50</td><td>16:34:09</td></tr>
+     <tr><th scope="row">Last start with a retry</th><td>13:20:10</td><td>13:55:51</td></tr>
+    </tbody>
+   </table>
+   <p><a href="#work">Try your own times ↑</a></p>
+  </div>
+ </section>
+ <section class="cost">
+  <h2>What does a restart cost?</h2>
+  <div><p>The cost example uses four minutes of paid work on the first plate and two on a repeat. At those rates, ten spacers cost $4.31 before selling fees, or $7.78 with a full repeat. <a href="/tools/3d-print-cost-calculator/#ten-spacers">Change the rates</a> or <a href="/tools/filament/">compare two plates by weight and time</a>.</p>
+  <p>Need a price to send a customer? <a href="/shop/3d-printing-costs/">See a $28.08 quote for a different six-part job</a> in the $12 offline quote tool.</p></div>
+ </section>
+ <section class="details" id="files">
+  <h2>Using a sliced file</h2>
+  <div>
+   <details open>
+    <summary>Should I use model time or total time?</summary>
+    <p>Use the total for the plate. For one A1 mini spacer, Bambu Studio showed 10 min 27 s of model printing and 16 min 26 s total. Using the shorter number ten times would miss 59 min 50 s. That gap depends on your settings. Don’t add it again to the total.</p>
+   </details>
+   <details>
+    <summary>Can I load a G-code or 3MF file?</summary>
+    <p>For plain Bambu Studio .gcode, the reader looks for a total in the first 32 KiB of the header. A sliced Bambu .gcode.3mf or .3mf can be up to 32 MiB with a slice summary up to 512 KiB and up to 64 plate entries. Choose one if the archive lists several.</p>
+    <p>A plain STL or unsliced project has no plate time. Slice it in the printer profile you’ll use and type the total. Check imported times against the slicer. A changed file or printer setting can make a stored estimate stale.</p>
+    <p>There’s no upload, sign-in or printer connection. The browser reads time estimates locally and never runs G-code. The downloaded schedule omits the file name and printer instructions.</p>
+   </details>
+   <details>
+    <summary>How do I find the latest start time?</summary>
+    <p>Multiply the plate time by the number of plates. Add one fewer changeover than plates, then add finishing once. For a full retry, add one more changeover and one more plate. Subtract that duration from pickup.</p>
+    <p>For plan B the three runs take 2 h 44 min 9 s. Two changes and packing add 20 minutes. Count back 3 h 4 min 9 s from 17:00 to get 13:55:51. If your timer only accepts minutes, round the start down.</p>
+   </details>
+   <details>
+    <summary>What about an overnight print or several printers?</summary>
+    <p>Set a later pickup date for an overnight run. Both times use your device’s time zone. If the local clock skips a time or uses it twice, choose a different start or pickup. The calculator counts actual elapsed seconds between them.</p>
+    <p>Each plan uses one printer and identical runs. You can compare up to 99 plates per plan over a period of up to 366 days including the extra run. It doesn’t model parallel printers, repairs, changing materials or time away from the machine.</p>
+   </details>
+  </div>
+ </section>
+</main>
+<footer><a href="/tools/">All free tools</a><a href="/shop/3d-printing-costs/">Quote a batch</a><a href="/printing.xml">Printing RSS</a><a href="/about/">About the workshop</a></footer>
+</body>
+</html>

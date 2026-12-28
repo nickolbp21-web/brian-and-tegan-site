@@ -1,6 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://brianandtegan.com/tools/3d-print-finish-time/</loc>
+    <lastmod>2026-12-28T15:57:09Z</lastmod>
+  </url>
+  <url>
     <loc>https://brianandtegan.com/tools/stl-viewer/</loc>
     <lastmod>2026-12-28T15:16:23Z</lastmod>
     <image:image>
@@ -23,9 +27,12 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/</loc>
-    <lastmod>2026-12-28T15:16:23Z</lastmod>
+    <lastmod>2026-12-28T15:58:16Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/initials/example.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/3d-print-finish-time/deadline.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/3mf-to-stl/three-tags.png</image:loc>
@@ -65,7 +72,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/3d-print-batch-times/</loc>
-    <lastmod>2026-12-28T12:16:17Z</lastmod>
+    <lastmod>2026-12-28T15:57:09Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/spare-drawer-lab.png</image:loc>
     </image:image>
@@ -99,7 +106,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/3d-print-cost-calculator/</loc>
-    <lastmod>2026-12-28T15:28:36Z</lastmod>
+    <lastmod>2026-12-28T15:57:09Z</lastmod>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/compare-two-files/</loc>
@@ -125,7 +132,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/filament/</loc>
-    <lastmod>2026-12-28T14:50:25Z</lastmod>
+    <lastmod>2026-12-28T15:57:09Z</lastmod>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/homelab/</loc>

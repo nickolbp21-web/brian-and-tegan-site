@@ -5,11 +5,23 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-28T15:28:36Z</updated>
+  <updated>2026-12-28T15:57:09Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
   </author>
+  <entry>
+    <id>https://brianandtegan.com/tools/3d-print-finish-time/</id>
+    <title>Can a failed plate still make a 5 pm pickup?</title>
+    <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-finish-time/" type="text/html"/>
+    <published>2026-12-28T15:57:09Z</published>
+    <updated>2026-12-28T15:57:09Z</updated>
+    <summary type="text">One plate of ten is faster on the first try. Two plates of five leave 25 minutes 51 seconds to spare after a full repeat. Try the A1 mini slices or use your own time.</summary>
+    <media:thumbnail url="https://brianandtegan.com/tools/3d-print-finish-time/deadline.png" width="1200" height="630"/>
+    <category term="3D printing"/>
+    <category term="Scheduling"/>
+    <category term="Bambu Studio"/>
+  </entry>
   <entry>
     <id>https://brianandtegan.com/tools/stl-viewer/</id>
     <title>Can a 220 mm rail fit on a 180 mm bed?</title>
@@ -50,7 +62,7 @@
     <title>One plate of ten or two of five?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-batch-times/" type="text/html"/>
     <published>2026-12-28T12:09:50Z</published>
-    <updated>2026-12-28T12:16:17Z</updated>
+    <updated>2026-12-28T15:57:09Z</updated>
     <summary type="text">The second plate adds 7 minutes 1 second to the A1 mini estimate. Lose one complete plate and the two smaller runs save 40 minutes 41 seconds. Try all 42 ways to split ten identical spacers, with 30 Bambu Studio estimates, a source model and the raw CSV.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-batch-times/ten.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -133,7 +145,7 @@
     <title>What does one failed 3D print cost?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-cost-calculator/" type="text/html"/>
     <published>2026-12-28T07:08:15Z</published>
-    <updated>2026-12-28T15:28:36Z</updated>
+    <updated>2026-12-28T15:57:09Z</updated>
     <summary type="text">At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -230,7 +242,7 @@
     <title>When the seventh piece costs an extra plate</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/filament/" type="text/html"/>
     <published>2026-12-27T07:40:49Z</published>
-    <updated>2026-12-28T14:50:25Z</updated>
+    <updated>2026-12-28T15:57:09Z</updated>
     <summary type="text">Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
     <category term="3D printing"/>

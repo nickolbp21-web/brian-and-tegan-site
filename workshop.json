@@ -13,6 +13,20 @@
   "language": "en-US",
   "items": [
     {
+      "id": "https://brianandtegan.com/tools/3d-print-finish-time/",
+      "url": "https://brianandtegan.com/tools/3d-print-finish-time/",
+      "title": "Can a failed plate still make a 5 pm pickup?",
+      "content_text": "One plate of ten is faster on the first try. Two plates of five leave 25 minutes 51 seconds to spare after a full repeat. Try the A1 mini slices or use your own time.",
+      "date_published": "2026-12-28T15:57:09Z",
+      "date_modified": "2026-12-28T15:57:09Z",
+      "image": "https://brianandtegan.com/tools/3d-print-finish-time/deadline.png",
+      "tags": [
+        "3D printing",
+        "Scheduling",
+        "Bambu Studio"
+      ]
+    },
+    {
       "id": "https://brianandtegan.com/tools/stl-viewer/",
       "url": "https://brianandtegan.com/tools/stl-viewer/",
       "title": "Can a 220 mm rail fit on a 180 mm bed?",
@@ -59,7 +73,7 @@
       "title": "One plate of ten or two of five?",
       "content_text": "The second plate adds 7 minutes 1 second to the A1 mini estimate. Lose one complete plate and the two smaller runs save 40 minutes 41 seconds. Try all 42 ways to split ten identical spacers, with 30 Bambu Studio estimates, a source model and the raw CSV.",
       "date_published": "2026-12-28T12:09:50Z",
-      "date_modified": "2026-12-28T12:16:17Z",
+      "date_modified": "2026-12-28T15:57:09Z",
       "image": "https://brianandtegan.com/tools/3d-print-batch-times/ten.png",
       "tags": [
         "3D printing",
@@ -163,7 +177,7 @@
       "title": "What does one failed 3D print cost?",
       "content_text": "At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.",
       "date_published": "2026-12-28T07:08:15Z",
-      "date_modified": "2026-12-28T15:28:36Z",
+      "date_modified": "2026-12-28T15:57:09Z",
       "image": "https://brianandtegan.com/tools/3d-print-cost-calculator/example.png",
       "tags": [
         "3D printing",
@@ -278,7 +292,7 @@
       "title": "When the seventh piece costs an extra plate",
       "content_text": "Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.",
       "date_published": "2026-12-27T07:40:49Z",
-      "date_modified": "2026-12-28T14:50:25Z",
+      "date_modified": "2026-12-28T15:57:09Z",
       "image": "https://brianandtegan.com/tools/filament/plate-plan.png",
       "tags": [
         "3D printing",
