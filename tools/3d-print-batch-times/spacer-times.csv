@@ -1,0 +1,31 @@
+printer_profile,parts_on_plate,model_seconds,total_seconds,filament_grams,filament_mm,layer_count,nozzle_mm,layer_height_mm,infill_percent,infill_pattern,wall_loops,support,sequence,material,plate_setting,slicer,version
+A1 mini,1,627,986,5.70,1881.63,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,2,1208,1566,11.33,3739.53,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,3,1779,2138,16.96,5597.42,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,4,2353,2711,22.59,7455.31,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,5,2924,3283,28.23,9313.20,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,6,3498,3856,33.86,11171.10,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,7,4069,4428,39.49,13028.99,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,8,4643,5001,45.12,14886.88,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,9,5214,5573,50.75,16744.77,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1 mini,10,5787,6145,56.38,18602.66,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,1,655,1030,5.69,1877.76,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,2,1241,1616,11.32,3733.77,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,3,1813,2189,16.94,5589.79,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,4,2388,2763,22.57,7445.81,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,5,2961,3336,28.19,9301.82,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,6,3535,3911,33.82,11157.84,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,7,4108,4483,39.44,13013.85,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,8,4682,5058,45.07,14869.87,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,9,5255,5630,50.69,16725.89,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+A1,10,5829,6205,56.32,18581.90,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,1,535,970,5.95,1964.14,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,2,1058,1493,11.57,3818.57,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,3,1574,2010,17.19,5673.00,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,4,2092,2527,22.81,7527.43,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,5,2608,3043,28.43,9381.86,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,6,3126,3561,34.05,11236.29,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,7,3642,4077,39.67,13090.72,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,8,4159,4595,45.29,14945.15,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,9,4676,5111,50.91,16799.58,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65
+X1 Carbon,10,5193,5629,56.53,18654.01,32,0.4,0.20,15,grid,2,off,by layer,Bambu PLA Basic,Cool Plate,Bambu Studio,02.09.02.65

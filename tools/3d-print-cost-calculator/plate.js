@@ -129,17 +129,20 @@
     put('state','Example rates. Replace them with your own.');
     recalculate();
   });
-  function loadSpacer() {
-    // One public example only. Never parse or load a visitor's rate data from a URL.
+  function loadSpacer(ten = false) {
+    // Only two fixed public examples. Do not load rates or user data from a URL.
     const part = {quantity:'1',weight:'5.70',hours:'0',minutes:'17',waste:'0',work:'4',again:'2',
       other:'0',sale:'0',percent:'0',fixed:'0'};
+    if (ten) Object.assign(part,{quantity:'10',weight:'56.38',hours:'1',minutes:'43'});
     for (const el of fields) el.value = part[el.id] ?? el.defaultValue;
-    put('state','One spacer. Slicer estimate of 16 min 26 s rounded up to 17 minutes. Example rates, including four minutes of work.');
+    put('state',ten ? 'Ten spacers on one A1 mini plate. Slicer time of 1 h 42 min 25 s rounded up to 103 minutes. Four minutes of work for the batch.' : 'One spacer. Slicer estimate of 16 min 26 s rounded up to 17 minutes. Example rates, including four minutes of work.');
     recalculate();
   }
-  get('spacer').addEventListener('click',loadSpacer);
+  get('spacer').addEventListener('click',()=>loadSpacer());
+  get('ten-spacers').addEventListener('click',()=>loadSpacer(true));
   if (fields.some(el => el.value !== el.defaultValue)) changed();
   else if (location.hash==='#spacer') loadSpacer();
+  else if (location.hash==='#ten-spacers') loadSpacer(true);
   else recalculate();
   document.querySelector('.calc').hidden=false;document.querySelector('.calc').removeAttribute('inert');
 })();

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D print batch times | One plate of ten or two of five?</title>
+<meta name="description" content="One plate of ten or two of five? Compare 30 Bambu Studio estimates for the same spacer. See how one failed plate changes the finish time and download the CSV.">
+<link rel="canonical" href="https://brianandtegan.com/tools/3d-print-batch-times/">
+<link rel="alternate" type="application/rss+xml" title="Workshop examples" href="/workshop.xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://brianandtegan.com/tools/3d-print-batch-times/">
+<meta property="og:title" content="Is it faster to 3D print ten parts at once?">
+<meta property="og:description" content="Splitting one plate into two added seven minutes to an A1 mini estimate. Then we counted one lost plate. Try all 42 ways to split ten spacers.">
+<meta property="og:image" content="https://brianandtegan.com/tools/3d-print-batch-times/ten.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The two-column spacer layout. Two plates of five take seven minutes and one second longer than a single plate of ten.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="bench.css">
+<script src="split.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://brianandtegan.com/tools/3d-print-batch-times/#estimates",
+  "url": "https://brianandtegan.com/tools/3d-print-batch-times/",
+  "name": "Batch 3D print times for a slotted spacer on three Bambu Studio profiles",
+  "description": "30 Bambu Studio 02.09.02.65 estimates for one through ten identical 76.2 × 25.4 × 6.35 mm spacers on A1 mini, A1 and X1 Carbon profiles. Includes model and total times in seconds, filament in grams and millimeters, part count and slice settings. One plate per row. These are software estimates. No parts were printed.",
+  "datePublished": "2026-12-28",
+  "version": "1.0",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Spare Drawer Lab",
+    "url": "https://brianandtegan.com/tools/3d-print-batch-times/#maker",
+    "logo": "https://brianandtegan.com/tools/spare-drawer-lab.png"
+  },
+  "image": "https://brianandtegan.com/tools/3d-print-batch-times/ten.png",
+  "variableMeasured": [
+    "Parts per plate",
+    "Model printing time in seconds",
+    "Total estimated time in seconds",
+    "Filament weight in grams",
+    "Filament length in millimeters"
+  ],
+  "measurementTechnique": "Bambu Studio command-line slicing, by layer, 0.4 mm nozzle, 0.20 mm Standard, Bambu PLA Basic, 15% grid, two walls. The settings, source model and placement method are on this page.",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "text/csv",
+    "contentUrl": "https://brianandtegan.com/tools/3d-print-batch-times/spacer-times.csv"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://brianandtegan.com/tools/3d-print-batch-times/",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Workshop",
+          "item": "https://brianandtegan.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Batch print times",
+          "item": "https://brianandtegan.com/tools/3d-print-batch-times/"
+        }
+      ]
+    }
+  }
+}
+</script>
+</head>
+<body>
+<a href="#compare" class="skip">Skip to the comparison</a>
+<header>
+  <a class="credit" href="#maker">Spare Drawer Lab</a>
+  <nav aria-label="Workshop"><a href="/tools/">Free tools</a><a href="#estimates">Data &amp; files</a><a href="/shop/3d-printing-costs/">Quote tool</a></nav>
+</header>
+<main>
+  <div class="lead">
+    <div>
+      <p class="kicker">3D printing &nbsp; / &nbsp; Batch times &nbsp; / &nbsp; 28 Dec 2026</p>
+      <h1>Is it faster to 3D print ten parts at once?</h1>
+      <p class="standfirst">For this spacer, yes. Bambu Studio’s A1 mini estimate drops from <b>2 h 44 min</b> for ten separate jobs to <b>1 h 42 min</b> for one full batch.</p>
+      <p>Two plates of five take <strong>7 min 1 s</strong> longer than one plate of ten. If one batch fails at the end, the smaller plates save you <strong>40 min 41 s</strong> on the order.</p>
+      <p class="legend">Slicer estimates for one printer, with no waiting between runs. No physical prints.</p>
+    </div>
+    <figure>
+      <svg viewBox="0 0 206 204" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="tray-title">
+    <title id="tray-title">Ten slotted spacers in two columns of five, centered on the A1 mini print bed with 6 millimeters between neighbors.</title>
+    <defs>
+      <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse" x="13" y="4"><path d="M10 0H0V10" fill="none" stroke="#b6bdb7" stroke-width=".29"/></pattern>
+      <g id="piece">
+        <path fill-rule="evenodd" d="M12.7 0H63.5a12.7 12.7 0 0 1 0 25.4H12.7a12.7 12.7 0 0 1 0-25.4M8.731 12.7a3.969 3.969 0 1 0 7.938 0a3.969 3.969 0 1 0-7.938 0M44.45 8.731H63.5a3.969 3.969 0 0 1 0 7.938H44.45a3.969 3.969 0 0 1 0-7.938"/>
+        <path fill="none" stroke="#fff" opacity=".64" stroke-width=".35" d="M12.7 1H63.5a11.7 11.7 0 0 1 0 23.4H12.7a11.7 11.7 0 0 1 0-23.4M7.73 12.7a4.97 4.97 0 1 0 9.94 0a4.97 4.97 0 1 0-9.94 0M44.45 7.73H63.5a4.97 4.97 0 0 1 0 9.94H44.45a4.97 4.97 0 0 1 0-9.94"/>
+      </g>
+    </defs>
+    <rect x="13" y="4" width="180" height="180" fill="url(#grid)" stroke="currentColor" stroke-width=".42"/>
+    <g fill="#1a5559" transform="translate(13 4)">
+      <use href="#piece" x="10.8" y="14.5"/>
+      <use href="#piece" x="93" y="14.5"/>
+      <use href="#piece" x="10.8" y="45.9"/>
+      <use href="#piece" x="93" y="45.9"/>
+      <use href="#piece" x="10.8" y="77.3"/>
+      <use href="#piece" x="93" y="77.3"/>
+      <use href="#piece" x="10.8" y="108.7"/>
+      <use href="#piece" x="93" y="108.7"/>
+      <use href="#piece" x="10.8" y="140.1"/>
+      <use href="#piece" x="93" y="140.1"/>
+    </g>
+    <g class="dim" stroke="currentColor" stroke-width=".5" fill="none"><path d="M13 188v7m0-3.5H84m38 0H193m0-3.5v7M16 190l-3 1.5 3 1.5M190 190l3 1.5-3 1.5"/></g>
+    <text class="dim" fill="currentColor" x="103" y="194" font-size="7.4" font-family="monospace" text-anchor="middle">180 mm</text>
+  </svg>
+      <figcaption>A1 mini &nbsp; / &nbsp; 180 mm bed &nbsp; / &nbsp; 6 mm gaps</figcaption>
+    </figure>
+  </div>
+
+  <section id="compare" aria-labelledby="choose">
+    <h2 id="choose">How long between plates?</h2>
+    <p class="hint">On the A1 mini, try losing one plate. Change the wait from two minutes to three and watch which batch size wins.</p>
+    <div class="experiment" hidden>
+      <div class="controls">
+        <label>Printer profile
+          <select id="profile">
+            <option value="A1M">A1 mini</option>
+            <option value="A1">A1</option>
+            <option value="X1C">X1 Carbon</option>
+          </select>
+        </label>
+        <label>Wait between runs
+          <select id="delay">
+            <option value="0">None</option>
+            <option value="1">1 minute</option>
+            <option value="2">2 minutes</option>
+            <option value="3">3 minutes</option>
+            <option value="4">4 minutes</option>
+            <option value="5">5 minutes</option>
+            <option value="10">10 minutes</option>
+            <option value="15">15 minutes</option>
+            <option value="20">20 minutes</option>
+            <option value="30">30 minutes</option>
+            <option value="60">60 minutes</option>
+            <option value="120">120 minutes</option>
+          </select>
+        </label>
+        <label class="again"><input type="checkbox" id="redo"> <span>Lose the largest plate once and run it again</span></label>
+        <button id="reset" type="button">Reset</button>
+      </div>
+      <p id="location-note" class="hardcopy"></p>
+      <p id="total" aria-live="polite" aria-atomic="true"></p>
+      <div id="graph"></div>
+      <div id="color-key" class="key" aria-hidden="true"><span>Good plates</span><span class="lost">Lost plate</span><span class="gap">Waiting</span></div>
+      <p class="legend" id="detail"></p>
+      <p class="links"><a href="#compare" id="link">Link to this comparison</a><button id="copy" type="button">Copy link</button><span id="copied" role="status"></span></p>
+      <details id="all"><summary>See all 42 ways to split ten parts</summary>
+        <p>Each number is a good plate. “At risk” shows the longest single job. Ties favor less filament, then fewer runs. The totals include a single lost plate only when selected. Time is hours, minutes and seconds.</p>
+        <table class="ranked"><caption>Fastest to slowest</caption><thead><tr><th scope="col">Parts per plate</th><th scope="col">At risk</th><th scope="col">Total</th><th scope="col">PLA (g)</th></tr></thead><tbody id="ranking"></tbody></table>
+      </details>
+    </div>
+    <noscript><p>The table below shows both outcomes. Enable JavaScript to add a delay, switch profiles and compare the 42 ways to split the order.</p></noscript>
+    <p id="fallback" hidden>The interactive comparison couldn’t load. The recorded tables and downloads below still work.</p>
+  </section>
+  <section class="analysis" id="timing" aria-labelledby="ten-title">
+    <div>
+      <h2 id="ten-title">Where the hour goes</h2>
+      <p>In the A1 mini estimate, ten separate runs take <b>1 h 1 min 55 s</b> longer than a single batch. Most of that difference is outside the model printing time.</p>
+      <p>Subtract model time from total time for each job. Avoiding nine repeated starts saves <b>53 min 52 s</b> in that gap. The paths for the parts themselves account for the remaining <b>8 min 3 s</b>.</p>
+      <p>The filament difference is small. Ten singles use an estimated 57.00 g. A plate of ten uses 56.38 g, a saving of <b>0.62 g</b>.</p>
+    </div>
+    <div>
+      <table class="example">
+        <caption>Ten good spacers, A1 mini</caption>
+        <thead><tr><th scope="col">Plan</th><th scope="col">No loss</th><th scope="col">One loss</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1 plate of 10</th><td>1:42:25</td><td>3:24:50</td></tr>
+          <tr><th scope="row">2 plates of 5</th><td>1:49:26</td><td>2:44:09</td></tr>
+          <tr><th scope="row">5 plates of 2</th><td>2:10:30</td><td>2:36:36</td></tr>
+          <tr><th scope="row">10 singles</th><td>2:44:20</td><td>3:00:46</td></tr>
+        </tbody>
+      </table>
+      <p class="legend">Hours:minutes:seconds. No waiting. “One loss” adds another complete run of one plate. A failure caught early would cost less.</p>
+      <p>Try choosing a loss and three minutes between runs. Two plates of five now beat five pairs by <b>1 min 27 s</b>. With no wait, five pairs win by 7 min 33 s.</p>
+    </div>
+  </section>
+
+  <section class="quote" aria-labelledby="price">
+    <h2 id="price">What would you charge?</h2>
+    <div><p>The plastic for all ten costs about <b>$1.24</b> at $22 per kg. Try the A1 mini estimates with four minutes of hands-on work for the whole plate, then change the rates to yours.</p>
+    <p><a href="/tools/3d-print-cost-calculator/#ten-spacers">Price one plate of ten</a> <span>or</span> <a href="/tools/filament/">compare your own two slices</a>.</p>
+    <p class="legend">For a customer order, the <a href="/shop/3d-printing-costs/">$12 offline quote calculator</a> can save a customer estimate as HTML or print it to PDF. See the six-part example before buying.</p></div>
+  </section>
+
+  <section id="estimates" aria-labelledby="data-title">
+    <p class="kicker">Measurements &nbsp; / &nbsp; Version 1.0</p>
+    <h2 id="data-title">All 30 slicer estimates</h2>
+    <p class="hint">Batch 3D print times for a slotted spacer on three Bambu Studio profiles. Each row represents one plate. Read model and total time as hours:minutes:seconds. The CSV uses seconds and includes filament length in millimeters.</p>
+    <p class="files"><a href="spacer-times.csv" download>Download the 30 rows (CSV)</a><a href="spacer-mm.3mf" download>Download one spacer (3MF)</a></p>
+    <div class="observations">
+<table id="obs-A1M"><caption>A1 mini</caption><thead><tr><th scope="col">Parts</th><th scope="col">Model</th><th scope="col">Total</th><th scope="col">PLA (g)</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>0:10:27</td><td>0:16:26</td><td>5.70</td></tr>
+<tr><th scope="row">2</th><td>0:20:08</td><td>0:26:06</td><td>11.33</td></tr>
+<tr><th scope="row">3</th><td>0:29:39</td><td>0:35:38</td><td>16.96</td></tr>
+<tr><th scope="row">4</th><td>0:39:13</td><td>0:45:11</td><td>22.59</td></tr>
+<tr><th scope="row">5</th><td>0:48:44</td><td>0:54:43</td><td>28.23</td></tr>
+<tr><th scope="row">6</th><td>0:58:18</td><td>1:04:16</td><td>33.86</td></tr>
+<tr><th scope="row">7</th><td>1:07:49</td><td>1:13:48</td><td>39.49</td></tr>
+<tr><th scope="row">8</th><td>1:17:23</td><td>1:23:21</td><td>45.12</td></tr>
+<tr><th scope="row">9</th><td>1:26:54</td><td>1:32:53</td><td>50.75</td></tr>
+<tr><th scope="row">10</th><td>1:36:27</td><td>1:42:25</td><td>56.38</td></tr>
+</tbody></table>
+<table id="obs-A1"><caption>A1</caption><thead><tr><th scope="col">Parts</th><th scope="col">Model</th><th scope="col">Total</th><th scope="col">PLA (g)</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>0:10:55</td><td>0:17:10</td><td>5.69</td></tr>
+<tr><th scope="row">2</th><td>0:20:41</td><td>0:26:56</td><td>11.32</td></tr>
+<tr><th scope="row">3</th><td>0:30:13</td><td>0:36:29</td><td>16.94</td></tr>
+<tr><th scope="row">4</th><td>0:39:48</td><td>0:46:03</td><td>22.57</td></tr>
+<tr><th scope="row">5</th><td>0:49:21</td><td>0:55:36</td><td>28.19</td></tr>
+<tr><th scope="row">6</th><td>0:58:55</td><td>1:05:11</td><td>33.82</td></tr>
+<tr><th scope="row">7</th><td>1:08:28</td><td>1:14:43</td><td>39.44</td></tr>
+<tr><th scope="row">8</th><td>1:18:02</td><td>1:24:18</td><td>45.07</td></tr>
+<tr><th scope="row">9</th><td>1:27:35</td><td>1:33:50</td><td>50.69</td></tr>
+<tr><th scope="row">10</th><td>1:37:09</td><td>1:43:25</td><td>56.32</td></tr>
+</tbody></table>
+<table id="obs-X1C"><caption>X1 Carbon</caption><thead><tr><th scope="col">Parts</th><th scope="col">Model</th><th scope="col">Total</th><th scope="col">PLA (g)</th></tr></thead><tbody>
+<tr><th scope="row">1</th><td>0:08:55</td><td>0:16:10</td><td>5.95</td></tr>
+<tr><th scope="row">2</th><td>0:17:38</td><td>0:24:53</td><td>11.57</td></tr>
+<tr><th scope="row">3</th><td>0:26:14</td><td>0:33:30</td><td>17.19</td></tr>
+<tr><th scope="row">4</th><td>0:34:52</td><td>0:42:07</td><td>22.81</td></tr>
+<tr><th scope="row">5</th><td>0:43:28</td><td>0:50:43</td><td>28.43</td></tr>
+<tr><th scope="row">6</th><td>0:52:06</td><td>0:59:21</td><td>34.05</td></tr>
+<tr><th scope="row">7</th><td>1:00:42</td><td>1:07:57</td><td>39.67</td></tr>
+<tr><th scope="row">8</th><td>1:09:19</td><td>1:16:35</td><td>45.29</td></tr>
+<tr><th scope="row">9</th><td>1:17:56</td><td>1:25:11</td><td>50.91</td></tr>
+<tr><th scope="row">10</th><td>1:26:33</td><td>1:33:49</td><td>56.53</td></tr>
+</tbody></table>
+    </div>
+  </section>
+  <section id="method" aria-labelledby="how">
+    <h2 id="how">Repeat the comparison</h2>
+    <div class="method">
+      <div>
+        <h3>Keep the shape and scale fixed</h3>
+        <p>Open the 3MF above as geometry. It contains one solid, with no printer settings or machine instructions. Its outside dimensions are 76.2 × 25.4 × 6.35 mm. You can also <a href="/tools/stl-to-3mf/">start with the original STL</a> and select inches.</p>
+        <p>Leave the spacer flat with the long edge along X and the round hole on the left. Make one to ten copies. Center the group with two parts in each row and 6 mm between their outside edges. Center an odd last part in its own row at the high-Y end. Leave automatic arrangement off.</p>
+        <h3>Match the profiles</h3>
+        <p>We used <a href="https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage">Bambu Studio’s command line</a>, version 02.09.02.65, with its bundled A1 mini, A1 and X1 Carbon profiles, 0.4 mm nozzles, Bambu PLA Basic and 0.20 mm Standard. We sliced by layer, with 15% grid infill, two walls and no supports.</p>
+        <p>The exported settings said Cool Plate. That identifies the test setting. Use the correct plate profile for your own printer. The A1 series reported a time-lapse compatibility notice. We didn’t use time-lapse.</p>
+      </div>
+      <div>
+        <h3>Check what the slicer included</h3>
+        <p>We read model time, total time, grams and filament length from each slice. We checked total time and weight against the plate summary and found outer-wall paths in all 32 layers for every copy. A second slice of one, five and ten spacers on each profile matched all four readings.</p>
+        <h3>Compare like with like</h3>
+        <p>We grouped the ten good parts into plates without counting a different order as a new plan. That gives 42 combinations. The comparison adds each plate’s total time. A lost plate adds one complete copy of the longest run. A selected wait applies between runs, including a restart after a loss.</p>
+        <p>All runs use the same printer in sequence. The estimate ends with the last run. Changing the material, calibration, arrangement or part can change the outcome. The example makes no prediction about the likelihood of failure.</p>
+        <p><a href="https://3dprinting.stackexchange.com/questions/3661/would-3d-printing-multiple-copies-at-once-saves-time">The maker question behind this comparison</a></p>
+      </div>
+    </div>
+  </section>
+  <aside id="maker" aria-labelledby="author">
+    <img src="/tools/spare-drawer-lab.png" width="720" height="720" loading="lazy" alt="Three tag models spelling Spare Drawer Lab">
+    <div><h2 id="author">Spare Drawer Lab</h2>
+    <p>We publish small tools for print jobs in the <a href="/tools/">Brian &amp; Tegan workshop</a>. Try the <a href="/tools/3mf-to-stl/">3MF viewer</a> to inspect a single part on a crowded plate, or <a href="/tools/initials/">size a bag tag</a> before a team order.</p>
+    <p class="legend">This comparison runs in your browser. No model upload, sign-in, saved entries or analytics.</p></div>
+  </aside>
+</main>
+<footer><a href="/tools/">Workshop</a><a href="/shop/">Downloads</a><a href="/workshop.xml">RSS feed</a><a href="/visits/">Privacy</a></footer>
+</body>
+</html>
