@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Brian &amp; Tegan workshop | File checks</title>
+    <link>https://brianandtegan.com/tools/</link>
+    <description>Compare spreadsheet rows, check a copy byte by byte and practice restoring files. Worked examples and tools that run locally.</description>
+    <language>en-US</language>
+    <lastBuildDate>Mon, 28 Dec 2026 13:31:08 GMT</lastBuildDate>
+    <category>File comparison</category>
+    <category>Backups</category>
+    <atom:link href="https://brianandtegan.com/file-checks.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Compare Excel files by ID after a list gets sorted</title>
+      <link>https://brianandtegan.com/tools/compare-excel-files/</link>
+      <description>Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-excel-files/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/compare-excel-files/roster-changes.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <category>File comparison</category>
+      <category>Spreadsheets</category>
+      <category>3D printing</category>
+      <pubDate>Mon, 28 Dec 2026 13:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The line breaks changed. So did the screw length.</title>
+      <link>https://brianandtegan.com/tools/compare-text/</link>
+      <description>A Windows parts list uses CRLF and the revision uses LF. Hide the differences that only affect line endings and one change remains. The third line now calls for a 16 mm screw instead of 12 mm. Try both lists, then compare two local texts or UTF-8 files.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-text/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/compare-text/parts-list.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <category>File comparison</category>
+      <category>Text editing</category>
+      <pubDate>Mon, 28 Dec 2026 09:11:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>Two files named Labels.csv, one wrong name</title>
+      <link>https://brianandtegan.com/tools/compare-two-files/</link>
+      <description>Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-two-files/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/compare-two-files/example.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <category>File comparison</category>
+      <category>Backups</category>
+      <pubDate>Mon, 28 Dec 2026 06:56:52 GMT</pubDate>
+    </item>
+    <item>
+      <title>Both folders hold seven files. One is missing the interview.</title>
+      <link>https://brianandtegan.com/shop/backup-folder-check/</link>
+      <description>Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/backup-folder-check/</guid>
+      <media:thumbnail url="https://brianandtegan.com/shop/backup-folder-check/comparison.png" width="1200" height="1200"/>
+      <atom:updated>2026-12-28T09:12:27Z</atom:updated>
+      <category>Backups</category>
+      <category>File comparison</category>
+      <pubDate>Mon, 28 Dec 2026 00:11:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Which backup can return a borrowed card reader?</title>
+      <link>https://brianandtegan.com/tools/homelab/</link>
+      <description>Three copies of a catalogue open. A paper loan record tells you what to look for. Try the free restore exercise or take the sample files to a separate test folder.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/homelab/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/homelab/book.png" width="1350" height="1800"/>
+      <atom:updated>2026-12-27T10:25:28Z</atom:updated>
+      <category>Homelab</category>
+      <category>Backups</category>
+      <pubDate>Sun, 27 Dec 2026 10:25:28 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Brian &amp; Tegan workshop | 3D printing</title>
+    <link>https://brianandtegan.com/tools/</link>
+    <description>Compare print times, fix model dimensions and price a job. Includes sample models and slicer estimates.</description>
+    <language>en-US</language>
+    <lastBuildDate>Mon, 28 Dec 2026 13:31:08 GMT</lastBuildDate>
+    <category>3D printing</category>
+    <atom:link href="https://brianandtegan.com/printing.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Compare Excel files by ID after a list gets sorted</title>
+      <link>https://brianandtegan.com/tools/compare-excel-files/</link>
+      <description>Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-excel-files/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/compare-excel-files/roster-changes.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <category>File comparison</category>
+      <category>Spreadsheets</category>
+      <category>3D printing</category>
+      <pubDate>Mon, 28 Dec 2026 13:02:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>One plate of ten or two of five?</title>
+      <link>https://brianandtegan.com/tools/3d-print-batch-times/</link>
+      <description>The second plate adds 7 minutes 1 second to the A1 mini estimate. Lose one complete plate and the two smaller runs save 40 minutes 41 seconds. Try all 42 ways to split ten identical spacers, with 30 Bambu Studio estimates, a source model and the raw CSV.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-batch-times/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/3d-print-batch-times/ten.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <category>3D printing</category>
+      <category>Slicer estimates</category>
+      <category>Data</category>
+      <pubDate>Mon, 28 Dec 2026 12:09:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>A three-inch spacer that opened at 3 mm</title>
+      <link>https://brianandtegan.com/tools/stl-to-3mf/</link>
+      <description>Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/stl-to-3mf/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/stl-to-3mf/spacer.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <category>3D printing</category>
+      <category>File conversion</category>
+      <category>3MF</category>
+      <pubDate>Mon, 28 Dec 2026 11:26:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>How to save just one STL from a 3MF plate</title>
+      <link>https://brianandtegan.com/tools/3mf-to-stl/</link>
+      <description>Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/3mf-to-stl/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/3mf-to-stl/three-tags.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T11:30:29Z</atom:updated>
+      <category>3D printing</category>
+      <category>File conversion</category>
+      <category>STL</category>
+      <pubDate>Mon, 28 Dec 2026 10:29:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>Do two 9.2 gram prints cost $1 or $2?</title>
+      <link>https://brianandtegan.com/tools/library-3d-printing-cost/</link>
+      <description>The minimum applies to each bill. Under a 5-cent rate with whole grams rounded up, two separate 9.2 g jobs cost $2 at a $1 minimum. The same amount on one bill would cost $1. Check when a price changes using five library examples or share your own rates.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/library-3d-printing-cost/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T09:58:02Z</atom:updated>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <category>Libraries</category>
+      <pubDate>Mon, 28 Dec 2026 09:57:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a $24 3D print order cover a reprint?</title>
+      <link>https://brianandtegan.com/watch/3d-print-pricing/</link>
+      <description>Watch a 38-second comparison of four order prices. A second run puts the buyer’s $24 offer $4.81 below cost. The $28.08 quote still loses 93 cents. See the prices that cover two runs and keep a 30 percent margin, with a transcript and a per-piece example.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/watch/3d-print-pricing/</guid>
+      <media:thumbnail url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png" width="1260" height="1680"/>
+      <atom:updated>2026-12-28T09:37:40Z</atom:updated>
+      <enclosure url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4" length="2917465" type="video/mp4"/>
+      <media:content medium="video" url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4" fileSize="2917465" type="video/mp4" duration="38" width="1260" height="1680">
+        <media:title>Can a $24 3D print order cover a reprint?</media:title>
+        <media:description>Watch a $24 order for six cable guides go from $4.55 left to a $4.81 loss. Compare the price that covers a reprint with one that keeps a 30% margin.</media:description>
+        <media:thumbnail url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png"/>
+      </media:content>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <category>Workshop video</category>
+      <pubDate>Mon, 28 Dec 2026 09:37:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>What does one failed 3D print cost?</title>
+      <link>https://brianandtegan.com/tools/3d-print-cost-calculator/</link>
+      <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a $24 order absorb one failed plate?</title>
+      <link>https://brianandtegan.com/shop/3d-printing-costs/</link>
+      <description>Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/3d-printing-costs/</guid>
+      <media:thumbnail url="https://brianandtegan.com/shop/3d-printing-costs/offer.png" width="1200" height="1200"/>
+      <atom:updated>2026-12-28T09:37:40Z</atom:updated>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <pubDate>Sun, 27 Dec 2026 23:26:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>Make one bag tag with initials and a number</title>
+      <link>https://brianandtegan.com/tools/initials/</link>
+      <description>Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/initials/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/initials/example.jpg" width="1200" height="630"/>
+      <atom:updated>2026-12-27T16:31:14Z</atom:updated>
+      <category>3D printing</category>
+      <category>Bag tags</category>
+      <pubDate>Sun, 27 Dec 2026 16:31:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>A revised team order only needs three replacement tags</title>
+      <link>https://brianandtegan.com/shop/roster-tags/</link>
+      <description>Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/roster-tags/</guid>
+      <media:thumbnail url="https://brianandtegan.com/shop/roster-tags/team-tags.jpg" width="1320" height="880"/>
+      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <category>3D printing</category>
+      <category>Bag tags</category>
+      <pubDate>Sun, 27 Dec 2026 16:04:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>When the seventh piece costs an extra plate</title>
+      <link>https://brianandtegan.com/tools/filament/</link>
+      <description>Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/filament/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <category>3D printing</category>
+      <category>Filament</category>
+      <pubDate>Sun, 27 Dec 2026 07:40:49 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

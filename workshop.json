@@ -1,0 +1,262 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Brian & Tegan workshop",
+  "description": "Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.",
+  "home_page_url": "https://brianandtegan.com/tools/",
+  "feed_url": "https://brianandtegan.com/workshop.json",
+  "authors": [
+    {
+      "name": "Brian & Tegan",
+      "url": "https://brianandtegan.com/tools/"
+    }
+  ],
+  "language": "en-US",
+  "items": [
+    {
+      "id": "https://brianandtegan.com/tools/compare-excel-files/",
+      "url": "https://brianandtegan.com/tools/compare-excel-files/",
+      "title": "Compare Excel files by ID after a list gets sorted",
+      "content_text": "Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.",
+      "date_published": "2026-12-28T13:02:00Z",
+      "date_modified": "2026-12-28T13:05:01Z",
+      "image": "https://brianandtegan.com/tools/compare-excel-files/roster-changes.png",
+      "tags": [
+        "File comparison",
+        "Spreadsheets",
+        "3D printing"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/3d-print-batch-times/",
+      "url": "https://brianandtegan.com/tools/3d-print-batch-times/",
+      "title": "One plate of ten or two of five?",
+      "content_text": "The second plate adds 7 minutes 1 second to the A1 mini estimate. Lose one complete plate and the two smaller runs save 40 minutes 41 seconds. Try all 42 ways to split ten identical spacers, with 30 Bambu Studio estimates, a source model and the raw CSV.",
+      "date_published": "2026-12-28T12:09:50Z",
+      "date_modified": "2026-12-28T12:16:17Z",
+      "image": "https://brianandtegan.com/tools/3d-print-batch-times/ten.png",
+      "tags": [
+        "3D printing",
+        "Slicer estimates",
+        "Data"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/stl-to-3mf/",
+      "url": "https://brianandtegan.com/tools/stl-to-3mf/",
+      "title": "A three-inch spacer that opened at 3 mm",
+      "content_text": "Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.",
+      "date_published": "2026-12-28T11:26:44Z",
+      "date_modified": "2026-12-28T12:16:17Z",
+      "image": "https://brianandtegan.com/tools/stl-to-3mf/spacer.png",
+      "tags": [
+        "3D printing",
+        "File conversion",
+        "3MF"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/3mf-to-stl/",
+      "url": "https://brianandtegan.com/tools/3mf-to-stl/",
+      "title": "How to save just one STL from a 3MF plate",
+      "content_text": "Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.",
+      "date_published": "2026-12-28T10:29:42Z",
+      "date_modified": "2026-12-28T11:30:29Z",
+      "image": "https://brianandtegan.com/tools/3mf-to-stl/three-tags.png",
+      "tags": [
+        "3D printing",
+        "File conversion",
+        "STL"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/library-3d-printing-cost/",
+      "url": "https://brianandtegan.com/tools/library-3d-printing-cost/",
+      "title": "Do two 9.2 gram prints cost $1 or $2?",
+      "content_text": "The minimum applies to each bill. Under a 5-cent rate with whole grams rounded up, two separate 9.2 g jobs cost $2 at a $1 minimum. The same amount on one bill would cost $1. Check when a price changes using five library examples or share your own rates.",
+      "date_published": "2026-12-28T09:57:49Z",
+      "date_modified": "2026-12-28T09:58:02Z",
+      "image": "https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png",
+      "tags": [
+        "3D printing",
+        "Cost estimation",
+        "Libraries"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/watch/3d-print-pricing/",
+      "url": "https://brianandtegan.com/watch/3d-print-pricing/",
+      "title": "Can a $24 3D print order cover a reprint?",
+      "content_text": "Watch a 38-second comparison of four order prices. A second run puts the buyer’s $24 offer $4.81 below cost. The $28.08 quote still loses 93 cents. See the prices that cover two runs and keep a 30 percent margin, with a transcript and a per-piece example.",
+      "date_published": "2026-12-28T09:37:12Z",
+      "date_modified": "2026-12-28T09:37:40Z",
+      "image": "https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png",
+      "tags": [
+        "3D printing",
+        "Cost estimation",
+        "Workshop video"
+      ],
+      "attachments": [
+        {
+          "url": "https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4",
+          "mime_type": "video/mp4",
+          "size_in_bytes": 2917465,
+          "duration_in_seconds": 38
+        }
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/compare-text/",
+      "url": "https://brianandtegan.com/tools/compare-text/",
+      "title": "The line breaks changed. So did the screw length.",
+      "content_text": "A Windows parts list uses CRLF and the revision uses LF. Hide the differences that only affect line endings and one change remains. The third line now calls for a 16 mm screw instead of 12 mm. Try both lists, then compare two local texts or UTF-8 files.",
+      "date_published": "2026-12-28T09:11:35Z",
+      "date_modified": "2026-12-28T13:05:01Z",
+      "image": "https://brianandtegan.com/tools/compare-text/parts-list.png",
+      "tags": [
+        "File comparison",
+        "Text editing"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/home-network-diagram/",
+      "url": "https://brianandtegan.com/tools/home-network-diagram/",
+      "title": "Can the laptop still reach the printer?",
+      "content_text": "The printer still has a local path when internet service drops. Try the desk switch instead. Edit the diagram in your browser and keep a printable copy.",
+      "date_published": "2026-12-28T08:04:29Z",
+      "date_modified": "2026-12-28T08:04:29Z",
+      "image": "https://brianandtegan.com/tools/home-network-diagram/printer-path.png",
+      "tags": [
+        "Homelab",
+        "Network diagrams"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/3d-print-cost-calculator/",
+      "url": "https://brianandtegan.com/tools/3d-print-cost-calculator/",
+      "title": "What does one failed 3D print cost?",
+      "content_text": "At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.",
+      "date_published": "2026-12-28T07:08:15Z",
+      "date_modified": "2026-12-28T12:16:17Z",
+      "image": "https://brianandtegan.com/tools/3d-print-cost-calculator/example.png",
+      "tags": [
+        "3D printing",
+        "Cost estimation"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/compare-two-files/",
+      "url": "https://brianandtegan.com/tools/compare-two-files/",
+      "title": "Two files named Labels.csv, one wrong name",
+      "content_text": "Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.",
+      "date_published": "2026-12-28T06:56:52Z",
+      "date_modified": "2026-12-28T13:05:01Z",
+      "image": "https://brianandtegan.com/tools/compare-two-files/example.png",
+      "tags": [
+        "File comparison",
+        "Backups"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/shop/social-media-deliverables/",
+      "url": "https://brianandtegan.com/shop/social-media-deliverables/",
+      "title": "Six rows, four posts and a correction for the client",
+      "content_text": "A reposted link and a scheduled Reel inflate a June report. Toggle the correction, then open each version of the client report to see which number changed and why.",
+      "date_published": "2026-12-28T03:24:24Z",
+      "date_modified": "2026-12-28T03:24:24Z",
+      "image": "https://brianandtegan.com/shop/social-media-deliverables/sample.png",
+      "tags": [
+        "Social media reporting"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/post-links/",
+      "url": "https://brianandtegan.com/tools/post-links/",
+      "title": "Find the same Reel in two different URLs",
+      "content_text": "An Instagram post can appear in your list with both /p/ and /reel/ paths. Try the example or paste up to 500 direct links. The free checker compares post IDs in your browser without opening the links.",
+      "date_published": "2026-12-28T03:21:06Z",
+      "date_modified": "2026-12-28T03:21:06Z",
+      "image": "https://brianandtegan.com/tools/post-links/example.png",
+      "tags": [
+        "Social media reporting"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/shop/backup-folder-check/",
+      "url": "https://brianandtegan.com/shop/backup-folder-check/",
+      "title": "Both folders hold seven files. One is missing the interview.",
+      "content_text": "Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.",
+      "date_published": "2026-12-28T00:11:40Z",
+      "date_modified": "2026-12-28T09:12:27Z",
+      "image": "https://brianandtegan.com/shop/backup-folder-check/comparison.png",
+      "tags": [
+        "Backups",
+        "File comparison"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/shop/3d-printing-costs/",
+      "url": "https://brianandtegan.com/shop/3d-printing-costs/",
+      "title": "Can a $24 order absorb one failed plate?",
+      "content_text": "Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.",
+      "date_published": "2026-12-27T23:26:46Z",
+      "date_modified": "2026-12-28T09:37:40Z",
+      "image": "https://brianandtegan.com/shop/3d-printing-costs/offer.png",
+      "tags": [
+        "3D printing",
+        "Cost estimation"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/initials/",
+      "url": "https://brianandtegan.com/tools/initials/",
+      "title": "Make one bag tag with initials and a number",
+      "content_text": "Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.",
+      "date_published": "2026-12-27T16:31:14Z",
+      "date_modified": "2026-12-27T16:31:14Z",
+      "image": "https://brianandtegan.com/tools/initials/example.jpg",
+      "tags": [
+        "3D printing",
+        "Bag tags"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/shop/roster-tags/",
+      "url": "https://brianandtegan.com/shop/roster-tags/",
+      "title": "A revised team order only needs three replacement tags",
+      "content_text": "Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.",
+      "date_published": "2026-12-27T16:04:14Z",
+      "date_modified": "2026-12-28T13:05:01Z",
+      "image": "https://brianandtegan.com/shop/roster-tags/team-tags.jpg",
+      "tags": [
+        "3D printing",
+        "Bag tags"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/homelab/",
+      "url": "https://brianandtegan.com/tools/homelab/",
+      "title": "Which backup can return a borrowed card reader?",
+      "content_text": "Three copies of a catalogue open. A paper loan record tells you what to look for. Try the free restore exercise or take the sample files to a separate test folder.",
+      "date_published": "2026-12-27T10:25:28Z",
+      "date_modified": "2026-12-27T10:25:28Z",
+      "image": "https://brianandtegan.com/tools/homelab/book.png",
+      "tags": [
+        "Homelab",
+        "Backups"
+      ]
+    },
+    {
+      "id": "https://brianandtegan.com/tools/filament/",
+      "url": "https://brianandtegan.com/tools/filament/",
+      "title": "When the seventh piece costs an extra plate",
+      "content_text": "Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.",
+      "date_published": "2026-12-27T07:40:49Z",
+      "date_modified": "2026-12-28T12:16:17Z",
+      "image": "https://brianandtegan.com/tools/filament/plate-plan.png",
+      "tags": [
+        "3D printing",
+        "Filament"
+      ]
+    }
+  ]
+}

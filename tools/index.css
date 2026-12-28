@@ -67,3 +67,16 @@ footer{border-top:2px solid;padding:8px 0 24px;gap:0 16px}
 }
 @media(max-width:365px){:root{font-size:16px}header nav{gap:10px} .index{font-size:.9rem}}
 @media print{body{width:100%}.index,header,footer{display:none}article{break-inside:avoid}.action a{padding:0;background:none;color:black}.action a::after{content:"  brianandtegan.com" attr(href);font-weight:400}}
+#follow{border-top:2px solid #162937;display:grid;grid-template-columns:1.1fr 1fr;gap:8%;padding:36px 0;scroll-margin-top:20px}
+#follow p{max-width:50ch}
+#follow a{font-weight:600}
+#follow .other,#follow .result{font-size:.91rem;color:#465967;margin-bottom:0;overflow-wrap:anywhere}
+#follow .result{user-select:all}
+.channels{padding:0;margin:0;list-style:none}
+.channels li{display:flex;align-items:center;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:6px 0}
+.channels a{display:inline-flex;align-items:center;min-height:44px}
+.channels button{min-height:44px;padding:6px 12px;border:1px solid #426b72;border-radius:3px;background:transparent;color:var(--accent);font:600 .9rem/1.3 "Segoe UI",Arial,sans-serif;cursor:pointer}
+.channels button:hover,.channels button:focus-visible{background:var(--accent);color:white}
+@media(max-width:870px){#follow{grid-template-columns:1fr;gap:18px}#follow p{max-width:58ch}}
+@media(max-width:420px){.channels li{flex-wrap:nowrap}.channels a{font-size:.92rem}.channels button{flex-shrink:0;font-size:.85rem;padding:5px 9px}}
+@media print{#follow{display:none}}

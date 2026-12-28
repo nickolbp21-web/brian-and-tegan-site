@@ -16,7 +16,8 @@
 <meta property="og:image:alt" content="A three-dimensional preview of a blue bag tag with raised ARC lettering and number 07.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="index.css?v=feeds1">
+<script defer src="follow.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -111,10 +112,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="Brian &amp; Tegan">
 <link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="alternate" type="application/rss+xml" title="Workshop · 3D printing" href="/printing.xml">
+<link rel="alternate" type="application/rss+xml" title="Workshop · File checks and backups" href="/file-checks.xml">
+<link rel="alternate" type="application/atom+xml" title="Brian &amp; Tegan workshop in Atom" href="/workshop-atom.xml">
+<link rel="alternate" type="application/feed+json" title="Brian &amp; Tegan workshop in JSON Feed" href="/workshop.json">
 </head>
 <body>
 <a class="skip" href="#main">Skip to tools</a>
-<header><a href="/" class="home"><img src="/cat-mark.svg" alt="" width="28" height="28">Brian &amp; Tegan</a><nav aria-label="Main"><a href="/shop/">Shop</a><a href="/workshop.xml" type="application/rss+xml">RSS feed</a></nav></header>
+<header><a href="/" class="home"><img src="/cat-mark.svg" alt="" width="28" height="28">Brian &amp; Tegan</a><nav aria-label="Main"><a href="/shop/">Shop</a><a href="#follow">Follow</a></nav></header>
 <main id="main">
 <div class="intro">
   <h1>Free workshop tools</h1>
@@ -281,6 +286,21 @@
     <figcaption>A spelling correction and two quantity edits. Each new value sits next to the address of its original cell.</figcaption>
   </figure>
 </article>
+<section id="follow" aria-labelledby="follow-title" tabindex="-1">
+  <div>
+    <h2 id="follow-title">Follow the workshop</h2>
+    <p>Copy a feed address into your reader to get new tools and worked examples as we publish them. Pick one feed to avoid repeats.</p>
+    <p class="other">Prefer another format? Get the full workshop in <a href="/workshop-atom.xml" type="application/atom+xml">Atom</a> or <a href="/workshop.json" type="application/feed+json">JSON Feed</a>.</p>
+  </div>
+  <div>
+    <ul class="channels">
+      <li><a href="/workshop.xml" type="application/rss+xml">All workshop updates</a></li>
+      <li><a href="/printing.xml" type="application/rss+xml">3D printing</a></li>
+      <li><a href="/file-checks.xml" type="application/rss+xml">File checks and backups</a></li>
+    </ul>
+    <p class="result" role="status">You can also copy the link from its menu.</p>
+  </div>
+</section>
 </main>
 <footer><p><a href="/shop/">Browse the shop</a> &nbsp; <a href="/visits/">Visitor privacy</a></p><p><a href="/workshop.xml">Follow updates by RSS</a></p></footer>
 </body>
