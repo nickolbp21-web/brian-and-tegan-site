@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Brian &amp; Tegan workshop</title>
+    <link>https://brianandtegan.com/tools/</link>
+    <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
+    <language>en-US</language>
+    <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Six rows, four posts and a correction for the client</title>
+      <link>https://brianandtegan.com/shop/social-media-deliverables/</link>
+      <description>A reposted link and a scheduled Reel inflate a June report. Toggle the correction, then open each version of the client report to see which number changed and why.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/social-media-deliverables/</guid>
+      <pubDate>Mon, 28 Dec 2026 03:24:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>Find the same Reel in two different URLs</title>
+      <link>https://brianandtegan.com/tools/post-links/</link>
+      <description>An Instagram post can appear in your list with both /p/ and /reel/ paths. Try the example or paste up to 500 direct links. The free checker compares post IDs in your browser without opening the links.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/post-links/</guid>
+      <pubDate>Mon, 28 Dec 2026 03:21:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Both folders hold seven files. One is missing the interview.</title>
+      <link>https://brianandtegan.com/shop/backup-folder-check/</link>
+      <description>Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/backup-folder-check/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:11:40 GMT</pubDate>
+    </item>
+    <item>
+      <title>Can a $24 order absorb one failed plate?</title>
+      <link>https://brianandtegan.com/shop/3d-printing-costs/</link>
+      <description>Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/3d-printing-costs/</guid>
+      <pubDate>Sun, 27 Dec 2026 23:26:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>Make one bag tag with initials and a number</title>
+      <link>https://brianandtegan.com/tools/initials/</link>
+      <description>Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/initials/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:31:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>A revised team order only needs three replacement tags</title>
+      <link>https://brianandtegan.com/shop/roster-tags/</link>
+      <description>Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/shop/roster-tags/</guid>
+      <pubDate>Sun, 27 Dec 2026 16:04:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Which backup can return a borrowed card reader?</title>
+      <link>https://brianandtegan.com/tools/homelab/</link>
+      <description>Three copies of a catalogue open. A paper loan record tells you what to look for. Try the free restore exercise or take the sample files to a separate test folder.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/homelab/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:25:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>When the seventh piece costs an extra plate</title>
+      <link>https://brianandtegan.com/tools/filament/</link>
+      <description>Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/filament/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:40:49 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
