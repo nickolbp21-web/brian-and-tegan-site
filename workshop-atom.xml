@@ -5,11 +5,22 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-28T13:31:08Z</updated>
+  <updated>2026-12-28T14:20:07Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
   </author>
+  <entry>
+    <id>https://brianandtegan.com/tools/duplicate-file-finder/</id>
+    <title>Which of these three 27-byte files is the copy?</title>
+    <link rel="alternate" href="https://brianandtegan.com/tools/duplicate-file-finder/" type="text/html"/>
+    <published>2026-12-28T14:20:07Z</published>
+    <updated>2026-12-28T14:20:07Z</updated>
+    <summary type="text">Two files called Labels.csv disagree about a name. A third file called June.csv has the original caption. Find both matching groups in the six-file example and export a numbered report without filenames.</summary>
+    <media:thumbnail url="https://brianandtegan.com/tools/duplicate-file-finder/matches.png" width="1200" height="630"/>
+    <category term="File comparison"/>
+    <category term="Backups"/>
+  </entry>
   <entry>
     <id>https://brianandtegan.com/tools/compare-excel-files/</id>
     <title>Compare Excel files by ID after a list gets sorted</title>
@@ -121,7 +132,7 @@
     <title>Two files named Labels.csv, one wrong name</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/compare-two-files/" type="text/html"/>
     <published>2026-12-28T06:56:52Z</published>
-    <updated>2026-12-28T13:05:01Z</updated>
+    <updated>2026-12-28T14:20:07Z</updated>
     <summary type="text">Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/compare-two-files/example.png" width="1200" height="630"/>
     <category term="File comparison"/>
@@ -152,7 +163,7 @@
     <title>Both folders hold seven files. One is missing the interview.</title>
     <link rel="alternate" href="https://brianandtegan.com/shop/backup-folder-check/" type="text/html"/>
     <published>2026-12-28T00:11:40Z</published>
-    <updated>2026-12-28T09:12:27Z</updated>
+    <updated>2026-12-28T14:20:07Z</updated>
     <summary type="text">Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.</summary>
     <media:thumbnail url="https://brianandtegan.com/shop/backup-folder-check/comparison.png" width="1200" height="1200"/>
     <category term="Backups"/>

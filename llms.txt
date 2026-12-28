@@ -11,7 +11,9 @@ The tools run in your browser. Try the sample data first. Download prices are in
 - [Shop for one-time downloads](https://brianandtegan.com/shop/)
 - [Plain text guide with examples, file limits, prices and links to sample files](https://brianandtegan.com/llms-full.txt)
 
-## Free tools
+## What we offer
+
+Use these free tools without an account.
 
 - [Convert 3MF to separate STLs, inspect a single part or open an STL to check dimensions in millimetres](https://brianandtegan.com/tools/3mf-to-stl/)
 - [Convert an STL to 3MF in millimeters using inches, centimeters or one known dimension](https://brianandtegan.com/tools/stl-to-3mf/)
@@ -25,6 +27,7 @@ The tools run in your browser. Try the sample data first. Download prices are in
 - [Practice restoring the missing card reader record](https://brianandtegan.com/tools/homelab/)
 - [Compare two Excel files, sheets or CSVs by ID or SKU and export a change report with cell addresses](https://brianandtegan.com/tools/compare-excel-files/)
 - [Compare text and UTF-8 files line by line, including CRLF, hidden spaces and a leading byte order mark](https://brianandtegan.com/tools/compare-text/)
+- [Find exact duplicate files under different names and flag same-name files with different contents](https://brianandtegan.com/tools/duplicate-file-finder/)
 - [Compare two local files byte by byte without uploading them](https://brianandtegan.com/tools/compare-two-files/)
 - [Find repeated Instagram, Facebook, TikTok and YouTube post links by ID](https://brianandtegan.com/tools/post-links/)
 

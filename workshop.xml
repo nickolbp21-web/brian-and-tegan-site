@@ -5,13 +5,24 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:31:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:20:07 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Spreadsheets</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Which of these three 27-byte files is the copy?</title>
+      <link>https://brianandtegan.com/tools/duplicate-file-finder/</link>
+      <description>Two files called Labels.csv disagree about a name. A third file called June.csv has the original caption. Find both matching groups in the six-file example and export a numbered report without filenames.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/duplicate-file-finder/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/duplicate-file-finder/matches.png" width="1200" height="630"/>
+      <atom:updated>2026-12-28T14:20:07Z</atom:updated>
+      <category>File comparison</category>
+      <category>Backups</category>
+      <pubDate>Mon, 28 Dec 2026 14:20:07 GMT</pubDate>
+    </item>
     <item>
       <title>Compare Excel files by ID after a list gets sorted</title>
       <link>https://brianandtegan.com/tools/compare-excel-files/</link>
@@ -129,7 +140,7 @@
       <description>Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/compare-two-files/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/compare-two-files/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <atom:updated>2026-12-28T14:20:07Z</atom:updated>
       <category>File comparison</category>
       <category>Backups</category>
       <pubDate>Mon, 28 Dec 2026 06:56:52 GMT</pubDate>
@@ -160,7 +171,7 @@
       <description>Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.</description>
       <guid isPermaLink="true">https://brianandtegan.com/shop/backup-folder-check/</guid>
       <media:thumbnail url="https://brianandtegan.com/shop/backup-folder-check/comparison.png" width="1200" height="1200"/>
-      <atom:updated>2026-12-28T09:12:27Z</atom:updated>
+      <atom:updated>2026-12-28T14:20:07Z</atom:updated>
       <category>Backups</category>
       <category>File comparison</category>
       <pubDate>Mon, 28 Dec 2026 00:11:40 GMT</pubDate>

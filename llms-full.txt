@@ -80,6 +80,14 @@ Start with the cost of the whole run, include time for packing, and apply the se
 
 The $12 desktop 3D Print Quote Calculator lets a shop reuse rates and prepare a customer quote offline. The one-plate calculator and the four-price comparison are free.
 
+## [Which files are exact duplicates?](https://brianandtegan.com/tools/duplicate-file-finder/)
+
+Choose Try six sample files. In the album, all three caption files are 27 bytes. Selections 01 and 02 match even though one is Labels.csv and the other is June.csv. Selection 03 is another Labels.csv. Its caption says Cora instead of Nora. The Name conflicts filter shows 01 and 03 together so you can compare the two entries that a folder merge could confuse.
+
+For your own check, select 2 to 1,000 individual files together, up to 4 GiB in total. Files of different sizes cannot be exact copies. Each matching group agrees on every byte. Empty files are set aside. A re-encoded photo can look identical and still have different bytes.
+
+Select Hide filenames for a numbered text report. The report includes all rows even when a filter is active. Selection numbers do not identify folder paths. Confirm where each file lives and open the restored copy before making decisions about originals.
+
 ## [How can two 27-byte files have different contents?](https://brianandtegan.com/tools/compare-two-files/)
 
 Choose two local copies from different locations on healthy drives. The checker reads one mebibyte at a time from each. A difference in size stops the check early. For two files of the same size, it can show how far they match before the first different byte.

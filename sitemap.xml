@@ -1,11 +1,15 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://brianandtegan.com/tools/duplicate-file-finder/</loc>
+    <lastmod>2026-12-28T14:20:07Z</lastmod>
+  </url>
+  <url>
     <loc>https://brianandtegan.com/</loc>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/</loc>
-    <lastmod>2026-12-28T13:48:06Z</lastmod>
+    <lastmod>2026-12-28T14:20:07Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/initials/example.jpg</image:loc>
     </image:image>
@@ -26,6 +30,9 @@
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/compare-excel-files/roster-changes.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/duplicate-file-finder/matches.png</image:loc>
     </image:image>
   </url>
   <url>
@@ -79,7 +86,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/compare-two-files/</loc>
-    <lastmod>2026-12-28T13:05:01Z</lastmod>
+    <lastmod>2026-12-28T14:20:07Z</lastmod>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/compare-excel-files/</loc>
@@ -155,7 +162,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/shop/backup-folder-check/</loc>
-    <lastmod>2026-12-28T09:12:27Z</lastmod>
+    <lastmod>2026-12-28T14:20:07Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/shop/backup-folder-check/screen.png</image:loc>
     </image:image>

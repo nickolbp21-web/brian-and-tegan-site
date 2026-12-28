@@ -13,6 +13,19 @@
   "language": "en-US",
   "items": [
     {
+      "id": "https://brianandtegan.com/tools/duplicate-file-finder/",
+      "url": "https://brianandtegan.com/tools/duplicate-file-finder/",
+      "title": "Which of these three 27-byte files is the copy?",
+      "content_text": "Two files called Labels.csv disagree about a name. A third file called June.csv has the original caption. Find both matching groups in the six-file example and export a numbered report without filenames.",
+      "date_published": "2026-12-28T14:20:07Z",
+      "date_modified": "2026-12-28T14:20:07Z",
+      "image": "https://brianandtegan.com/tools/duplicate-file-finder/matches.png",
+      "tags": [
+        "File comparison",
+        "Backups"
+      ]
+    },
+    {
       "id": "https://brianandtegan.com/tools/compare-excel-files/",
       "url": "https://brianandtegan.com/tools/compare-excel-files/",
       "title": "Compare Excel files by ID after a list gets sorted",
@@ -149,7 +162,7 @@
       "title": "Two files named Labels.csv, one wrong name",
       "content_text": "Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.",
       "date_published": "2026-12-28T06:56:52Z",
-      "date_modified": "2026-12-28T13:05:01Z",
+      "date_modified": "2026-12-28T14:20:07Z",
       "image": "https://brianandtegan.com/tools/compare-two-files/example.png",
       "tags": [
         "File comparison",
@@ -186,7 +199,7 @@
       "title": "Both folders hold seven files. One is missing the interview.",
       "content_text": "Compare two copies of a small family archive. Look for an altered caption and a missing interview. Open the sample report to see which files still need a human decision.",
       "date_published": "2026-12-28T00:11:40Z",
-      "date_modified": "2026-12-28T09:12:27Z",
+      "date_modified": "2026-12-28T14:20:07Z",
       "image": "https://brianandtegan.com/shop/backup-folder-check/comparison.png",
       "tags": [
         "Backups",

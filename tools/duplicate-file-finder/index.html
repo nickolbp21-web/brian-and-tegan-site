@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; worker-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Free duplicate file finder | Compare contents without uploads</title>
+<meta name="description" content="Find exact duplicate files even if someone renamed them. Flag files with the same name and different contents. Check up to 1,000 files locally in your browser.">
+<link rel="canonical" href="https://brianandtegan.com/tools/duplicate-file-finder/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:url" content="https://brianandtegan.com/tools/duplicate-file-finder/">
+<meta property="og:title" content="Duplicate file finder">
+<meta property="og:description" content="Which caption is the copy? Six sample files, two identical names and one changed letter. Try it in your browser.">
+<meta property="og:image" content="https://brianandtegan.com/tools/duplicate-file-finder/matches.png">
+<meta property="og:image:alt" content="The six-file example. Labels.csv and June.csv match. The other file named Labels.csv has different contents.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="alternate" type="application/rss+xml" title="File checks and backups" href="/file-checks.xml">
+<link rel="stylesheet" href="finder.css?v=1">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Duplicate file finder",
+  "url":"https://brianandtegan.com/tools/duplicate-file-finder/",
+  "image":"https://brianandtegan.com/tools/duplicate-file-finder/matches.png",
+  "description":"Group exact copies and flag files with identical names and different contents. Download a text report with or without filenames.",
+  "operatingSystem":"Any",
+  "browserRequirements":"A current browser with JavaScript, web workers and local file access",
+  "applicationCategory":"UtilitiesApplication",
+  "isAccessibleForFree":true,
+  "inLanguage":"en",
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+      {"@type":"ListItem","position":2,"name":"Duplicate file finder","item":"https://brianandtegan.com/tools/duplicate-file-finder/"}
+    ]}
+  }
+}
+</script>
+<script defer src="finder.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#start">Skip to the file picker</a>
+<header><a href="/tools/">Free workshop tools</a><a href="#method">How it works</a></header>
+<main>
+  <h1>Duplicate file finder</h1>
+  <p class="lead">Which files are exact copies? Find matches under different names and catch files that share a name but differ inside.</p>
+  <section id="start" aria-label="Check a selection" tabindex="-1">
+    <noscript><p>Turn on JavaScript to compare files, or <a href="#album">read the album example</a>.</p></noscript>
+    <div id="controls" hidden>
+      <div id="drop">
+        <input type="file" id="picker" multiple hidden aria-label="Select two or more files">
+        <div class="choose"><button type="button" id="select" class="primary">Choose files</button>
+          <span>or drop files here</span></div>
+        <button type="button" id="sample">Try six sample files</button>
+      </div>
+      <div class="smallprint"><p>2 to 1,000 files &nbsp;·&nbsp; 4 GiB total &nbsp;·&nbsp; <a href="#limits">Limits</a></p><label><input type="checkbox" id="hide"> Hide filenames</label></div>
+    </div>
+    <p class="privacy">Your files stay on this device. This page can’t move or delete them. A new selection replaces the previous check.</p>
+    <div id="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="error" role="alert" hidden></div>
+    <div id="busy" hidden>
+      <progress id="progress" aria-label="Comparison progress" max="1" value="0"></progress>
+      <span id="progressText"></span><button type="button" id="stop">Stop</button>
+    </div>
+  </section>
+  <section id="output" aria-labelledby="resultTitle" hidden>
+    <div id="paper">
+      <div class="edge"><span id="label"></span><span id="coverage"></span></div>
+      <h2 id="resultTitle" tabindex="-1"></h2>
+      <p id="brief"></p>
+      <div id="filters" role="group" aria-label="Show results"></div>
+      <table aria-label="Files and matching groups">
+        <thead><tr><th scope="col">No.</th><th scope="col" id="nameColumn">File</th><th scope="col">Size</th><th scope="col">Finding</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div id="pages" hidden><button type="button" id="prev">Previous</button><span id="range"></span><button type="button" id="next">Next</button></div>
+      <p id="key" hidden></p>
+    </div>
+    <div class="export">
+      <button type="button" class="primary" id="save">Download report</button>
+      <button type="button" id="clear">Clear</button>
+      <p><span id="reportHint"></span> <a href="#hide" id="reportToggle">Filename options</a></p>
+    </div>
+    <p id="evidence"></p>
+    <p class="caution">A second selection could be the same file twice. Keep each copy until you know where it lives and what depends on it.</p>
+  </section>
+  <div class="notes">
+    <section id="album">
+      <h2>Which copy still says Nora?</h2>
+      <p>In the sample album, three caption files are each 27 bytes long. The first two have different filenames. The last one has a familiar name.</p>
+      <table class="album" aria-label="The three sample caption files">
+        <thead><tr><th scope="col">No.</th><th scope="col">File</th><th scope="col">Caption</th></tr></thead>
+        <tbody>
+          <tr><td>01</td><td>Labels.csv</td><td>Nora</td></tr>
+          <tr><td>02</td><td>June.csv</td><td>Nora</td></tr>
+          <tr><td>03</td><td>Labels.csv</td><td><strong>C</strong>ora</td></tr>
+        </tbody>
+      </table>
+      <p>Files 01 and 02 match. In 03, the first letter of the name changed at byte 22. You can <a href="/tools/compare-two-files/">locate that byte in the two-file checker</a> or <a href="/tools/compare-text/">compare two text files line by line</a>.</p>
+    </section>
+    <section id="method">
+      <h2>How does it find duplicates?</h2>
+      <p>The checker groups files by size. A unique size rules out a match immediately. For the rest it reads small blocks, separating files whenever the bytes differ. Every file in a matching group has been read to the end.</p>
+      <p>A cropped photo or a video with changed metadata may look the same and still have different bytes. This check finds exact copies. Empty files are listed separately.</p>
+      <p>A name conflict means the exact same filename occurs with different contents or sizes. Capitalization counts. The number beside each name records its place in the selection.</p>
+    </section>
+    <section id="limits">
+      <h2>What can I check?</h2>
+      <p>Select individual photos, documents, videos or other files in one batch. Use a current browser on a healthy device. The limit is 1,000 files and 4 GiB combined. On a phone, start small. Cloud storage can download a file when you select it.</p>
+      <p>Leave files alone while the check runs. This tab reads only your selection. It has no analytics or upload code. The report contains filenames by default. Choose Hide filenames for a numbered report. Clear leaves downloaded reports on your device.</p>
+    </section>
+    <section id="backups">
+      <h2>Is each original in both backups?</h2>
+      <p>That takes a folder comparison. In the full album, one backup has the same file count as the original. A timetable took the place of an interview.</p>
+      <p><a href="/shop/backup-folder-check/">See the folder report</a> for Before You Retire a Drive, the $24 offline Windows app. Compare an original with one or two copies and follow renamed files across folders.</p>
+      <p>To check what you can actually restore, <a href="/tools/homelab/">try the free card reader exercise</a>.</p>
+    </section>
+  </div>
+</main>
+<footer><a href="/tools/">All tools</a><a href="/visits/">Visitor privacy</a><a href="/file-checks.xml">File checks RSS</a></footer>
+</body>
+</html>
