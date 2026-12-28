@@ -5,12 +5,22 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:37:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:57:49 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Do two 9.2 gram prints cost $1 or $2?</title>
+      <link>https://brianandtegan.com/tools/library-3d-printing-cost/</link>
+      <description>The minimum applies to each bill. Under a 5-cent rate with whole grams rounded up, two separate 9.2 g jobs cost $2 at a $1 minimum. The same amount on one bill would cost $1. Check when a price changes using five library examples or share your own rates.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/library-3d-printing-cost/</guid>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <category>Libraries</category>
+      <pubDate>Mon, 28 Dec 2026 09:57:49 GMT</pubDate>
+    </item>
     <item>
       <title>Can a $24 3D print order cover a reprint?</title>
       <link>https://brianandtegan.com/watch/3d-print-pricing/</link>

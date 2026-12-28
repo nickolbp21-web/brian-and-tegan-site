@@ -7,6 +7,7 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 ## Free tools
 
 - [Choose a tool by task](https://brianandtegan.com/tools/)
+- [Library 3D printing cost calculator for fees by material, time and minimum per job](https://brianandtegan.com/tools/library-3d-printing-cost/)
 - [3D print cost calculator for one plate, including labor, selling fees and a full reprint](https://brianandtegan.com/tools/3d-print-cost-calculator/)
 - [Video with text transcript and a price table for six cable guides after one failed plate](https://brianandtegan.com/watch/3d-print-pricing/)
 - [3D printing batch calculator for two sliced plates](https://brianandtegan.com/tools/filament/)

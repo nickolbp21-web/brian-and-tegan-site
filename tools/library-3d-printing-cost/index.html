@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Library 3D printing cost calculator | Grams, time and minimums</title>
+<meta name="description" content="Estimate what a library will charge for a 3D print. Check minimums, rounding, fees per job and print time. Share a rate sheet or embed the calculator free.">
+<link rel="canonical" href="https://brianandtegan.com/tools/library-3d-printing-cost/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:title" content="What will the library charge for two small 3D prints?">
+<meta property="og:description" content="Two 9.2 g prints can cost $2 even at five cents a gram. Try five published rate sheets or enter your own.">
+<meta property="og:url" content="https://brianandtegan.com/tools/library-3d-printing-cost/">
+<meta property="og:image" content="https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png">
+<meta property="og:image:alt" content="Two 9.2 gram jobs cost $2 when each is subject to a $1 minimum. The next increase is above 20 grams per job.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="counter.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Library 3D printing cost calculator",
+  "url": "https://brianandtegan.com/tools/library-3d-printing-cost/",
+  "image": "https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png",
+  "description": "Estimate the price of one or several identical print jobs with material charges, minimums, time increments and flat fees. Share a rate sheet without sending a model.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "A current browser with JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Free workshop tools",
+          "item": "https://brianandtegan.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Library 3D printing cost calculator",
+          "item": "https://brianandtegan.com/tools/library-3d-printing-cost/"
+        }
+      ]
+    }
+  }
+}
+</script>
+<script src="fees.js" defer></script>
+<script src="counter.js" defer></script>
+</head>
+<body>
+<a href="#estimate" class="skip">Skip to the estimate</a>
+<header class="wrap outside"><a href="/tools/">Free workshop tools</a><a href="#share">Share or embed rates</a></header>
+<main class="wrap">
+  <div class="intro outside">
+    <p class="section">At the makerspace</p>
+    <h1>Library 3D printing cost calculator</h1>
+    <p>Count separate jobs and check the minimum. Use slicer totals without uploading your model.</p>
+  </div>
+  <noscript><p class="warning">The calculator needs JavaScript. The worked prices and links below are available without it.</p></noscript>
+  <div id="badLink" class="warning" role="alert" hidden>These rate settings are incomplete. <a href="https://brianandtegan.com/tools/library-3d-printing-cost/" target="_blank" rel="noopener noreferrer">Open a fresh estimate</a> to choose a working example.</div>
+  <section id="estimate" aria-label="Estimate the fee" tabindex="-1" hidden>
+    <div id="sheet">
+      <div class="entry">
+        <div class="embedded-only">
+          <h2>3D print estimate</h2>
+          <p id="postedRate"></p>
+        </div>
+        <div class="outside">
+          <div class="pick"><label for="preset">Load an example</label><a id="source" href="https://www.burtonlibrary.org/content/3d-printing" target="_blank" rel="noopener noreferrer">Posted rates</a></div>
+          <select id="preset">
+            <option value="burton">Burton · $1 minimum</option>
+            <option value="greene">Spark Place · PLA or PETG</option>
+            <option value="greeneFlex">Spark Place · TPU</option>
+            <option value="tusc">Tuscarawas · hourly</option>
+            <option value="ofallon">O’Fallon · fee per print</option>
+            <option value="tameside">Tameside · metres and time</option>
+            <option value="custom">My own rates</option>
+          </select>
+          <p id="rateLine"></p>
+          <details id="settings">
+            <summary>Edit the rates</summary>
+            <div class="rates">
+              <label>Currency<select id="cc"><option>USD</option><option>CAD</option><option>GBP</option><option>EUR</option><option>AUD</option><option>NZD</option><option>INR</option><option>ZAR</option><option>SGD</option><option>PHP</option><option>MXN</option></select></label>
+              <label>Material unit<select id="unit"><option value="g">Gram (g)</option><option value="m">Metre (m)</option></select></label>
+              <label>Price per <span class="unit">g</span><input type="text" id="per" inputmode="decimal" maxlength="12"></label>
+              <label>Bill material<select id="whole"><option value="0">As entered</option><option value="1">Round up to whole units</option></select></label>
+              <label>Price per hour<input type="text" id="hourly" inputmode="decimal" maxlength="12"></label>
+              <label>Bill time<select id="step"><option value="0">By the minute</option><option value="5">Round up to 5 min</option><option value="10">Round up to 10 min</option><option value="15">Round up to 15 min</option><option value="30">Round up to 30 min</option><option value="60">Round up to 60 min</option></select></label>
+              <label>Flat fee per job<input type="text" id="base" inputmode="decimal" maxlength="12"></label>
+              <label>Minimum per job<input type="text" id="floor" inputmode="decimal" maxlength="12"></label>
+            </div>
+            <p class="note">Enter prices in currency units. For 5¢ enter 0.05. Use zero for unused charges. Changing currency does not convert prices. Changing units clears the old material amount and rate.</p>
+          </details>
+        </div>
+        <div class="job">
+          <div class="jobtop"><h2 id="inputs">Job details</h2><a href="#ticket" id="jump">See estimate</a></div>
+          <div class="pair">
+            <label id="matLabel">Filament (<span class="unit">g</span>)<input type="text" id="measure" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+            <label>Identical jobs<input type="text" id="count" inputmode="numeric" maxlength="3" autocomplete="off"></label>
+          </div>
+          <div class="pair" id="timing">
+            <label>Hours<input type="text" id="hours" inputmode="numeric" maxlength="4" autocomplete="off"></label>
+            <label>Minutes<input type="text" id="mins" inputmode="numeric" maxlength="3" autocomplete="off"></label>
+          </div>
+          <p class="note" id="hint">Use the amount for one job. Set jobs to 1 for a single bill.</p>
+          <p id="err" role="alert" hidden></p>
+          <div class="actions"><button id="clear" type="button">Clear job</button><button id="reset" type="button" class="outside">Restore example</button></div>
+        </div>
+      </div>
+      <div class="result">
+        <article id="ticket" tabindex="-1" aria-labelledby="estimate-title">
+          <div class="stub"><span id="estimate-title">Estimated fee</span><span id="stamp"></span></div>
+          <p class="amount" id="sum" role="status" aria-live="polite" aria-atomic="true">—</p>
+          <p id="under"></p>
+          <div id="calc">
+            <h2>Per job</h2>
+            <dl>
+              <div id="line-weight"><dt id="weight-label"></dt><dd id="weight-value"></dd></div>
+              <div id="line-time"><dt id="time-label"></dt><dd id="time-value"></dd></div>
+              <div id="line-flat"><dt>Flat fee</dt><dd id="flat-value"></dd></div>
+              <div id="line-min"><dt id="min-label"></dt><dd id="min-value"></dd></div>
+              <div id="line-each"><dt>One job</dt><dd id="each-value"></dd></div>
+            </dl>
+            <p class="separate" id="split"></p>
+            <div id="jumps"><h3>When does one bill go up?</h3><p id="weight-up"></p><p id="time-up"></p></div>
+          </div>
+          <p id="printRate"></p>
+        </article>
+        <div class="actions tail"><button id="print" type="button" class="outside">Print estimate</button><a id="open" class="embedded-only" href="https://brianandtegan.com/tools/library-3d-printing-cost/" target="_blank" rel="noopener noreferrer nofollow">Open full calculator</a><small>Before tax</small></div>
+      </div>
+    </div>
+    <p class="outside note" id="policyNote"></p>
+    <details id="share" class="outside">
+      <summary>Share a rate sheet or embed this calculator</summary>
+      <div class="export">
+        <p>Set your prices above. Both options start with a blank job and include only the rates, units, currency and rounding rules. No file, job size or account travels with them. Change a fee and copy a fresh link.</p>
+        <div class="exports">
+          <div><label for="linkOut">Link for a notice or email</label>
+            <textarea rows="3" readonly id="linkOut" spellcheck="false"></textarea>
+            <button type="button" id="copyLink">Copy link</button></div>
+          <div><label for="frameOut">For a website that accepts iframes</label>
+            <textarea rows="3" readonly id="frameOut" spellcheck="false"></textarea>
+            <button type="button" id="copyFrame">Copy embed code</button></div>
+        </div>
+        <p id="copyStatus" role="status"></p>
+        <p class="note">The embedded calculator has no ads, checkout or analytics. Visitors load the calculator from this site. If your site blocks frames, use the link. An editor can change the rates in a copied link, so check them against your price list.</p>
+      </div>
+    </details>
+  </section>
+  <div class="outside">
+    <section class="lesson">
+      <h2>Why can 18.4 grams cost $2?</h2>
+      <div>
+        <p>Suppose two zipper pulls each use 9.2 g. At 5¢ per gram, rounded up to a whole gram, each comes to 50¢. A $1 minimum on each of two bills makes the total $2.</p>
+        <p>If staff allow both on <em>one</em> bill, the same 18.4 g rounds to 19 g. At 95¢ the $1 minimum still applies, once. Check with staff before combining requests. A new plate layout can also change the slice time and material.</p>
+      </div>
+    </section>
+    <section class="sources" id="rate-examples">
+      <h2>Five library fee examples</h2>
+      <p>Rates checked December 28, 2026. These are independent estimates. Follow each library’s link for current prices, restrictions and access rules.</p>
+      <dl>
+        <div><dt><a href="https://greenelibrary.info/spark-place/material-pricing/">Spark Place, Greene County, Ohio</a></dt><dd>A 20 g piece in PLA or PETG costs $2 at 10¢ a gram. The same weight in TPU costs $5 at 25¢ a gram.</dd></div>
+        <div><dt><a href="https://www.burtonlibrary.org/content/3d-printing">Burton, Ohio</a></dt><dd>The price goes from $1 for 20 g to $1.05 for 20.01 g because Burton rounds up to 21 g.</dd></div>
+        <div><dt><a href="https://www.tusclibrary.org/content/3d-printer">Tuscarawas County, Ohio</a></dt><dd>A two-hour print costs $2 at $1 per hour with a $1 minimum. Ask how staff bill partial hours.</dd></div>
+        <div><dt><a href="https://www.ofpl.info/services">O’Fallon, Illinois</a></dt><dd>One 30 g print costs $7. The $1 fee is added to $6 of material at 20¢ per gram. Staff decide how to batch prints.</dd></div>
+        <div><dt><a href="https://www.tameside.gov.uk/librariesandleisure/libraries/computersandwifi">Tameside, England</a></dt><dd>Two metres of PLA at £1.32 per metre plus three hours at 65p cost £4.59. One more minute starts another hour and brings the total to £5.24.</dd></div>
+      </dl>
+    </section>
+    <section class="lesson">
+      <h2>What goes on the bill?</h2>
+      <div>
+        <p>Use the slicer’s total for one job, including supports if the library charges for them. If the library weighs the finished object, use that weight instead. Metres measure filament length. You cannot substitute grams.</p>
+        <p>Round the material and time up only when the policy specifies an increment. This calculator rounds each charge to the nearest cent, with half cents rounded up. Add the flat fee, raise the sum to the minimum if necessary, then multiply by the number of identical bills. Calculate different jobs separately.</p>
+        <p>Ask about staff charges, free allowances, failed prints and use limits. Those rules and tax fall outside the estimate.</p>
+      </div>
+    </section>
+    <aside>
+      <h2>Using your own printer?</h2>
+      <p>A library rate can leave out hours of work. <a href="/tools/3d-print-cost-calculator/">Calculate your cost per plate</a> with labor and a reprint, or <a href="/shop/3d-printing-costs/#example">try a $24 customer offer</a> before quoting a job.</p>
+    </aside>
+  </div>
+</main>
+<footer class="wrap outside"><a href="/tools/filament/">Plan a batch</a><a href="/visits/">Visitor privacy</a><a href="/workshop.xml">Workshop RSS</a></footer>
+</body>
+</html>
