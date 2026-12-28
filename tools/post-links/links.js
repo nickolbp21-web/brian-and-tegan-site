@@ -68,7 +68,7 @@
     let twice=0,missed=0
     const flag=(n,desc)=>{
       const row=document.createElement('li'),label=document.createElement('b')
-      label.textContent='Line '+n
+      label.textContent='Line '+n+' '
       row.append(label,desc)
       issues.append(row)
     }

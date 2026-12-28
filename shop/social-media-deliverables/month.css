@@ -27,6 +27,7 @@ h2{font-size:clamp(2.2rem,3.1vw,3rem);line-height:1.09;letter-spacing:-.043em}
 button{background:white;border:1px solid var(--plum);color:var(--plum);text-align:left}
 button:hover{background:var(--paper)}
 [hidden]{display:none!important}
+.sampleJump{font-size:.97rem;margin-top:.76rem}
 .micro{font-size:.88rem;color:#594c54;line-height:1.4;margin-top:.62rem}
 .sample{background:#fff;padding:clamp(20px,2.5vw,37px);border-block:2px solid var(--plum)}
 .sample h2{margin:.35rem 0 .4rem}

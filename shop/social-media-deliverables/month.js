@@ -11,6 +11,7 @@
    const next=seen?fixed:original
    fields.forEach((k,i)=>{find(k).textContent=next[i]})
    toggle.setAttribute('aria-pressed',String(seen))
+   for(const a of document.querySelectorAll('a[data-record]'))a.href=seen?'revised-report.html':'sample-report.html'
    find('planned').classList.toggle('seen',seen)
  })
 })()
