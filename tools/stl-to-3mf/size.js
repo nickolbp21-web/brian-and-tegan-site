@@ -139,7 +139,7 @@ async function openModel(files=null){
     if(demo&&!data.ok)throw new Error('sample')
     const buffer=await data.arrayBuffer()
     if(turn!==position)return
-    worker=new Worker('./work.js',{type:'module'})
+    worker=new Worker('./work.js?v=da25a2d3d',{type:'module'})
     worker.onmessage=e=>{if(turn===position)reply(e.data)}
     worker.onerror=e=>{if(turn===position)fail('This browser could not start the converter. Reload the page in a current browser.')}
     worker.postMessage({kind:'read',buffer},[buffer])

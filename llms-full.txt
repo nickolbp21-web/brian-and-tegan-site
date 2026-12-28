@@ -38,6 +38,12 @@ The converter reads mesh geometry and applies placements. An STL export leaves o
 
 The viewer also accepts ASCII and binary STLs. Use one file up to 32 MiB. There are separate limits for expanded data and model complexity.
 
+## [Will an STL fit if I turn it?](https://brianandtegan.com/tools/stl-viewer/)
+
+Both example rails are 220 x 24 x 4 mm on a 180 mm square bed. At 45 degrees the [round rail](https://brianandtegan.com/tools/stl-viewer/rail.stl) spans 162.59 mm, leaving 8.70 mm on each side. The [square rail](https://brianandtegan.com/tools/stl-viewer/square-end.stl) spans 172.53 mm and leaves 3.73 mm. Only the rounded rail clears a 4 mm margin. Bambu Studio estimated 11.70 g and 26 min 12 s for its 45-degree 3MF on an A1 mini. No physical print was made.
+
+The free viewer checks 1,800 turns in 0.1 degree increments, preserving height and scale. Select the original STL unit and enter a usable rectangular bed size in mm. The view can miss a fit between steps. Check the sliced preview for machine limits, brim and supports before printing. One closed STL, up to 16 MiB and 180,000 triangles. Your file stays on your device.
+
 ## [Why did a three-inch part open at 3 mm?](https://brianandtegan.com/tools/stl-to-3mf/)
 
 STL stores coordinates without a unit. Set the original unit to inches for the sample spacer. Three inches multiplied by 25.4 gives 76.2 mm. The quarter-inch thickness becomes 6.35 mm. If the original unit is uncertain, use a dimension from the drawing to check the scale.

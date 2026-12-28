@@ -54,60 +54,66 @@
       {
         "@type": "ListItem",
         "position": 4,
+        "name": "STL viewer and print bed fit checker",
+        "url": "https://brianandtegan.com/tools/stl-viewer/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
         "name": "STL to 3MF converter",
         "url": "https://brianandtegan.com/tools/stl-to-3mf/"
       },
       {
         "@type": "ListItem",
-        "position": 5,
+        "position": 6,
         "name": "Backup and restore exercise",
         "url": "https://brianandtegan.com/tools/homelab/"
       },
       {
         "@type": "ListItem",
-        "position": 6,
+        "position": 7,
         "name": "Duplicate post link checker",
         "url": "https://brianandtegan.com/tools/post-links/"
       },
       {
         "@type": "ListItem",
-        "position": 7,
+        "position": 8,
         "name": "Compare two files",
         "url": "https://brianandtegan.com/tools/compare-two-files/"
       },
       {
         "@type": "ListItem",
-        "position": 8,
+        "position": 9,
         "name": "3D print cost calculator",
         "url": "https://brianandtegan.com/tools/3d-print-cost-calculator/"
       },
       {
         "@type": "ListItem",
-        "position": 9,
+        "position": 10,
         "name": "Home network diagram maker",
         "url": "https://brianandtegan.com/tools/home-network-diagram/"
       },
       {
         "@type": "ListItem",
-        "position": 10,
+        "position": 11,
         "name": "Compare text",
         "url": "https://brianandtegan.com/tools/compare-text/"
       },
       {
         "@type": "ListItem",
-        "position": 11,
+        "position": 12,
         "name": "Library 3D printing cost calculator",
         "url": "https://brianandtegan.com/tools/library-3d-printing-cost/"
       },
       {
         "@type": "ListItem",
-        "position": 12,
+        "position": 13,
         "name": "Compare Excel files by ID",
         "url": "https://brianandtegan.com/tools/compare-excel-files/"
       },
       {
         "@type": "ListItem",
-        "position": 13,
+        "position": 14,
         "name": "Duplicate file finder",
         "url": "https://brianandtegan.com/tools/duplicate-file-finder/"
       }
@@ -133,7 +139,7 @@
   <p>Try a worked example or use your own files and numbers. Everything here runs in your browser without an account.</p>
 </div>
 <nav aria-label="Jump to a task" class="index">
-  <a href="#tag">Make a bag tag</a><a href="#plates">Plan a print run</a><a href="#convert">Convert 3MF to STL</a><a href="#size">Convert STL to 3MF</a><a href="#restore">Test a backup</a><a href="#links">Check post links</a><a href="#files">Compare two files</a><a href="#price">Price a print</a><a href="#network">Draw a network</a><a href="#text">Compare text</a><a href="#library">Check a library fee</a><a href="#spreadsheets">Compare Excel files</a><a href="#duplicates">Find duplicate files</a>
+  <a href="#tag">Make a bag tag</a><a href="#plates">Plan a print run</a><a href="#convert">Convert 3MF to STL</a><a href="#fit">Check print bed fit</a><a href="#size">Convert STL to 3MF</a><a href="#restore">Test a backup</a><a href="#links">Check post links</a><a href="#files">Compare two files</a><a href="#price">Price a print</a><a href="#network">Draw a network</a><a href="#text">Compare text</a><a href="#library">Check a library fee</a><a href="#spreadsheets">Compare Excel files</a><a href="#duplicates">Find duplicate files</a>
 </nav>
 <article id="tag">
   <div>
@@ -171,6 +177,18 @@
   <figure>
     <img src="3mf-to-stl/three-tags.png" width="1200" height="630" loading="lazy" alt="Avery’s tag sits between Reed and Parker. Its width in the viewer is 97.28 mm.">
     <figcaption>Each tag is a separate object. You can also download all three STLs in one ZIP.</figcaption>
+  </figure>
+</article>
+<article id="fit">
+  <div>
+    <h2>STL viewer and print bed fit checker</h2>
+    <p>Can a 220 mm rail fit on a 180 mm bed? Try the two end shapes, then check an STL of your own. Turn it without changing its size and save the angle as a 3MF.</p>
+    <p class="action"><a href="/tools/stl-viewer/">Check a part against my bed</a></p>
+    <p class="next">The round rail took an estimated 11.70 g at 45°. <a href="/tools/3d-print-cost-calculator/#rail">Price the 27-minute job</a>.</p>
+  </div>
+  <figure>
+    <img src="stl-viewer/rail.png" width="1200" height="630" loading="lazy" alt="Two possible ends for a long rail. At 45 degrees, only the round ends leave 4 mm clear on every side.">
+    <figcaption>The same outside measurements give different answers on the diagonal.</figcaption>
   </figure>
 </article>
 <article id="size">

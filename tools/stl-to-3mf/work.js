@@ -3,7 +3,8 @@ import {draw} from '../3mf-to-stl/render.js'
 import {Notice} from '../3mf-to-stl/archive.js'
 
 let model
-const views={angle:[-.34,.60],top:[0,Math.PI/2],side:[0,0]}
+// Pitch is the tilt away from a view straight down the Z axis.
+const views={angle:[-.34,.60],top:[0,0],side:[0,Math.PI/2]}
 self.onmessage=async({data:m})=>{
   try{
     if(m.kind==='read'){

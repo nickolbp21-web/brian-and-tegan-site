@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>STL viewer | Will the part fit my 3D printer?</title>
+<meta name="description" content="Open an STL, check its dimensions and try 1,800 angles on your print bed. Allow room for a brim and save a rotated 3MF for free. No upload.">
+<link rel="canonical" href="https://brianandtegan.com/tools/stl-viewer/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/stl-viewer/">
+<meta property="og:title" content="Can a 220 mm part fit on a 180 mm bed?">
+<meta property="og:description" content="A small difference at the ends changes the answer. Open either sample or try an STL from your own device.">
+<meta property="og:image" content="https://brianandtegan.com/tools/stl-viewer/rail.png">
+<meta property="og:image:alt" content="The same size rail with two end shapes at 45 degrees. The round ends clear a 4 mm margin and the square corners cross it.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="stylesheet" href="fit.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "STL viewer and print bed fit checker",
+  "url": "https://brianandtegan.com/tools/stl-viewer/",
+  "description": "View a closed STL, check its dimensions, compare 1,800 flat rotations on a rectangular bed and save the part at the chosen angle as a 3MF.",
+  "image": "https://brianandtegan.com/tools/stl-viewer/rail.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "browserRequirements": "Current browser with JavaScript and Web Workers",
+  "isAccessibleForFree": true,
+  "publisher": {"@type":"Organization","@id":"https://brianandtegan.com/#publisher","name":"Brian & Tegan","url":"https://brianandtegan.com/"},
+  "offers": {"@type":"Offer","price":0,"priceCurrency":"USD","url":"https://brianandtegan.com/tools/stl-viewer/"},
+  "inLanguage": "en",
+  "mainEntityOfPage": {"@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+    {"@type":"ListItem","position":2,"name":"STL viewer and print bed fit checker","item":"https://brianandtegan.com/tools/stl-viewer/"}
+  ]}}
+}
+</script>
+<script type="module" src="fit.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to viewer</a>
+<header><a href="/tools/"><span aria-hidden="true">← </span>Free workshop tools</a><a href="#example">The 220 mm test</a><a href="#limits">File limits</a></header>
+<main>
+ <div class="intro"><h1>STL viewer &amp; bed fit</h1>
+ <p>Check the size, turn the part and save the angle in a 3MF. Free to use. Your file stays on this device.</p></div>
+ <section id="work" aria-label="STL viewer" tabindex="-1">
+  <div id="idle">
+    <p>Turn on JavaScript in a current browser to open an STL. You can also check the <a href="#example">worked example</a> below.</p>
+  </div>
+  <div id="app" hidden>
+   <div class="tools">
+    <input type="file" id="file" accept=".stl" hidden>
+    <button id="choose" class="primary" aria-describedby="spec">Open STL</button>
+    <span id="spec">or drop one file here</span>
+    <div class="examples" role="group" aria-label="Try the examples"><span>Try a rail</span><button id="round" aria-pressed="true">Round ends</button><button id="square" aria-pressed="false">Square ends</button></div>
+    <button id="clear" class="plain">Clear file</button>
+   </div>
+   <div id="problem" role="alert" hidden></div>
+   <div id="load" role="status" hidden></div>
+   <div class="workspace" id="workspace" hidden>
+    <div class="visual">
+     <div class="topline">
+      <span id="filename" dir="auto"></span>
+      <div class="tabs" role="group" aria-label="Display mode"><button id="plate" aria-pressed="true">Bed</button><button id="orbit" aria-pressed="false">3D view</button></div>
+     </div>
+     <div class="stage" id="stage">
+       <canvas id="drawing" width="840" height="650" role="img" aria-label="Top view of the part on a rectangular bed"></canvas>
+       <span id="waiting" role="status" hidden></span>
+     </div>
+     <div class="legend" id="key"><span>Bed edge</span><span>Margin</span><span id="scaleNote"></span></div>
+     <div class="camera" id="cam" hidden>
+       <button id="left" aria-label="Rotate view left">Left</button><button id="right" aria-label="Rotate view right">Right</button>
+       <button id="up" aria-label="Tilt view up">Up</button><button id="down" aria-label="Tilt view down">Down</button>
+       <button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button>
+       <button id="restore">Reset view</button>
+     </div>
+     <div class="fileNote"><span id="dimensions"></span> <span id="details"></span></div>
+    </div>
+    <div class="desk">
+     <div id="result" aria-live="polite" aria-atomic="true">
+      <h2 id="verdict"></h2>
+      <p id="reason"></p>
+     </div>
+     <div class="turn">
+      <label for="angle">Turn on the bed <output id="deg" for="angle"></output></label>
+      <input id="angle" type="range" min="0" max="1799" step="1" value="450">
+      <div class="row">
+       <button id="straight">Straight · 0°</button>
+       <button id="best">Best angle</button>
+      </div>
+     </div>
+     <div class="preset">
+      <label for="sampleBed">Print bed</label>
+      <select id="sampleBed">
+       <option value="mini">180 × 180 × 180 mm</option>
+       <option value="prusa">250 × 210 × 210 mm</option>
+       <option value="large">256 × 256 × 256 mm</option>
+       <option value="custom">Custom size</option>
+      </select>
+     </div>
+     <fieldset class="measures"><legend>Bed size and edge allowance in millimeters</legend>
+      <label>Width <input id="w" value="180" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+      <label>Depth <input id="d" value="180" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+      <label>Height <input id="h" value="180" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+      <label>Margin <input id="m" value="4" inputmode="decimal" maxlength="10" autocomplete="off"></label>
+     </fieldset>
+     <div class="unitline"><span>All four in mm</span>
+       <label for="units">STL units</label>
+       <select id="units" autocomplete="off"><option value="mm">mm</option><option value="inch">inches</option><option value="cm">cm</option></select>
+     </div>
+     <p id="invalid" role="alert" hidden></p>
+     <p class="readout" id="bedSize"></p>
+     <button id="save" class="primary" disabled>Save rotated 3MF</button>
+     <p class="quiet" id="saving" role="status">Geometry only. Check placement in your slicer.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="worked" id="example" aria-labelledby="proofTitle">
+  <div><p class="folio">One print bed &nbsp; / &nbsp; Two profiles</p>
+   <h2 id="proofTitle">Can a 220 mm part fit on a 180 mm bed?</h2>
+   <p>It depends on the ends. Both rails measure 220 × 24 × 4 mm. Leave 4 mm clear on every edge of a 180 mm square bed and you have 172 mm to work with.</p>
+   <p>At 45°, the square corners reach 172.53 mm across. The rounded rail measures just 162.59 mm across, leaving 8.70 mm on each side. A test using only the original length and width misses that difference.</p>
+   <p class="samples"><a href="rail.stl" download>Round rail STL</a><a href="square-end.stl" download>Square rail STL</a></p>
+   <small>Example files for checking dimensions and slicing.</small>
+  </div>
+  <figure><img src="rail.png" width="1200" height="630" loading="lazy" alt="Both rails at 45 degrees on a 180 mm bed. One leaves 8.70 mm per edge and the other leaves 3.73 mm."><figcaption>Both parts at their best angle. Each dashed line marks the same 4 mm inset.</figcaption></figure>
+ </section>
+ <section class="evidence">
+  <h2>What would it cost to print?</h2>
+  <div><p>We opened the round rail’s 45° export in Bambu Studio 2.9.2.65 with the A1 mini profile, a 0.4 mm nozzle and the 0.20 mm Standard setting. Slicing with PLA Basic, two walls and 15% infill gave 20 layers, <b>11.70 g</b> of material and <b>26 min 12 s</b> including preparation.</p>
+   <p>Those are slicer estimates. We haven’t printed the sample. Use your own profile before you quote a job.</p>
+   <p class="samples"><a href="/tools/3d-print-cost-calculator/#rail">Price the round rail</a><a href="/tools/library-3d-printing-cost/">Check a library fee</a></p>
+  </div>
+ </section>
+ <section class="notes" id="limits">
+  <h2>Before you print</h2>
+  <div>
+   <details open><summary>How does the fit check work?</summary>
+    <p>The viewer measures the outer points of the entire model from above. It tries 1,800 turns from 0° to 179.9° in 0.1° steps, keeping the part the same size and the same way up. The other half turn repeats the same spans. Best angle gives the most room on the tightest edge after centering.</p>
+    <p>The margin applies to each of the four edges. We check height separately. A gap within 0.01 mm of the limit is too close to recommend. A very narrow fit between steps can be missed. The 3D view moves only the camera.</p>
+   </details>
+   <details><summary>Which bed dimensions and margin should I use?</summary>
+    <p>Enter the usable rectangle in your slicer. The <a href="https://www.prusa3d.com/en/product/original-prusa-mini/">Prusa MINI+</a>, for instance, lists a 180 × 180 × 180 mm build volume. A makerspace may set a smaller limit. If you use <a href="https://greenelibrary.info/spark-place/3d-printers/">Spark Place in Greene County</a>, confirm which printer you will use before you go.</p>
+    <p>The 4 mm example is adjustable. Make space for your <a href="https://help.prusa3d.com/article/skirt-and-brim_133969">skirt or brim</a>, clips and support material. The tool can’t detect exclusion zones, purge paths, clamps, bed shape or head clearance. Check the sliced preview and any warnings on the actual printer profile.</p>
+   </details>
+   <details><summary>What if the part looks tiny?</summary>
+    <p>STL leaves out the unit. Pick millimeters, centimeters or inches for the original file and confirm a known length. If you know the right length but not the unit, <a href="/tools/stl-to-3mf/">set a dimension in the converter</a>. Changing the bed size never rescales the part.</p>
+   </details>
+   <details><summary>Which files work and what gets saved?</summary>
+    <p>Open one closed binary or ASCII STL up to 16 MiB and 180,000 triangles. Repair open edges, flipped shells and zero-area faces in CAD first. All pieces move together. To pick one object from a project, <a href="/tools/3mf-to-stl/">open the 3MF and save that part</a>.</p>
+    <p>When the part clears the limits you can save a geometry-only 3MF in millimeters. The rotation is in the vertex coordinates. Your slicer may move or turn it during import or arrangement. The viewer does not check strength, supports, collisions or printability.</p>
+   </details>
+   <details><summary>Where does my model go?</summary>
+    <p>The browser reads your selection on this device. There is no account, upload or analytics script here. Clear file closes the worker and removes the preview. Files you download stay on your device.</p>
+   </details>
+  </div>
+ </section>
+</main>
+<footer><a href="/tools/">All free tools</a><a href="/shop/3d-printing-costs/">Quote a batch</a><a href="/printing.xml">Printing RSS</a><a href="/about/">About the workshop</a></footer>
+</body>
+</html>

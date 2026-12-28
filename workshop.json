@@ -13,6 +13,20 @@
   "language": "en-US",
   "items": [
     {
+      "id": "https://brianandtegan.com/tools/stl-viewer/",
+      "url": "https://brianandtegan.com/tools/stl-viewer/",
+      "title": "Can a 220 mm rail fit on a 180 mm bed?",
+      "content_text": "Two STLs have the same dimensions. At 45 degrees, the one with round ends leaves 8.70 mm per edge. The square ends leave 3.73 mm. Try both or check your own part.",
+      "date_published": "2026-12-28T15:16:22Z",
+      "date_modified": "2026-12-28T15:16:23Z",
+      "image": "https://brianandtegan.com/tools/stl-viewer/rail.png",
+      "tags": [
+        "3D printing",
+        "Fit check",
+        "STL"
+      ]
+    },
+    {
       "id": "https://brianandtegan.com/tools/duplicate-file-finder/",
       "url": "https://brianandtegan.com/tools/duplicate-file-finder/",
       "title": "Which of these three 27-byte files is the copy?",
@@ -59,7 +73,7 @@
       "title": "A three-inch spacer that opened at 3 mm",
       "content_text": "Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.",
       "date_published": "2026-12-28T11:26:44Z",
-      "date_modified": "2026-12-28T14:50:25Z",
+      "date_modified": "2026-12-28T15:16:23Z",
       "image": "https://brianandtegan.com/tools/stl-to-3mf/spacer.png",
       "tags": [
         "3D printing",
@@ -73,7 +87,7 @@
       "title": "How to save just one STL from a 3MF plate",
       "content_text": "Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.",
       "date_published": "2026-12-28T10:29:42Z",
-      "date_modified": "2026-12-28T14:50:25Z",
+      "date_modified": "2026-12-28T15:16:23Z",
       "image": "https://brianandtegan.com/tools/3mf-to-stl/three-tags.png",
       "tags": [
         "3D printing",
@@ -149,7 +163,7 @@
       "title": "What does one failed 3D print cost?",
       "content_text": "At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.",
       "date_published": "2026-12-28T07:08:15Z",
-      "date_modified": "2026-12-28T14:50:25Z",
+      "date_modified": "2026-12-28T15:16:23Z",
       "image": "https://brianandtegan.com/tools/3d-print-cost-calculator/example.png",
       "tags": [
         "3D printing",
