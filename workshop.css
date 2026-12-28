@@ -45,3 +45,28 @@ main #workshop p{max-width:none}
 #workshop .work-note{color:var(--muted);font-size:.88rem;margin-top:1.7rem;padding-top:1rem;border-top:1px solid var(--line)}
 @media(max-width:40rem){.site-header{flex-wrap:wrap;position:relative;padding:.7rem 0 .75rem}.site-header nav{width:100%;justify-content:flex-start;gap:clamp(.7rem,6vw,2.25rem)}.site-header nav .work-nav{position:absolute;right:0;top:.42rem;min-height:2.45rem}.site-header .brand{min-height:2rem}}
 @media(max-width:26rem){#workshop .work-heading{gap:.7rem}.all-tools{font-size:.88rem;padding:.5rem .75rem}}
+/* The full workshop index belongs in the header at every width. */
+.site-header .channel a{display:inline-flex;align-items:center;min-height:2.5rem;white-space:nowrap}
+.site-header .channel .tools-nav{color:#1838c7;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.27em;font-weight:800}
+#workshop .work-ticket .quote-routes{margin-top:.75rem}
+#workshop .work-ticket p a{color:#153eb3;font-weight:620;text-underline-offset:.18em}
+@media(max-width:60rem){
+  .site-header .channel{gap:clamp(.6rem,1.85vw,1.15rem)}
+}
+@media(max-width:49rem){
+  header.site-header{flex-wrap:wrap;position:relative;gap:.08rem;padding:.5rem 0 .2rem}
+  .site-header .brand{min-height:2.65rem}
+  .site-header .channel{width:100%;justify-content:flex-start;gap:.4rem clamp(.66rem,4.25vw,2rem);font-size:.92rem}
+  .site-header .channel .work-nav{position:absolute;top:.5rem;right:0;min-height:2.65rem}
+}
+@media(max-width:31rem){
+  .site-header .channel{justify-content:space-between;gap:.15rem .3rem;font-size:clamp(.81rem,3.66vw,.93rem)}
+}
+@media(max-width:22rem){
+  .site-header .channel .work-nav{padding-inline:.75rem}
+}
+@media(max-width:18.74rem){
+  .site-header .channel .work-nav{position:static}
+  .site-header .channel{gap:.3rem .8rem;justify-content:flex-start}
+  .site-header .brand{white-space:normal}
+}
