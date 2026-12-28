@@ -2,11 +2,12 @@
 
 > Short films about Tegan the cat and a workshop with tools for small print runs, spreadsheets, backup checks, network diagrams and client reports.
 
-The tools run in your browser. Try the sample data first. Download prices are in US dollars. Fourthwall handles checkout. The examples and free files have their own use limits.
+Prices are in US dollars. Fourthwall handles checkout. Check sample file permissions before reuse.
 
 ## Start here
 
 - [Tegan's short films](https://brianandtegan.com/)
+- [About the workshop, sample tests and order help](https://brianandtegan.com/about/)
 - [Choose a free tool by task](https://brianandtegan.com/tools/)
 - [Shop for one-time downloads](https://brianandtegan.com/shop/)
 - [Plain text guide with examples, file limits, prices and links to sample files](https://brianandtegan.com/llms-full.txt)

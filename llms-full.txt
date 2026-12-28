@@ -8,6 +8,12 @@ Start with the job in front of you. For rows that changed order, match on a stab
 
 Print examples use estimates and sample rates. Actual runs can vary. The customer, team, album and loan records in the examples are fictional.
 
+## [Who runs the workshop and where can I get order help?](https://brianandtegan.com/about/)
+
+Tegan is the gray cat in the short films. Brian runs the workshop. Use the three sample checks to compare a price list, find a renamed file or check a slicer estimate. These examples use fictional names and orders.
+
+Fourthwall handles checkout. Workshop downloads come by email. The mugs, shirts and other cat gifts ship as physical goods. For a missing order, start with the store contact form linked from the About page. Keep order details out of public comments.
+
 ## [What changed after the roster was sorted?](https://brianandtegan.com/tools/compare-excel-files/)
 
 Both orders call for eight tags. Match on ID, then compare the Name, Number and Qty fields. T02 moves from row 3 to row 2. AVERI in B3 becomes AVERY in A2. T03 goes from one copy to two. T04 drops from two copies to one. Parker joins the list and Jordan leaves. Five of the original tags are still useful.
