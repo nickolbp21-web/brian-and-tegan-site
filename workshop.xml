@@ -5,7 +5,7 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:16:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:28:36 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
@@ -141,7 +141,7 @@
       <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T15:16:23Z</atom:updated>
+      <atom:updated>2026-12-28T15:28:36Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>

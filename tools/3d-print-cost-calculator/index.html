@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
 <link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
-<link rel="stylesheet" href="plate.css?v=7a0898587">
+<link rel="stylesheet" href="plate.css?v=2a29d4b1f">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,21 +50,21 @@
   }
 }
 </script>
-<script src="plate.js?v=162d71f37" defer></script>
+<script src="plate.js?v=7480a81af" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to calculator</a>
 <header><a href="/tools/">Free workshop tools</a><a href="/tools/filament/">Plan multiple plates</a></header>
 <main id="main">
 <h1>3D print cost calculator</h1>
-<p class="intro">Use the free calculator to price one plate in US dollars. See what’s left if you have to print it twice.</p>
+<p class="intro">Use the free calculator to price one plate in US dollars. See what’s left if you have to print it twice. <a href="#examples">Compare four examples</a>.</p>
 <noscript><p>Turn on JavaScript to change the figures. The cable guide example and the math are below.</p></noscript>
 <div class="calc" inert>
   <section id="inputs" aria-label="Plate and order details">
     <div class="actions">
       <button id="example">Load six cable guides</button><button id="spacer">One spacer</button><button id="ten-spacers">Ten spacers</button><button id="rail">Round rail</button><button id="blank">Start with zeros</button>
     </div>
-    <p id="state">Example rates. Replace them with your own.</p>
+    <p id="state" data-nosnippet>Loading the calculator. The worked examples below need no script.</p>
     <a id="summary" href="#bill">See costs</a>
     <fieldset>
       <legend>From your slicer</legend>
@@ -114,7 +114,7 @@
     <h2 id="receipt">Cost breakdown</h2>
     <div role="status" aria-live="polite" aria-atomic="true" class="announce" id="spoken"></div>
     <div id="problem" hidden><p id="reason"></p><a id="correction" href="#inputs">Return to the first error</a></div>
-    <div id="numbers">
+    <div id="numbers" data-nosnippet>
       <p id="basis">6 parts  ·  5 h 15 min  ·  126 g sliced</p>
       <dl class="costs">
         <div><dt>Filament with waste</dt><dd id="filament">$2.99</dd></div>
@@ -157,6 +157,17 @@
     <h2>What does a failed print cost?</h2>
     <p>On a $24 order, a fee of 5% plus 30¢ takes $1.50. Subtract that and the $17.95 job cost and you have <strong>$4.55 left before tax</strong>.</p>
     <p>A full repeat uses the same plastic, machine time and power. Five extra minutes of work add $2.08. That’s $9.36 in all, turning the $4.55 balance into a <strong>$4.81 loss</strong>. If it fails halfway through, use your actual losses instead of this full-plate scenario.</p>
+    <table id="examples">
+      <caption>What if you have to print the whole plate twice?</caption>
+      <thead><tr><th scope="col">Job</th><th scope="col">First run</th><th scope="col">Repeat</th><th scope="col">Both</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1 spacer</th><td>$2.03</td><td>$1.19</td><td>$3.22</td></tr>
+        <tr><th scope="row">10 spacers</th><td>$4.31</td><td>$3.47</td><td>$7.78</td></tr>
+        <tr><th scope="row">1 round rail</th><td>$2.30</td><td>$1.46</td><td>$3.76</td></tr>
+        <tr><th scope="row">6 guides</th><td>$17.95</td><td>$9.36</td><td>$27.31</td></tr>
+      </tbody>
+    </table>
+    <p>These are job costs in US dollars, before selling fees. The repeat adds two minutes of work for the spacers or rail and five for the guides. Each job uses the same material and machine time on its second run. There’s only one packing charge.</p>
     <p><a href="/watch/3d-print-pricing/">Watch the 38-second price comparison</a> to see why a $28.08 quote still comes up 93¢ short after a full repeat.</p>
     <p>Each expense and percentage fee rounds to the nearest cent, with half cents rounded up. Per-part cost is an average. Break-even is the lowest whole-cent order price that covers the entered costs and fees. Shipping, taxes, refunds and unlisted costs are outside this estimate.</p>
   </div>

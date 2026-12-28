@@ -152,6 +152,9 @@
   else if (location.hash==='#spacer') loadSpacer();
   else if (location.hash==='#rail') loadRail();
   else if (location.hash==='#ten-spacers') loadSpacer(true);
-  else recalculate();
+  else {
+    put('state','Example rates. Replace them with your own.');
+    recalculate();
+  }
   document.querySelector('.calc').hidden=false;document.querySelector('.calc').removeAttribute('inert');
 })();

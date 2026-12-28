@@ -5,7 +5,7 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-28T15:16:23Z</updated>
+  <updated>2026-12-28T15:28:36Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
@@ -133,7 +133,7 @@
     <title>What does one failed 3D print cost?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-cost-calculator/" type="text/html"/>
     <published>2026-12-28T07:08:15Z</published>
-    <updated>2026-12-28T15:16:23Z</updated>
+    <updated>2026-12-28T15:28:36Z</updated>
     <summary type="text">At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
     <category term="3D printing"/>
