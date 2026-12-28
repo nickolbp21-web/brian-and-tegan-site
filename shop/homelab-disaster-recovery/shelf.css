@@ -86,3 +86,4 @@ footer nav{margin-top:16px}
  td+td,th+th{padding-left:10px}
 }
 @media print{body{width:100%}header,.skip,footer nav{display:none}.edition,.exercise,.inside{break-inside:avoid}main>*{padding:1em 0}.buy{background:none;color:var(--ink);padding:0}.cover{box-shadow:none}}
+picture.quickview{display:contents}

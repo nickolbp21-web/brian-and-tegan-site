@@ -119,5 +119,5 @@
   $('print').addEventListener('click',()=>{refresh();if(ready)window.print()});
   window.addEventListener('beforeprint',refresh);
   window.addEventListener('pageshow',refresh);
-  reset();$('editor').hidden=false;$('sample').hidden=false;
+  reset();$('editor').hidden=false;$('editor').removeAttribute('inert');$('sample').hidden=false;$('sample').removeAttribute('inert');
 })();

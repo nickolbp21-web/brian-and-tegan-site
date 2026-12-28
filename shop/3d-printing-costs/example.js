@@ -25,5 +25,5 @@
   node('quote').onclick = () => {quote = true;show()}
   node('offer').onclick = () => {quote = false;show()}
   node('rerun').onclick = () => {failed = !failed;show()}
-  node('controls').hidden = false
+  node('controls').hidden=false;node('controls').removeAttribute('inert')
 })()

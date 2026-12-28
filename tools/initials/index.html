@@ -17,11 +17,11 @@
 <meta name="theme-color" content="#f8f7f3">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'">
-<link rel="stylesheet" href="maker.css">
+<link rel="stylesheet" href="maker.css?v=5d3935f29">
 <script defer src="tiles.js"></script>
 <script defer src="single-tag.js"></script>
 <script defer src="viewer.js"></script>
-<script defer src="maker.js"></script>
+<script defer src="maker.js?v=c3ece9e1e"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"3D bag tag maker","description":"Make a printable bag tag with 1–3 initials and an optional number. Check the 3D preview and download a free STL for personal use. No account or upload.","url":"https://brianandtegan.com/tools/initials/","image":"https://brianandtegan.com/tools/initials/example.jpg","isAccessibleForFree":true,"inLanguage":"en","isPartOf":{"@id":"https://brianandtegan.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},{"@type":"ListItem","position":2,"name":"3D bag tag maker","item":"https://brianandtegan.com/tools/initials/"}]}}</script>
 <meta property="og:site_name" content="Brian &amp; Tegan">
 <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
     <p class="size">22 mm high &nbsp;·&nbsp; 6.3 mm hole</p>
   </div>
   <noscript><p>Turn on JavaScript to design a tag or <a href="/shop/roster-tags/#sample">download a finished example</a>.</p></noscript>
-  <div id="studio" hidden>
+  <div id="studio" inert>
     <section class="press" aria-labelledby="stamp">
       <h2 id="stamp">Your lettering</h2>
       <div class="fields">
@@ -66,7 +66,7 @@
       <div class="paper">
         <canvas id="view" width="1024" height="500" role="img" aria-label="Preview of your bag tag"></canvas>
         <span id="empty" hidden>Check the lettering to see your tag.</span>
-        <p class="dimensions" id="mm" aria-live="polite"></p>
+        <p class="dimensions" id="mm" aria-live="polite">79.4 × 22 × 3.4 mm</p>
       </div>
       <div class="switches">
         <div role="group" aria-label="Preview color" id="color">

@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
 <link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
-<link rel="stylesheet" href="plate.css">
+<link rel="stylesheet" href="plate.css?v=7a0898587">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,7 +48,7 @@
   }
 }
 </script>
-<script src="plate.js" defer></script>
+<script src="plate.js?v=b2a5f3c21" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to calculator</a>
@@ -57,7 +57,7 @@
 <h1>3D print cost calculator</h1>
 <p class="intro">Price one plate in US dollars. See what’s left if you have to print it twice.</p>
 <noscript><p>Turn on JavaScript to change the figures. The cable guide example and the math are below.</p></noscript>
-<div class="calc" hidden>
+<div class="calc" inert>
   <section id="inputs" aria-label="Plate and order details">
     <div class="actions">
       <button id="example">Load six cable guides</button><button id="blank">Start with zeros</button>
@@ -113,28 +113,28 @@
     <div role="status" aria-live="polite" aria-atomic="true" class="announce" id="spoken"></div>
     <div id="problem" hidden><p id="reason"></p><a id="correction" href="#inputs">Return to the first error</a></div>
     <div id="numbers">
-      <p id="basis"></p>
+      <p id="basis">6 parts  ·  5 h 15 min  ·  126 g sliced</p>
       <dl class="costs">
-        <div><dt>Filament with waste</dt><dd id="filament"></dd></div>
-        <div><dt>Machine time</dt><dd id="machine"></dd></div>
-        <div><dt>Electricity</dt><dd id="powerCost"></dd></div>
-        <div><dt>Hands-on labor</dt><dd id="timeCost"></dd></div>
-        <div><dt>Other costs</dt><dd id="otherCost"></dd></div>
-        <div class="strong"><dt>Cost to make</dt><dd id="made"></dd></div>
-        <div><dt>Average per part</dt><dd id="unit"></dd></div>
+        <div><dt>Filament with waste</dt><dd id="filament">$2.99</dd></div>
+        <div><dt>Machine time</dt><dd id="machine">$4.20</dd></div>
+        <div><dt>Electricity</dt><dd id="powerCost">$0.09</dd></div>
+        <div><dt>Hands-on labor</dt><dd id="timeCost">$9.17</dd></div>
+        <div><dt>Other costs</dt><dd id="otherCost">$1.50</dd></div>
+        <div class="strong"><dt>Cost to make</dt><dd id="made">$17.95</dd></div>
+        <div><dt>Average per part</dt><dd id="unit">$2.99</dd></div>
       </dl>
       <dl id="selling">
-        <div><dt>Customer pays</dt><dd id="offer"></dd></div>
-        <div><dt>Fee on the sale</dt><dd id="commission"></dd></div>
-        <div class="strong"><dt>Left before tax</dt><dd id="balance"></dd></div>
+        <div><dt>Customer pays</dt><dd id="offer">$24.00</dd></div>
+        <div><dt>Fee on the sale</dt><dd id="commission">$1.50</dd></div>
+        <div class="strong"><dt>Left before tax</dt><dd id="balance">$4.55</dd></div>
       </dl>
       <div class="failure">
         <h3>One full reprint</h3>
-        <p id="repeatLine"></p>
-        <dl><div class="strong"><dt id="afterLabel"></dt><dd id="after"></dd></div></dl>
+        <p id="repeatLine">Another $9.36 for material, printer, power and 5 min of extra work.</p>
+        <dl><div class="strong"><dt id="afterLabel">Left after reprint</dt><dd id="after">−$4.81</dd></div></dl>
       </div>
       <p id="zeroWarn" hidden></p>
-      <p id="floor"></p>
+      <p id="floor">Break-even for the order is $19.21 on the first run or $29.06 with a full reprint.</p>
     </div>
     <a class="back" href="#inputs">Change the figures ↑</a>
    </div>

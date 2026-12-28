@@ -25,7 +25,7 @@ el('choose').addEventListener('click', () => {
   if (el('result').getBoundingClientRect().bottom > innerHeight) el('result').scrollIntoView({block:'nearest'})
 })
 inspect('A')
-el('bench').hidden = false
+el('bench').hidden=false;el('bench').removeAttribute('inert')
 function route() {
   const server = el('server').checked, phone = el('data').checked, paper = el('paper').checked
   const message = !phone
@@ -36,6 +36,6 @@ function route() {
   el('route').textContent = message
   el('route').classList.toggle('match', phone && (server || paper))
 }
-el('drill').hidden = false
+el('drill').hidden=false;el('drill').removeAttribute('inert')
 el('drill').querySelector('fieldset').addEventListener('change',route)
 route()

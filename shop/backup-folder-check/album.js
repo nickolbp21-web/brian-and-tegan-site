@@ -11,5 +11,5 @@
   }
   buttons.forEach((btn,i)=>btn.addEventListener('click',()=>show(i)))
   show(0)
-  group.hidden=false
+  group.hidden=false;group.removeAttribute('inert')
 }

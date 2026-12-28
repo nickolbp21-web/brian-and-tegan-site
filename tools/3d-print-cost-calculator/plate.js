@@ -131,5 +131,5 @@
   });
   if (fields.some(el => el.value !== el.defaultValue)) changed();
   else recalculate();
-  document.querySelector('.calc').hidden = false;
+  document.querySelector('.calc').hidden=false;document.querySelector('.calc').removeAttribute('inert');
 })();

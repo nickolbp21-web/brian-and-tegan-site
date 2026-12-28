@@ -81,3 +81,6 @@ aside p{margin-top:0}
 }
 @media(max-width:360px){header{font-size:.84rem;column-gap:6px}}
 @media print{.skip,.controls,#show,input,header,footer,.picker{display:none}body{width:100%}#checker,article div,aside{break-inside:avoid}}
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}

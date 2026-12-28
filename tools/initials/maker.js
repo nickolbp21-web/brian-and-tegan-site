@@ -65,6 +65,6 @@
  }
  window.addEventListener('pageshow',update)
  window.addEventListener('resize',preview)
- get('studio').hidden=false
  update()
+ get('studio').hidden=false;get('studio').removeAttribute('inert')
 })()

@@ -186,5 +186,5 @@
     }
   });
   choose(null, null);
-  get('interactive').hidden = false;
+  get('interactive').hidden=false;get('interactive').removeAttribute('inert');
 })();

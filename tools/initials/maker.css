@@ -108,3 +108,6 @@ footer a:last-child{margin-left:auto}
  .shop a{font-size:.91rem;padding-inline:.7rem}
  h1{font-size:2.45rem}
 }
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}

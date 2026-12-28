@@ -66,3 +66,7 @@ aside p:last-of-type{margin:0}
  button{font-size:.94rem}
 }
 @media print{.case .switches,nav,footer,.sale,.buy{display:none}.item[hidden]{display:block}section,.findings,.inside,aside{display:block;padding:1rem 0}.case,figure,dl>div,.item{break-inside:avoid}body{font-size:10pt}h1{font-size:28pt}h2,.case h2{font-size:20pt}.case{padding:.65rem}pre{font-size:13pt}.evidence .item>p:last-child{min-height:0}}
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}
+@media screen and (scripting:enabled){.switches[inert]+.evidence .item:not(:first-child){display:none}}

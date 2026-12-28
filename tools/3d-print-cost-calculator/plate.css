@@ -106,3 +106,6 @@ aside{grid-template-columns:1fr 1.85fr}
  #bill{margin-top:0}
  .paper{padding:12px 6px}
 }
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}

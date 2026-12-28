@@ -101,3 +101,6 @@ summary{font-weight:630;color:var(--plum);cursor:pointer}
  td:last-child{overflow-wrap:anywhere}
  nav{gap:.8rem}
 }
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}

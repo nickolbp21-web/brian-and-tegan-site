@@ -157,3 +157,5 @@ footer.shell{margin-top:54px;padding:18px 0 36px;border-top:1px solid var(--line
  #network{display:block;break-inside:avoid}
  .limit{margin-bottom:0}
 }
+/* Leave the static diagram and paper exercise intact if scripts never load. */
+@media screen and (scripting:enabled){#fallback{min-height:calc(100svh - 7rem)}}

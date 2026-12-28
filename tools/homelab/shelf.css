@@ -84,3 +84,7 @@ input{flex:none;align-self:start;margin:.15rem 0 0;width:1.24rem;height:1.24rem;
  .fig span{display:none}
 }
 @media print{body{color:#000;background:white}header,footer,button,#drill,#book,.buttons{display:none}#bench,#files{display:block}.compare,.shelf{break-inside:avoid}aside{margin-top:1.5rem}}
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}
+picture.quickview{display:contents}

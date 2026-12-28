@@ -95,3 +95,6 @@ footer{border-top:1px solid var(--ink);border-bottom:0;padding-bottom:2.3rem;jus
   .ledger{padding:.5rem;box-shadow:none}
   main{width:100%}
 }
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}

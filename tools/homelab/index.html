@@ -14,8 +14,8 @@
 <meta property="og:description" content="Track a missing card reader through three copies of a camera catalogue. Try a restore exercise in your browser or keep the files for later.">
 <meta property="og:image" content="https://brianandtegan.com/tools/homelab/book.png">
 <meta property="og:image:alt" content="The cover of A Homelab You Can Rebuild. Two small computers sit on a wooden shelf.">
-<link rel="stylesheet" href="shelf.css">
-<script defer src="shelf.js"></script>
+<link rel="stylesheet" href="shelf.css?v=bfa8e9f8e">
+<script defer src="shelf.js?v=37e7d2c95"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Backup and restore exercise","description":"Open three practice backups in your browser. See how a working site can hide a missing or stale record. Free files and a six-page homelab book sample. No login.","url":"https://brianandtegan.com/tools/homelab/","image":"https://brianandtegan.com/tools/homelab/book.png","isAccessibleForFree":true,"inLanguage":"en","isPartOf":{"@id":"https://brianandtegan.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},{"@type":"ListItem","position":2,"name":"Backup and restore exercise","item":"https://brianandtegan.com/tools/homelab/"}]}}</script>
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="Brian &amp; Tegan">
@@ -32,7 +32,7 @@
 <p class="lead">Somebody borrowed the spare card reader. The paper slip at the desk says <strong>42, map room.</strong> Find the backup with the catalogue and a matching record.</p>
 </div>
 <noscript><p>Use the free practice files below to do the exercise without JavaScript.</p></noscript>
-<section id="bench" hidden aria-label="Inspect three practice backups">
+<section id="bench" inert aria-label="Inspect three practice backups">
 <div class="shelf">
   <h2>Open a backup</h2>
   <div class="buttons" role="group" aria-label="Choose a practice backup">
@@ -56,7 +56,7 @@
       <tr><td>05</td><td>Spare card reader</td><td>Top drawer</td></tr></tbody>
     </table>
   </div>
-  <div class="slip" aria-live="polite" aria-atomic="true"><h3 id="slipno"></h3><p id="place"></p></div>
+  <div class="slip" aria-live="polite" aria-atomic="true"><h3 id="slipno">No loan slip</h3><p id="place">You have the usual place for item 05. Where did the last borrower take it?</p></div>
   <button type="button" id="choose">Check A against the desk slip</button>
   <div id="result" role="status" aria-atomic="true"></div>
 </div>
@@ -74,7 +74,7 @@
     <p>Keep the originals. One matching record tells you about that record alone. Repeat the test for other data, settings and permissions that matter.</p>
   </aside>
 </section>
-<section id="drill" hidden>
+<section id="drill" inert>
   <p class="flag">A second exercise / At home</p>
   <h2>Where did you put the link to the spare album?</h2>
   <p>Suppose the photo server goes down. A second copy of the photos is safe on the internet. Try changing the household plan below. Nothing here connects to your devices.</p>
@@ -83,10 +83,10 @@
     <label><input type="checkbox" id="data" checked> A phone with an internet connection</label>
     <label><input type="checkbox" id="paper"> A printed copy of the web address</label>
   </fieldset>
-  <p id="route" role="status" aria-atomic="true"></p>
+  <p id="route" role="status" aria-atomic="true">The spare album is online. Its only address is on the failed server. Try adding a paper copy of the address.</p>
 </section>
 <section id="book">
-  <a href="sample.pdf" aria-label="Open the book sample"><img src="book.png" alt="A Homelab You Can Rebuild, first edition" loading="lazy" width="1350" height="1800"></a>
+  <a href="sample.pdf" aria-label="Open the book sample"><picture class="quickview"><source type="image/webp" sizes="(max-width: 760px) 248px, 380px" srcset="/assets/quickviews/rebuild-480.webp 480w, /assets/quickviews/rebuild-960.webp 960w"><img src="/assets/catalog/a-homelab-you-can-rebuild-68-page-guide-and-18-quick-starts.jpg" alt="A Homelab You Can Rebuild, first edition" loading="lazy" width="1350" height="1800"></picture></a>
   <div>
     <p class="flag">The full book</p>
     <h2>A Homelab You Can Rebuild</h2>

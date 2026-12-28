@@ -68,3 +68,7 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0;font-size:.9rem;color:v
   body>*:not(#paper){display:none!important}
   body>#paper{display:block!important;font:12pt/1.55 var(--sans);white-space:pre-wrap;overflow-wrap:anywhere}
 }
+/* Sample controls have a stable footprint, but only respond once initialized. */
+@media screen{[inert]{opacity:.66;pointer-events:none;user-select:none}}
+@media (scripting:none){[inert]{display:none!important}}
+picture.quickview{display:contents}
