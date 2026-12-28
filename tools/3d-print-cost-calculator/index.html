@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>3D print cost calculator | Filament, labor and reprints</title>
+<meta name="description" content="Estimate 3D printing cost per part and per plate. Include filament, machine time, electricity, labor and fees. See what one failed print costs. Free, no login.">
+<link rel="canonical" href="https://brianandtegan.com/tools/3d-print-cost-calculator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:url" content="https://brianandtegan.com/tools/3d-print-cost-calculator/">
+<meta property="og:title" content="3D print cost calculator">
+<meta property="og:description" content="Would you take $24 for six cable guides? Enter your own plate, price and rates. See your cost per piece and what a full reprint takes out of the order.">
+<meta property="og:image" content="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png">
+<meta property="og:image:alt" content="The six-piece example costs $17.95 to make. A $24 sale leaves $4.55 after the selling fee.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="stylesheet" href="plate.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "3D print cost calculator",
+  "description": "Estimate the USD cost of one FDM print plate, including labor, power and optional fees. Compare the balance at a given price with the cost of repeating the print once.",
+  "url": "https://brianandtegan.com/tools/3d-print-cost-calculator/",
+  "image": "https://brianandtegan.com/tools/3d-print-cost-calculator/example.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "A current browser with JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+        {"@type":"ListItem","position":2,"name":"3D print cost calculator","item":"https://brianandtegan.com/tools/3d-print-cost-calculator/"}
+      ]
+    }
+  }
+}
+</script>
+<script src="plate.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to calculator</a>
+<header><a href="/tools/">Free workshop tools</a><a href="/tools/filament/">Plan multiple plates</a></header>
+<main id="main">
+<h1>3D print cost calculator</h1>
+<p class="intro">Price one plate in US dollars. See what’s left if you have to print it twice.</p>
+<noscript><p>Turn on JavaScript to change the figures. The cable guide example and the math are below.</p></noscript>
+<div class="calc" hidden>
+  <section id="inputs" aria-label="Plate and order details">
+    <div class="actions">
+      <button id="example">Load six cable guides</button><button id="blank">Start with zeros</button>
+    </div>
+    <p id="state">Example rates. Replace them with your own.</p>
+    <a id="summary" href="#bill">See costs</a>
+    <fieldset>
+      <legend>From your slicer</legend>
+      <p>Use the whole plate, including supports, brims and purge.</p>
+      <div class="fields">
+        <label for="quantity">Good parts<span><input type="text" autocomplete="off" inputmode="numeric" id="quantity" value="6" data-places="0" aria-describedby="er-quantity"><i>pcs</i></span><small id="er-quantity" hidden></small></label>
+        <label for="weight">Filament<span><input type="text" autocomplete="off" inputmode="decimal" id="weight" value="126" data-places="3" aria-describedby="er-weight"><i>g</i></span><small id="er-weight" hidden></small></label>
+        <label for="price">Price per kg<span><input type="text" autocomplete="off" inputmode="decimal" id="price" value="22.00" data-places="2" aria-describedby="er-price"><i>$/kg</i></span><small id="er-price" hidden></small></label>
+        <label for="hours">Print hours<span><input type="text" autocomplete="off" inputmode="numeric" id="hours" value="5" data-places="0" aria-describedby="er-hours"><i>h</i></span><small id="er-hours" hidden></small></label>
+        <label for="minutes">Plus minutes<span><input type="text" autocomplete="off" inputmode="numeric" id="minutes" value="15" data-places="0" aria-describedby="er-minutes"><i>min</i></span><small id="er-minutes" hidden></small></label>
+        <label for="waste">Extra waste<span><input type="text" autocomplete="off" inputmode="decimal" id="waste" value="8" data-places="2" aria-describedby="er-waste"><i>%</i></span><small id="er-waste" hidden></small></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Printer and power</legend>
+      <div class="fields">
+        <label for="wear">Machine rate<span><input type="text" autocomplete="off" inputmode="decimal" id="wear" value="0.80" data-places="4" aria-describedby="er-wear"><i>$/h</i></span><small id="er-wear" hidden></small></label>
+        <label for="power">Average draw<span><input type="text" autocomplete="off" inputmode="decimal" id="power" value="110" data-places="2" aria-describedby="er-power"><i>W</i></span><small id="er-power" hidden></small></label>
+        <label for="electric">Electricity<span><input type="text" autocomplete="off" inputmode="decimal" id="electric" value="0.15" data-places="4" aria-describedby="er-electric"><i>$/kWh</i></span><small id="er-electric" hidden></small></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Hands-on work</legend>
+      <p>Include setup and cleanup. Count packing just once.</p>
+      <div class="fields">
+        <label for="work">Your time<span><input type="text" autocomplete="off" inputmode="decimal" id="work" value="22" data-places="2" aria-describedby="er-work"><i>min</i></span><small id="er-work" hidden></small></label>
+        <label for="labor">Labor rate<span><input type="text" autocomplete="off" inputmode="decimal" id="labor" value="25.00" data-places="2" aria-describedby="er-labor"><i>$/h</i></span><small id="er-labor" hidden></small></label>
+        <label for="other">Other costs<span><input type="text" autocomplete="off" inputmode="decimal" id="other" value="1.50" data-places="2" aria-describedby="er-other"><i>$</i></span><small id="er-other" hidden></small></label>
+        <label for="again">Reprint work<span><input type="text" autocomplete="off" inputmode="decimal" id="again" value="5" data-places="2" aria-describedby="er-again"><i>min</i></span><small id="er-again" hidden></small></label>
+        <p>Extra minutes only if you have to restart a whole plate.</p>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>If you’re selling</legend>
+      <p>Use one price for all the parts together. Set sale and fees to zero for a personal print.</p>
+      <div class="fields">
+        <label for="sale">Order price<span><input type="text" autocomplete="off" inputmode="decimal" id="sale" value="24.00" data-places="2" aria-describedby="er-sale"><i>$</i></span><small id="er-sale" hidden></small></label>
+        <label for="percent">Selling fee<span><input type="text" autocomplete="off" inputmode="decimal" id="percent" value="5" data-places="2" aria-describedby="er-percent"><i>%</i></span><small id="er-percent" hidden></small></label>
+        <label for="fixed">Fixed fee<span><input type="text" autocomplete="off" inputmode="decimal" id="fixed" value="0.30" data-places="2" aria-describedby="er-fixed"><i>$</i></span><small id="er-fixed" hidden></small></label>
+      </div>
+    </fieldset>
+    <a class="goto" href="#bill">See the cost breakdown ↓</a>
+    <p class="privacy">No uploads, saved jobs or analytics. Check your numbers before quoting.</p>
+  </section>
+  <section id="bill" tabindex="-1" aria-labelledby="receipt">
+   <div class="paper">
+    <h2 id="receipt">Cost breakdown</h2>
+    <div role="status" aria-live="polite" aria-atomic="true" class="announce" id="spoken"></div>
+    <div id="problem" hidden><p id="reason"></p><a id="correction" href="#inputs">Return to the first error</a></div>
+    <div id="numbers">
+      <p id="basis"></p>
+      <dl class="costs">
+        <div><dt>Filament with waste</dt><dd id="filament"></dd></div>
+        <div><dt>Machine time</dt><dd id="machine"></dd></div>
+        <div><dt>Electricity</dt><dd id="powerCost"></dd></div>
+        <div><dt>Hands-on labor</dt><dd id="timeCost"></dd></div>
+        <div><dt>Other costs</dt><dd id="otherCost"></dd></div>
+        <div class="strong"><dt>Cost to make</dt><dd id="made"></dd></div>
+        <div><dt>Average per part</dt><dd id="unit"></dd></div>
+      </dl>
+      <dl id="selling">
+        <div><dt>Customer pays</dt><dd id="offer"></dd></div>
+        <div><dt>Fee on the sale</dt><dd id="commission"></dd></div>
+        <div class="strong"><dt>Left before tax</dt><dd id="balance"></dd></div>
+      </dl>
+      <div class="failure">
+        <h3>One full reprint</h3>
+        <p id="repeatLine"></p>
+        <dl><div class="strong"><dt id="afterLabel"></dt><dd id="after"></dd></div></dl>
+      </div>
+      <p id="zeroWarn" hidden></p>
+      <p id="floor"></p>
+    </div>
+    <a class="back" href="#inputs">Change the figures ↑</a>
+   </div>
+   <p class="more">Need a customer quote? <a href="/shop/3d-printing-costs/">See the $28.08 example</a> from the $12 offline calculator.</p>
+  </section>
+</div>
+<article>
+  <div>
+    <h2>How much does a 3D print cost?</h2>
+    <p>Take six cable guides that use 126 g in 5 hours and 15 minutes. A $22 spool weighing 1 kg puts the plastic at $2.77. An extra 8% allowance takes that to $2.99. Leave the allowance at zero if your slicer already accounts for all the material you expect to use.</p>
+    <p>At $0.80 per hour, machine time costs $4.20. A printer averaging 110 watts uses 0.5775 kWh for this job. At $0.15 per kWh that costs $0.09. Set the separate power rate to zero if you already included it in your machine rate.</p>
+    <p>Allow 22 minutes at $25 an hour for the work you do yourself. That adds $9.17. Add $1.50 for packing and the total comes to <strong>$17.95, or about $2.99 per part</strong>.</p>
+  </div>
+  <div>
+    <h2>What does a failed print cost?</h2>
+    <p>On a $24 order, a fee of 5% plus 30¢ takes $1.50. Subtract that and the $17.95 job cost and you have <strong>$4.55 left before tax</strong>.</p>
+    <p>A full repeat uses the same plastic, machine time and power. Five extra minutes of work add $2.08. That’s $9.36 in all, turning the $4.55 balance into a <strong>$4.81 loss</strong>. If it fails halfway through, use your actual losses instead of this full-plate scenario.</p>
+    <p>Each expense and percentage fee rounds to the nearest cent, with half cents rounded up. Per-part cost is an average. Break-even is the lowest whole-cent order price that covers the entered costs and fees. Shipping, taxes, refunds and unlisted costs are outside this estimate.</p>
+  </div>
+</article>
+<aside>
+  <h2>More than one plate?</h2>
+  <p>Seven parts can mean two full plates or a full plate and a single. <a href="/tools/filament/">Compare both layouts in the batch planner</a>. For repeat orders, the <a href="/shop/3d-printing-costs/">offline quote calculator</a> saves rate files, tests a partial reprint and prepares a customer estimate.</p>
+</aside>
+</main>
+<footer><a href="/">Brian &amp; Tegan</a><a href="/shop/">Shop</a><a href="/visits/">Visitor privacy</a><a href="/workshop.xml">Workshop RSS</a></footer>
+</body>
+</html>

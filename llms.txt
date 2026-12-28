@@ -7,6 +7,7 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 ## Free tools
 
 - [Choose a tool by task](https://brianandtegan.com/tools/)
+- [3D print cost calculator for one plate, including labor, selling fees and a full reprint](https://brianandtegan.com/tools/3d-print-cost-calculator/)
 - [3D printing batch calculator for two sliced plates](https://brianandtegan.com/tools/filament/)
 - [Single bag tag maker for initials and jersey numbers, personal use STL](https://brianandtegan.com/tools/initials/)
 - [Practice restoring the missing card reader record](https://brianandtegan.com/tools/homelab/)
