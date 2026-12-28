@@ -1,16 +1,32 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Brian &amp; Tegan workshop</title>
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:11:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:37:12 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Can a $24 3D print order cover a reprint?</title>
+      <link>https://brianandtegan.com/watch/3d-print-pricing/</link>
+      <description>Watch a 38-second comparison of four order prices. A second run puts the buyer’s $24 offer $4.81 below cost. The $28.08 quote still loses 93 cents. See the prices that cover two runs and keep a 30 percent margin, with a transcript and a per-piece example.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/watch/3d-print-pricing/</guid>
+      <enclosure url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4" length="2917465" type="video/mp4"/>
+      <media:content medium="video" url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4" fileSize="2917465" type="video/mp4" duration="38" width="1260" height="1680">
+        <media:title>Can a $24 3D print order cover a reprint?</media:title>
+        <media:description>Watch a $24 order for six cable guides go from $4.55 left to a $4.81 loss. Compare the price that covers a reprint with one that keeps a 30% margin.</media:description>
+        <media:thumbnail url="https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png"/>
+      </media:content>
+      <category>3D printing</category>
+      <category>Cost estimation</category>
+      <category>Workshop video</category>
+      <pubDate>Mon, 28 Dec 2026 09:37:12 GMT</pubDate>
+    </item>
     <item>
       <title>The line breaks changed. So did the screw length.</title>
       <link>https://brianandtegan.com/tools/compare-text/</link>

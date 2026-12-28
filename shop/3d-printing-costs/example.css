@@ -29,13 +29,20 @@ h3{font-size:1.92rem}
 .ledger{padding:clamp(1.1rem,2.6vw,2.3rem);background:white;border-top:5px solid var(--rust);box-shadow:0 1px 1px #243b4422,0 12px 27px -12px #243b441a}
 .caption{align-items:center;font-size:1.16rem}
 .caption span{white-space:nowrap}
-.pair{display:grid;grid-template-columns:.9fr 1.1fr;margin:1.2rem 0 .25rem}
+.pair{display:grid;grid-template-columns:1fr 1fr;margin:1rem 0 .25rem;gap:.4rem}
 button{color:var(--ink);font:650 1rem/1.25 "Segoe UI",system-ui,sans-serif;padding:.78rem .2rem;cursor:pointer;background:transparent;border:0;min-height:44px}
-.pair button{border:1px solid var(--tint)}
-.pair button+button{border-left:0}
+.pair button{border:1px solid var(--tint);padding:.53rem .22rem .61rem;font-weight:500;font-size:.925rem}
+.pair button b{display:block;font-size:1.16rem;font-weight:700;letter-spacing:-.015em;margin-bottom:.1rem}
+.pair button:focus-visible{outline-offset:1px;position:relative;z-index:1}
+@media(prefers-reduced-motion:no-preference){
+  .pair button{transition:background-color 120ms ease-out,color 120ms ease-out}
+}
 .pair button[aria-pressed=true]{background:var(--tint);color:#fff}
 button[aria-pressed=false]:hover{background:#edf4ef}
-#rerun{display:flex;align-items:center;gap:.65rem;padding:.72rem 0}
+#rerun{display:flex;align-items:center;gap:.65rem;padding:.72rem 0;width:100%;text-align:left}
+#rerun:focus-visible{outline-offset:1px}
+#rerun span{flex-shrink:0}
+#controls+dl{margin-top:0}
 #rerun span{display:grid;place-items:center;width:1.23rem;height:1.23rem;border:1.5px solid currentColor}
 #rerun[aria-pressed=true]{color:var(--rust)}
 #rerun[aria-pressed=true] span:after{content:"✓";font-size:.96rem;font-weight:bold}
@@ -86,6 +93,12 @@ footer{border-top:1px solid var(--ink);border-bottom:0;padding-bottom:2.3rem;jus
   .eyebrow{font-size:.73rem}
   .caption span{font-size:.71rem}
   .result strong{font-size:2rem}
+}
+@media(max-width:380px){
+  .pair button{font-size:.82rem}
+  .pair button b{font-size:1.08rem}
+  .ledger{padding:1rem .7rem}
+  .caption{flex-wrap:wrap}
 }
 @media print{
   body{background:white;font-size:11pt}

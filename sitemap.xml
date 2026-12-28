@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://brianandtegan.com/</loc>
   </url>
@@ -15,6 +15,22 @@
     <image:image>
       <image:loc>https://brianandtegan.com/tools/compare-text/parts-list.png</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/watch/3d-print-pricing/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.png</video:thumbnail_loc>
+      <video:title>Can a $24 3D print order cover a reprint?</video:title>
+      <video:description>Watch a $24 order for six cable guides go from $4.55 left to a $4.81 loss. Compare the price that covers a reprint with one that keeps a 30% margin.</video:description>
+      <video:content_loc>https://brianandtegan.com/watch/3d-print-pricing/six-cable-guides.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-28T09:37:12Z</video:publication_date>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/home-network-diagram/</loc>

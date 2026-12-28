@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://brianandtegan.com/shop/3d-printing-costs/offer.png">
 <meta property="og:image:alt" content="Six cable guides. The shop quotes $28.08 and the buyer offers $24.">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="stylesheet" href="example.css?v=b65f35df9">
+<link rel="stylesheet" href="example.css?v=2ab7d05c8">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":["Product","SoftwareApplication"],"name":"3D print quote calculator","description":"An offline USD calculator for filament printing. Test offers, budget for repeat prints and export a customer estimate.","url":"https://brianandtegan.com/shop/3d-printing-costs/","image":"https://brianandtegan.com/shop/3d-printing-costs/offer.png","applicationCategory":"BusinessApplication","operatingSystem":"Desktop with current Brave, Chrome or Edge","softwareVersion":"2.0","offers":{"@type":"Offer","price":"12.00","priceCurrency":"USD","url":"https://brianandtegan-shop.fourthwall.com/products/3d-print-quote-calculator-offline-usd-estimates","availability":"https://schema.org/InStock"},"category":"Downloadable software","mainEntityOfPage":{"@type":"WebPage","url":"https://brianandtegan.com/shop/3d-printing-costs/","isPartOf":{"@id":"https://brianandtegan.com/#website"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Shop","item":"https://brianandtegan.com/shop/"},{"@type":"ListItem","position":2,"name":"3D print quote calculator","item":"https://brianandtegan.com/shop/3d-printing-costs/"}]}}}</script>
 <script src="/visits.js" defer></script>
 <link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
@@ -36,14 +36,17 @@
       <a class="sample" href="estimate.pdf">See the customer PDF</a>
     </div>
     <p class="fine">One-time download in USD. Runs offline on a computer.</p>
+    <p class="fine"><a href="/watch/3d-print-pricing/">Watch the four prices in 38 seconds</a> or try them here.</p>
     <p class="fine">Pricing a single plate? <a href="/tools/3d-print-cost-calculator/">Try the free 3D print cost calculator</a>.</p>
   </div>
   <div class="ledger" id="example">
-    <div class="caption"><strong>Cable guide set</strong><span>6 pieces</span></div>
+    <div class="caption"><strong>Six cable guides</strong><span>5% + 30¢ fee</span></div>
     <div inert id="controls">
       <div class="pair" role="group" aria-label="Choose a selling price">
-        <button aria-pressed="true" id="offer">$24 offer</button>
-        <button aria-pressed="false" id="quote">$28.08 quote</button>
+        <button aria-pressed="true" id="offer"><b>$24.00</b> Buyer’s offer</button>
+        <button aria-pressed="false" id="quote"><b>$28.08</b> Original quote</button>
+        <button aria-pressed="false" id="even"><b>$29.06</b> Cover a repeat</button>
+        <button aria-pressed="false" id="margin"><b>$42.48</b> 30% after repeat</button>
       </div>
       <button id="rerun" aria-pressed="false"><span aria-hidden="true"></span>One plate fails</button>
     </div>
@@ -55,9 +58,9 @@
     </dl>
     <div class="result" aria-live="polite" aria-atomic="true">
       <div><span id="type">Left before tax</span><strong id="total">$4.55</strong></div>
-      <p id="take">A 19% margin. At $25 an hour, you have room for 15 minutes of work to hit 30%. You allowed 22.</p>
+      <p id="take">That leaves 19% of the sale. One failed plate would cost another $9.36.</p>
     </div>
-    <noscript><p>At $28.08 you keep $8.43 before tax. A full repeat adds $9.36, leaving a loss at either price.</p></noscript>
+    <noscript><p>At $28.08 you keep $8.43 before tax. A full repeat adds $9.36, leaving a 93¢ loss. The whole order breaks even at $29.06. To keep 30% after a repeat, charge $42.48.</p></noscript>
   </div>
 </section>
 <section class="detail" aria-labelledby="cost">
@@ -69,7 +72,8 @@
     <details>
       <summary>Why does a repeat run cost $9.36?</summary>
       <p>Another 126 g with the same waste allowance costs $2.99. Add $4.20 for the machine, 9¢ for power and $2.08 for five minutes of work. You only pack the order once.</p>
-      <p>If you choose to cover that whole second run up front at the same target margin, the quote rises to $42.48. You decide whether to include it.</p>
+      <p>After two runs, your costs total $27.31. A $29.06 order covers that and a $1.75 fee. If you bill six equal line items to the cent, round up to $4.85 each, or $29.10 for six.</p>
+      <p>To keep a 30% margin even after a full repeat, quote $7.08 each, or $42.48 for six. That leaves $12.75 after costs and fees. For a partial failure, use the material and time you actually lost.</p>
     </details>
   </div>
   <table><caption>First run for all six pieces</caption>
@@ -117,6 +121,6 @@
 </section>
 </main>
 <footer><a href="/tools/">Free workshop tools</a><a href="/">Brian &amp; Tegan</a><a href="/shop/">Shop</a><a href="/visits/">Visitor privacy</a><a href="https://brianandtegan-shop.fourthwall.com/pages/returns-faq">Returns &amp; FAQ</a><a href="https://brianandtegan-shop.fourthwall.com/contact">Store contact</a></footer>
-<script src="example.js?v=4e66bcf76"></script>
+<script src="example.js?v=7f6a300bb"></script>
 </body>
 </html>

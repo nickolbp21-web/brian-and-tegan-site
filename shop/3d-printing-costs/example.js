@@ -1,29 +1,37 @@
 'use strict'
 ;(() => {
-  // Display only the four fixed outcomes from the cable guide example.
   const node = id => document.getElementById(id)
-  let quote = false, failed = false
-  const outcomes = [
-    ['$4.55','A 19% margin. At $25 an hour, you have room for 15 minutes of work to hit 30%. You allowed 22.'],
-    ['$8.43','Just over 30% after 22 minutes of paid work. A full repeat would cost more than you have left.'],
-    ['−$4.81','The extra $9.36 wipes out the $4.55 you had left. That puts this order $4.81 below cost.'],
-    ['−$0.93','Even at $4.68 a piece, repeating the plate puts you 93¢ below cost.']
-  ]
-  function show(){
-    node('quote').setAttribute('aria-pressed', String(quote))
-    node('offer').setAttribute('aria-pressed', String(!quote))
-    node('rerun').setAttribute('aria-pressed', String(failed))
-    node('amount').textContent = quote ? '$28.08' : '$24.00'
-    node('fee').textContent = quote ? '−$1.70' : '−$1.50'
-    node('repeat').textContent = failed ? '−$9.36' : '$0.00'
-    const [balance, explain] = outcomes[Number(quote) + 2*Number(failed)]
-    node('type').textContent = failed ? 'Loss before tax' : 'Left before tax'
-    node('total').textContent = balance
-    node('take').textContent = explain
-    node('example').classList.toggle('loss',failed)
+  const options = {
+    offer: [2400, 'That leaves 19% of the sale. One failed plate would cost another $9.36.',
+      'The extra $9.36 uses up the $4.55 you had left and puts the order $4.81 below cost.'],
+    quote: [2808, 'The $4.68 unit price leaves just over 30% after paying for 22 minutes of work.',
+      'Your original quote covers most of the second run. You’re still 93¢ short.'],
+    even: [2906, 'You have just enough left to print the whole set again.',
+      'The order breaks even. Charge one cent less and you lose one cent.'],
+    margin: [4248, 'At $7.08 each, you keep $22.11 when the first plate succeeds.',
+      'At $7.08 each, you keep 30% of the sale even after printing twice.']
   }
-  node('quote').onclick = () => {quote = true;show()}
-  node('offer').onclick = () => {quote = false;show()}
-  node('rerun').onclick = () => {failed = !failed;show()}
-  node('controls').hidden=false;node('controls').removeAttribute('inert')
+  const money = cents => (cents<0?'−':'')+'$'+(Math.abs(cents)/100).toFixed(2)
+  let price = 'offer', failed = false
+  function show(){
+    for(const id of Object.keys(options)) node(id).setAttribute('aria-pressed', String(price===id))
+    node('rerun').setAttribute('aria-pressed', String(failed))
+    const [sale, first, second]=options[price]
+    // Whole cents, with a half-cent fee rounded up.
+    const fee=30+Math.floor((sale*5+50)/100)
+    const repeat=failed?936:0
+    const balance=sale-fee-1795-repeat
+    node('amount').textContent=money(sale)
+    node('fee').textContent=money(-fee)
+    node('repeat').textContent=money(-repeat)
+    node('type').textContent=balance<0?'Loss before tax':balance===0?'Break-even':'Left before tax'
+    node('total').textContent=money(balance)
+    node('take').textContent=failed?second:first
+    node('example').classList.toggle('loss',balance<0)
+  }
+  for (const id of Object.keys(options)) node(id).onclick=()=>{price=id;show()}
+  node('rerun').onclick=()=>{failed=!failed;show()}
+  show()
+  node('controls').hidden=false
+  node('controls').removeAttribute('inert')
 })()
