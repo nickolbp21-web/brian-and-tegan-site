@@ -49,7 +49,7 @@
 <header><a href="/tools/">Free workshop tools</a><nav aria-label="On this page"><a href="#how">How it works</a><a href="#limits">File limits</a></nav></header>
 <main>
   <h1>3MF to STL converter</h1>
-  <p class="lead">Choose one part from a 3MF, or save them all as separate STLs. You can also open an STL to check its size.</p>
+  <p class="lead">Save one part from a 3MF or all the parts as separate STLs. Check an STL’s size here too. All exports are free.</p>
   <noscript><p>For the interactive viewer, enable JavaScript in your browser. You can still read the example and download the original 3MF below.</p><img class="poster" src="three-tags.png" width="1200" height="630" alt="Three sample tags in the 3MF viewer with Avery in the middle."></noscript>
   <section class="bench" id="inspect" aria-label="STL viewer and 3MF converter" hidden>
     <div class="pick">
@@ -114,6 +114,7 @@
     </section>
     <section id="limits">
       <h2>What survives conversion?</h2>
+      <p>Going the other way? <a href="/tools/stl-to-3mf/">Convert an STL to 3MF</a> to record the intended print size. If your three-inch part reads as 3 mm, check the original units first.</p>
       <p>The converter applies the 3MF placements and converts lengths to millimetres. Each row represents one printable build item, including its components. The width is the X span in the source layout. A tilted part can measure differently once you lay it flat.</p>
       <details><summary>One file, separate parts or a full layout?</summary>
         <p>Select a row to export that item. The ZIP gives every item its own STL with the original coordinates. The full layout puts the triangles in one file without merging intersecting solids. Slicers may recenter them. Plate assignments, colors, materials, supports generated during slicing and printer settings do not travel with the STL.</p></details>

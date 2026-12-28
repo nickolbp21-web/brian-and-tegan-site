@@ -5,12 +5,22 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:29:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:26:44 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A three-inch spacer that opened at 3 mm</title>
+      <link>https://brianandtegan.com/tools/stl-to-3mf/</link>
+      <description>Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/stl-to-3mf/</guid>
+      <category>3D printing</category>
+      <category>File conversion</category>
+      <category>3MF</category>
+      <pubDate>Mon, 28 Dec 2026 11:26:44 GMT</pubDate>
+    </item>
     <item>
       <title>How to save just one STL from a 3MF plate</title>
       <link>https://brianandtegan.com/tools/3mf-to-stl/</link>

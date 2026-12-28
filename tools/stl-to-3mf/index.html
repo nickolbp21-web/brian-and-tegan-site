@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>STL to 3MF converter | Set the print size in mm or inches</title>
+<meta name="description" content="Convert STL to 3MF free in your browser. Fix a 25.4× size error, set one known dimension and verify the exported file. Your model stays on your device.">
+<link rel="canonical" href="https://brianandtegan.com/tools/stl-to-3mf/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/stl-to-3mf/">
+<meta property="og:title" content="A three-inch spacer that opened at three millimeters">
+<meta property="og:description" content="Choose the STL’s original units or enter one known dimension. Save a 3MF with the scale built in and check it in your slicer.">
+<meta property="og:image" content="https://brianandtegan.com/tools/stl-to-3mf/spacer.png">
+<meta property="og:image:alt" content="A slotted spacer in the converter. Its three-inch length becomes 76.2 millimeters in the 3MF.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="stylesheet" href="size.css">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebApplication",
+ "name":"STL to 3MF converter",
+ "url":"https://brianandtegan.com/tools/stl-to-3mf/",
+ "image":"https://brianandtegan.com/tools/stl-to-3mf/spacer.png",
+ "description":"Convert one STL to a 3MF model in millimeters. Choose the original units or a known axis length. Check the coordinates after export.",
+ "applicationCategory":"UtilitiesApplication",
+ "operatingSystem":"Any",
+ "browserRequirements":"Current browser with JavaScript and Web Workers",
+ "isAccessibleForFree":true,
+ "inLanguage":"en",
+ "mainEntityOfPage":{"@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+   {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+   {"@type":"ListItem","position":2,"name":"STL to 3MF converter","item":"https://brianandtegan.com/tools/stl-to-3mf/"}
+ ]}}
+}
+</script>
+<script type="module" src="size.js"></script>
+</head>
+<body>
+<a class="skip" href="#choose">Skip to file selection</a>
+<header class="wrap"><a href="/tools/">Free tools</a><a href="#setupTitle">Set the size</a><a href="/tools/3mf-to-stl/">3MF to STL</a></header>
+<main class="wrap">
+  <div class="intro"><h1>STL to 3MF converter</h1>
+    <p>Choose the original units or set one known length. Save the whole part in millimeters.</p>
+  </div>
+  <noscript><p>Turn on JavaScript to convert a file. You can still <a href="#example">read the worked example</a> and compare it with your slicer.</p></noscript>
+  <section class="bench" aria-label="Convert a model">
+    <div class="drawing">
+      <div class="pick">
+        <input type="file" id="file" accept=".stl,model/stl" hidden>
+        <button type="button" id="choose">Open STL</button>
+        <span class="drop" id="tip">or drop a file here</span>
+        <button type="button" id="reset" class="text">Load example</button>
+        <button type="button" id="forget" class="text" hidden>Clear file</button>
+      </div>
+      <p class="caption">Free to export. No upload or account. One STL up to 16 MiB and 180,000 triangles.</p>
+      <div class="figure">
+        <div class="filebar"><b id="source">Example · spacer.stl</b><span id="type"></span></div>
+        <div id="stage">
+          <canvas id="mesh" width="750" height="310" role="img" aria-label="Model preview"></canvas>
+          <p id="message">Loading the spacer…</p>
+        </div>
+        <div class="viewbar" role="group" aria-label="Change view">
+          <button data-view="angle" aria-pressed="true">Angle</button>
+          <button data-view="top" aria-pressed="false">Top</button>
+          <button data-view="side" aria-pressed="false">Front</button>
+          <span id="tri"></span>
+        </div>
+      </div>
+      <p class="caption" id="detail">The preview fits the window. Use the numbers to check physical size.</p>
+    </div>
+    <div class="setup">
+      <h2 id="setupTitle">Set the size</h2>
+      <label for="mode">How did you export the STL?</label>
+      <select id="mode" disabled autocomplete="off">
+        <option value="mm">In millimeters</option>
+        <option value="inch" selected>In inches</option>
+        <option value="cm">In centimeters</option>
+        <option value="target">I know one dimension</option>
+      </select>
+      <div class="custom" id="custom" hidden>
+        <label for="axis">Axis<select id="axis" autocomplete="off"><option value="0">X</option><option value="1">Y</option><option value="2">Z</option></select></label>
+        <label for="wanted">Full length, mm<input type="text" inputmode="decimal" id="wanted" autocomplete="off" maxlength="18" placeholder="76.2" aria-describedby="fixedNote"></label>
+        <p class="caption" id="fixedNote">Use the whole span, edge to edge on that axis. All three dimensions scale together.</p>
+      </div>
+      <table>
+        <caption class="sr">Bounding box before and after conversion</caption>
+        <thead><tr><th scope="col">Axis</th><th scope="col" id="unit">STL · in</th><th scope="col">3MF · mm</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">X</th><td id="x">3</td><td id="out0">76.2</td></tr>
+          <tr><th scope="row">Y</th><td id="y">1</td><td id="out1">25.4</td></tr>
+          <tr><th scope="row">Z</th><td id="z">0.25</td><td id="out2">6.35</td></tr>
+        </tbody>
+      </table>
+      <p class="caption" id="factor">The example is 3 inches long. Multiply by 25.4 to get 76.2 mm.</p>
+      <p id="error" role="alert" hidden></p>
+      <a id="save" aria-disabled="true">Download 3MF <span id="bytes"></span></a>
+      <p class="caption" id="check" role="status">Checking the sample file…</p>
+    </div>
+  </section>
+  <section id="example" class="reading">
+    <div>
+      <h2>Why does a 3-inch part open at 3 mm?</h2>
+      <p>An STL records coordinates without naming the unit. For this spacer, the distance between the ends is <strong>3</strong>. The drawing meant inches. A slicer reading that number as millimeters shows a part small enough to sit on a pencil eraser.</p>
+      <p>In the example, switch from inches to millimeters and watch X change from 76.2 to 3. The shape looks the same both times because the preview fits the frame.</p>
+      <ol>
+        <li><a href="spacer.stl" download>Download the sample STL</a> or choose <b>Load example</b> above.</li>
+        <li>Select <b>In inches</b>. At 25.4 mm per inch, the thickness of 0.25 inch becomes 6.35 mm.</li>
+        <li>Download the 3MF. Open it as geometry in your slicer. Check that the overall size is <strong>76.2 × 25.4 × 6.35 mm</strong>. Leave the scale at 100%.</li>
+      </ol>
+      <h3>What the slicer reported</h3>
+      <p>With the spacer lying flat, Bambu Studio estimated <b>5.70 g</b> of PLA and <b>16 min 26 s</b> total on an A1 mini, 0.4 mm nozzle, 0.20 mm Standard profile. The final layer ended at 6.40 mm. That’s 32 layers at the chosen setting. The file still measures 6.35 mm.</p>
+      <p>These are slicer estimates. We haven’t printed the sample. <a href="/tools/3d-print-cost-calculator/#spacer">See how 13¢ of plastic becomes a $2.03 job</a> or <a href="/shop/3d-printing-costs/">see a quote for a six-part job</a>.</p>
+    </div>
+    <div>
+      <h2>Before you slice</h2>
+      <p>Check the original drawing against one full length. Select the unit used <em>when exporting</em>. A CAD program can display inches and still write millimeter coordinates.</p>
+      <details open><summary>What if I only know the width?</summary>
+        <p>Choose <b>I know one dimension</b>. For the example, pick Y and enter <b>25.4</b>. X follows at 76.2 mm. Use an axis-aligned outside dimension. A hole diameter or the distance between screw centers will give the wrong scale.</p></details>
+      <details><summary>Which data make it into the 3MF?</summary>
+        <p>One mesh object, in its original orientation, scaled uniformly about the STL origin. The <a href="https://github.com/3MFConsortium/spec_core/blob/master/3MF%20Core%20Specification.md">3MF unit</a> is millimeters. An STL with multiple solids becomes one object. Some slicers recenter it. The converter leaves out the original filename and header, color, material, supports generated by slicers, machine profiles and print instructions.</p>
+        <p>STL geometry that already includes modeled supports will keep those triangles. To save your own printer settings with the part, <a href="https://help.prusa3d.com/article/export_1771">save a project from your slicer</a>.</p></details>
+      <details><summary>Why did the converter stop?</summary>
+        <p>Use a closed binary or ASCII STL. Open edges, edges shared by more than two faces and inconsistent face orientation can stop the export. Repair a copy in your modeling program. The converter skips triangles with zero area and reports the count. It won’t patch a hole.</p>
+        <p>The output check reopens the file and compares coordinates. It doesn’t test wall thickness, fit, intersections or strength. Check your layer preview before printing. Use a model with no more than 1,024 shells, with each final axis between 0.001 and 10,000 mm.</p></details>
+      <details><summary>Where does my STL go?</summary>
+        <p>Your browser reads the file on this device. Conversion runs in a web worker. There’s no file upload, ad script or account. Use <b>Clear file</b> to remove your model from the page. A copy you downloaded stays on your device.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><a href="/tools/3mf-to-stl/">Open a 3MF or check an STL</a><a href="/tools/filament/">Plan more than one plate</a><a href="/shop/">Workshop downloads</a></footer>
+</body>
+</html>

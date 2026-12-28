@@ -13,6 +13,9 @@
       <image:loc>https://brianandtegan.com/tools/3mf-to-stl/three-tags.png</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://brianandtegan.com/tools/stl-to-3mf/spacer.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
     </image:image>
     <image:image>
@@ -28,6 +31,10 @@
     <image:image>
       <image:loc>https://brianandtegan.com/tools/3mf-to-stl/three-tags.png</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/tools/stl-to-3mf/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/library-3d-printing-cost/</loc>

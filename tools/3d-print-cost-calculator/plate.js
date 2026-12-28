@@ -129,7 +129,17 @@
     put('state','Example rates. Replace them with your own.');
     recalculate();
   });
+  function loadSpacer() {
+    // One public example only. Never parse or load a visitor's rate data from a URL.
+    const part = {quantity:'1',weight:'5.70',hours:'0',minutes:'17',waste:'0',work:'4',again:'2',
+      other:'0',sale:'0',percent:'0',fixed:'0'};
+    for (const el of fields) el.value = part[el.id] ?? el.defaultValue;
+    put('state','One spacer. Slicer estimate of 16 min 26 s rounded up to 17 minutes. Example rates, including four minutes of work.');
+    recalculate();
+  }
+  get('spacer').addEventListener('click',loadSpacer);
   if (fields.some(el => el.value !== el.defaultValue)) changed();
+  else if (location.hash==='#spacer') loadSpacer();
   else recalculate();
   document.querySelector('.calc').hidden=false;document.querySelector('.calc').removeAttribute('inert');
 })();
