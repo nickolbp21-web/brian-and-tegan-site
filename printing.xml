@@ -5,7 +5,7 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Compare print times, fix model dimensions and price a job. Includes sample models and slicer estimates.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:31:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:50:25 GMT</lastBuildDate>
     <category>3D printing</category>
     <atom:link href="https://brianandtegan.com/printing.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -14,7 +14,7 @@
       <description>Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/compare-excel-files/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/compare-excel-files/roster-changes.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>File comparison</category>
       <category>Spreadsheets</category>
       <category>3D printing</category>
@@ -38,7 +38,7 @@
       <description>Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/stl-to-3mf/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/stl-to-3mf/spacer.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>File conversion</category>
       <category>3MF</category>
@@ -50,7 +50,7 @@
       <description>Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3mf-to-stl/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3mf-to-stl/three-tags.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T11:30:29Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>File conversion</category>
       <category>STL</category>
@@ -62,7 +62,7 @@
       <description>The minimum applies to each bill. Under a 5-cent rate with whole grams rounded up, two separate 9.2 g jobs cost $2 at a $1 minimum. The same amount on one bill would cost $1. Check when a price changes using five library examples or share your own rates.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/library-3d-printing-cost/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T09:58:02Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <category>Libraries</category>
@@ -92,7 +92,7 @@
       <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>
@@ -114,7 +114,7 @@
       <description>Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/initials/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/initials/example.jpg" width="1200" height="630"/>
-      <atom:updated>2026-12-27T16:31:14Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Bag tags</category>
       <pubDate>Sun, 27 Dec 2026 16:31:14 GMT</pubDate>
@@ -136,7 +136,7 @@
       <description>Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/filament/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Filament</category>
       <pubDate>Sun, 27 Dec 2026 07:40:49 GMT</pubDate>

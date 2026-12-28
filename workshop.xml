@@ -5,7 +5,7 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:20:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:50:25 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
@@ -18,7 +18,7 @@
       <description>Two files called Labels.csv disagree about a name. A third file called June.csv has the original caption. Find both matching groups in the six-file example and export a numbered report without filenames.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/duplicate-file-finder/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/duplicate-file-finder/matches.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T14:20:07Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>File comparison</category>
       <category>Backups</category>
       <pubDate>Mon, 28 Dec 2026 14:20:07 GMT</pubDate>
@@ -29,7 +29,7 @@
       <description>Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/compare-excel-files/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/compare-excel-files/roster-changes.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>File comparison</category>
       <category>Spreadsheets</category>
       <category>3D printing</category>
@@ -53,7 +53,7 @@
       <description>Convert an STL to 3MF and check the dimensions without uploading it. The 3-inch sample is 76.2 mm long. Bambu Studio estimated 5.70 g of PLA and 16 minutes 26 seconds. Follow the spacer into the cost calculator to see how 13 cents of plastic becomes a $2.03 job.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/stl-to-3mf/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/stl-to-3mf/spacer.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>File conversion</category>
       <category>3MF</category>
@@ -65,7 +65,7 @@
       <description>Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3mf-to-stl/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3mf-to-stl/three-tags.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T11:30:29Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>File conversion</category>
       <category>STL</category>
@@ -77,7 +77,7 @@
       <description>The minimum applies to each bill. Under a 5-cent rate with whole grams rounded up, two separate 9.2 g jobs cost $2 at a $1 minimum. The same amount on one bill would cost $1. Check when a price changes using five library examples or share your own rates.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/library-3d-printing-cost/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T09:58:02Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <category>Libraries</category>
@@ -107,7 +107,7 @@
       <description>A Windows parts list uses CRLF and the revision uses LF. Hide the differences that only affect line endings and one change remains. The third line now calls for a 16 mm screw instead of 12 mm. Try both lists, then compare two local texts or UTF-8 files.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/compare-text/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/compare-text/parts-list.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>File comparison</category>
       <category>Text editing</category>
       <pubDate>Mon, 28 Dec 2026 09:11:35 GMT</pubDate>
@@ -118,7 +118,7 @@
       <description>The printer still has a local path when internet service drops. Try the desk switch instead. Edit the diagram in your browser and keep a printable copy.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/home-network-diagram/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/home-network-diagram/printer-path.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T08:04:29Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>Homelab</category>
       <category>Network diagrams</category>
       <pubDate>Mon, 28 Dec 2026 08:04:29 GMT</pubDate>
@@ -129,7 +129,7 @@
       <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>
@@ -140,7 +140,7 @@
       <description>Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/compare-two-files/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/compare-two-files/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T14:20:07Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>File comparison</category>
       <category>Backups</category>
       <pubDate>Mon, 28 Dec 2026 06:56:52 GMT</pubDate>
@@ -161,7 +161,7 @@
       <description>An Instagram post can appear in your list with both /p/ and /reel/ paths. Try the example or paste up to 500 direct links. The free checker compares post IDs in your browser without opening the links.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/post-links/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/post-links/example.png" width="1200" height="994"/>
-      <atom:updated>2026-12-28T03:21:06Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>Social media reporting</category>
       <pubDate>Mon, 28 Dec 2026 03:21:06 GMT</pubDate>
     </item>
@@ -193,7 +193,7 @@
       <description>Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/initials/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/initials/example.jpg" width="1200" height="630"/>
-      <atom:updated>2026-12-27T16:31:14Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Bag tags</category>
       <pubDate>Sun, 27 Dec 2026 16:31:14 GMT</pubDate>
@@ -226,7 +226,7 @@
       <description>Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/filament/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T12:16:17Z</atom:updated>
+      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
       <category>3D printing</category>
       <category>Filament</category>
       <pubDate>Sun, 27 Dec 2026 07:40:49 GMT</pubDate>
