@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+:root{--ink:#1b2b31;--muted:#475a61;--blue:#074e61;--rust:#983813;--rule:#adb8b9;--paper:#f7f5ee;--book:Georgia,Charter,"Times New Roman",serif;--mono:"Cascadia Mono",Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.52 "Segoe UI",system-ui,sans-serif}
+main,footer,header{width:min(90%,1180px);margin:auto}
+header,nav,footer,.sale,.folio{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.7rem 1.3rem}
+header,footer{padding:1.2rem 0;border-bottom:1px solid var(--ink);font-size:1rem}
+footer{border:none;padding-bottom:2.4rem}
+a{color:var(--blue);font-weight:650;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--rust);outline-offset:4px}
+.brand{font:700 1.5rem var(--book);color:inherit;text-decoration:none}
+section,aside{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.9rem,6vw,6rem);padding:clamp(2.2rem,5.3vw,5rem) 0;border-bottom:1px solid var(--ink);align-items:start}
+section>*,aside>*{min-width:0}
+.spread{align-items:center}
+h1,h2,p,dl,dt,dd,figure,pre{margin:0}
+p{margin-bottom:1rem}
+h1,h2{font:400 clamp(2.05rem,3.55vw,3.46rem)/1.05 var(--book);letter-spacing:-.035em;margin-bottom:1.25rem;text-wrap:balance}
+h1{font-size:clamp(3.1rem,5.4vw,5.12rem);line-height:1.015}
+h1 em{color:var(--rust)}
+.lead{font:clamp(1.23rem,1.65vw,1.46rem)/1.39 var(--book)}
+.slug,.folio{font:700 .87rem/1.25 var(--mono);text-transform:uppercase;letter-spacing:.055em;color:var(--blue);margin-bottom:1.3rem}
+.sale{justify-content:flex-start;padding-top:.4rem}
+.buy{display:inline-block;background:var(--blue);padding:.8rem 1.1rem;color:#fff;line-height:1.45;text-decoration:none}
+.buy:hover{background:var(--ink)}
+small,figcaption{display:block;font-size:.94rem;color:var(--muted);margin-top:.85rem}
+.case{background:#fffefa;padding:clamp(1.2rem,3.15vw,3rem);border-block:4px solid var(--ink)}
+.folio{border-bottom:1px solid var(--rule);padding-bottom:1rem}
+.case h2{font-size:clamp(2rem,3vw,2.84rem);margin-bottom:.7rem}
+.switches:not([hidden]){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.28rem;padding:.55rem 0 0}
+button{font:600 1rem/1.3 "Segoe UI",system-ui,sans-serif;padding:.76rem .2rem;background:transparent;color:var(--blue);border:none;cursor:pointer;border-bottom:3px solid var(--rule)}
+button:hover{background:#e2f0ef}
+button[aria-pressed="true"]{color:#fff;background:var(--ink);border-color:var(--ink)}
+.path{font:.98rem/1.5 var(--mono);margin:1.2rem 0 .75rem;overflow-wrap:anywhere}
+pre{font:clamp(1.12rem,2vw,1.8rem)/1.54 var(--mono);background:#f0eee7;padding:.65em .74em;margin-bottom:1rem;color:var(--ink)}
+pre span{font-size:.65em;color:var(--muted);margin-right:1.25em;user-select:none}
+mark{color:#073944;background:#bee6e3;font-weight:700}
+mark.change{color:#812c0c;background:#ffccb4}
+.evidence{border-bottom:1px solid var(--rule)}
+.evidence .item>p:last-child{min-height:4.57em}
+.findings,.inside,aside{grid-template-columns:2fr 3fr}
+dl>div{padding:.97rem 0;border-top:1px solid var(--rule)}
+dl>div:first-child{padding-top:0;border:0}
+dt{font:700 1rem var(--mono);margin-bottom:.32rem;color:var(--blue)}
+dd strong{color:var(--rust);font-weight:650}
+.inside{align-items:center}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+aside p:last-of-type{margin:0}
+@media(max-width:950px){
+ section,aside,.findings,.inside{grid-template-columns:minmax(0,1fr);gap:1.65rem}
+ main,footer,header{width:min(90%,650px)}
+ h1{font-size:clamp(2.65rem,8.3vw,4.15rem)}
+ h2,.case h2{font-size:clamp(2rem,6vw,2.7rem)}
+ .case{padding:clamp(1rem,5vw,2.3rem)}
+ pre{font-size:clamp(1.12rem,5vw,1.65rem)}
+ .item>p:last-of-type{min-height:4.57em}
+ aside h2{margin:0}
+}
+@media(max-width:490px){
+ body{font-size:16px}
+ nav,.sale{gap:.8rem 1.15rem}
+ .sale{align-items:center}
+ .folio,.slug{font-size:.79rem}
+ .case{padding-inline:4vw}
+ .path{font-size:.89rem}
+ .evidence .item>p:last-child{min-height:6.1em}
+ button{font-size:.94rem}
+}
+@media print{.case .switches,nav,footer,.sale,.buy{display:none}.item[hidden]{display:block}section,.findings,.inside,aside{display:block;padding:1rem 0}.case,figure,dl>div,.item{break-inside:avoid}body{font-size:10pt}h1{font-size:28pt}h2,.case h2{font-size:20pt}.case{padding:.65rem}pre{font-size:13pt}.evidence .item>p:last-child{min-height:0}}
