@@ -7,6 +7,13 @@
     <language>en-US</language>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Two files named Labels.csv, one wrong name</title>
+      <link>https://brianandtegan.com/tools/compare-two-files/</link>
+      <description>Nora became Cora in a 27-byte caption file. Try the example to see where the first byte changed, then compare a pair of local files in your browser without uploading them.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-two-files/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:56:52 GMT</pubDate>
+    </item>
+    <item>
       <title>Six rows, four posts and a correction for the client</title>
       <link>https://brianandtegan.com/shop/social-media-deliverables/</link>
       <description>A reposted link and a scheduled Reel inflate a June report. Toggle the correction, then open each version of the client report to see which number changed and why.</description>

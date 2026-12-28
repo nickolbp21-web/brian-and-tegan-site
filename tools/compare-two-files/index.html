@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Compare two files byte by byte | Free, no upload</title>
+<meta name="description" content="Check whether two files are identical in your browser. Find the first byte that differs in photos, videos, ZIPs or documents. No upload or account.">
+<link rel="canonical" href="https://brianandtegan.com/tools/compare-two-files/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:url" content="https://brianandtegan.com/tools/compare-two-files/">
+<meta property="og:title" content="Compare two files byte by byte">
+<meta property="og:description" content="Same name, same size. Did the contents change? Check a pair of files on your device or try the 27-byte example.">
+<meta property="og:image" content="https://brianandtegan.com/tools/compare-two-files/example.png">
+<meta property="og:image:alt" content="Two sample files named Labels.csv are both 27 bytes long. The checker finds the first difference at byte 22.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="stylesheet" href="compare.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Compare two files",
+  "url": "https://brianandtegan.com/tools/compare-two-files/",
+  "image": "https://brianandtegan.com/tools/compare-two-files/example.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "A current browser with JavaScript and local file access",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Read a pair of files in small chunks on your device. Check for identical contents or locate the first differing byte in equal-length files.",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+        {"@type":"ListItem","position":2,"name":"Compare two files","item":"https://brianandtegan.com/tools/compare-two-files/"}
+      ]
+    }
+  }
+}
+</script>
+<script defer src="compare.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to file comparison</a>
+<header><a href="/tools/">Free workshop tools</a><a href="/shop/backup-folder-check/">Compare folders</a></header>
+<main id="main">
+<section id="checker" aria-labelledby="heading">
+  <h1 id="heading">Compare two files</h1>
+  <p class="lead">Check for an exact copy, byte by byte. Both files stay on your device.</p>
+  <noscript><p>Turn on JavaScript for the file picker, or use the Windows command below.</p></noscript>
+  <div id="interactive" hidden>
+    <div class="pair">
+      <div class="slot" id="slot0">
+        <label class="choose"><span>File A</span><span class="picker">Choose file</span><input id="file0" type="file" aria-label="Choose file A" aria-describedby="name0 size0"></label>
+        <p><bdi id="name0">No file selected</bdi> <span id="size0"></span></p>
+      </div>
+      <div class="slot" id="slot1">
+        <label class="choose"><span>File B</span><span class="picker">Choose file</span><input id="file1" type="file" aria-label="Choose file B" aria-describedby="name1 size1"></label>
+        <p><bdi id="name1">No file selected</bdi> <span id="size1"></span></p>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="compare" disabled>Compare files</button>
+      <button id="stop" hidden>Stop</button>
+      <button id="sample">Try the 27-byte example</button>
+      <button id="clear" disabled>Clear</button>
+    </div>
+    <progress id="progress" aria-label="Bytes checked in each file" hidden></progress>
+    <div id="verdict" role="status" aria-live="polite" aria-atomic="true">
+      <h2 id="result"></h2><p id="detail">Choose two files above or drop them here together.</p>
+    </div>
+    <div id="peek" hidden>
+      <button id="show" aria-expanded="false" aria-controls="values">Show the two bytes</button>
+      <p id="values" hidden></p>
+    </div>
+    <div id="example" hidden>
+      <p>Sample captions for photograph <code>020.jpg</code></p>
+      <div class="pair">
+        <code>020.jpg,<mark>N</mark>ora</code>
+        <code>020.jpg,<mark>C</mark>ora</code>
+      </div>
+    </div>
+  </div>
+</section>
+<article>
+  <div>
+    <h2>What does a match prove?</h2>
+    <p>It means the checker read the same sequence of bytes from both selections. You can rename a copy and still get a match. A date stored inside a photo can change the bytes even when the images look identical.</p>
+    <p>Choose a file from each location. The browser can’t tell you whether you picked the same copy twice. A matching pair can still contain the same mistake. Open your backup in the app you use before relying on it.</p>
+    <h2>Where do the files go?</h2>
+    <p>This page reads locally, one mebibyte (1,048,576 bytes) from each file at a time. It has no upload, analytics or file-writing code. A cloud drive may download a file when you open it. Use local copies on a healthy drive and leave them unchanged during the check.</p>
+  </div>
+  <div>
+    <h2>Same name, same size</h2>
+    <p>Both copies of <code>Labels.csv</code> in the example have 27 bytes. The first 21 match, including the column names and a line break. Then one caption says Nora and the other says Cora. The first difference is byte 22, or offset 21 when counting from zero.</p>
+    <p>The checker stops at the first difference. If sizes differ, it can rule out an exact match immediately. For edits across a whole document, use a line-by-line text comparison.</p>
+    <h2>On Windows</h2>
+    <p>To make a binary comparison in PowerShell, open the folder with both files and replace the example filenames in this command.</p>
+    <pre><code>fc.exe /b "Original.mp4" "Copy.mp4"</code></pre>
+    <p><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fc">Microsoft’s command reference</a> explains the hexadecimal offsets and exit codes.</p>
+  </div>
+</article>
+<aside>
+ <h2>Checking a whole drive?</h2>
+ <p>In the sample album, the file named <code>Labels.csv</code> changed. A copy called <code>June.csv</code> kept the original text. <a href="/shop/backup-folder-check/#findings">See the folder report</a> for the $24 offline Windows tool, or <a href="/tools/homelab/">try a free practice restore</a>.</p>
+</aside>
+</main>
+<footer><a href="/">Brian &amp; Tegan</a><a href="/visits/">Visitor privacy</a><a href="/workshop.xml">Workshop RSS</a></footer>
+</body>
+</html>

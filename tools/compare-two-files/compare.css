@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{font:18px/1.5 "Segoe UI",Arial,sans-serif;color:#192f3a;background:#f9f7ef;--ink:#192f3a;--rule:#b0b9b3;--link:#085663;--rust:#92370e}
+body{width:min(1040px,90%);margin:auto;overflow-wrap:anywhere}
+header,footer,.controls,.choose,.slot p{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}
+header,footer,.choose,.slot p{justify-content:space-between}
+header,footer{padding:18px 0;font-size:.91rem}
+header{border-bottom:2px solid}
+header a:first-child::before{content:"← ";font-weight:400}
+footer{padding-bottom:32px;border-top:2px solid}
+a,button{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.19em}
+a:hover,button:hover:enabled{color:var(--rust);text-decoration-thickness:2px}
+a{font-weight:600}
+.skip{position:absolute;left:5%;top:-200px;background:white;padding:10px;z-index:2}
+.skip:focus{top:0}
+:focus-visible,.choose:focus-within{outline:3px solid #a54016;outline-offset:4px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;margin:0;line-height:1.1;font-weight:400;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.48rem,6.5vw,4.6rem);letter-spacing:-.05em}
+h2{font-size:clamp(1.75rem,3.1vw,2.05rem)}
+p{margin:.72em 0 1.05em}
+#checker{padding:27px 0 32px}
+.lead{margin:8px 0 24px;font-size:clamp(1.03rem,2vw,1.24rem)}
+.pair,article{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%}
+.slot{padding:14px 0 15px;border-block:1px solid var(--ink)}
+.choose{position:relative;cursor:pointer;padding:4px 0;font-weight:650}
+.picker{color:var(--link);font-size:.92rem;text-decoration:underline;text-underline-offset:.17em}
+input[type=file]{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:1rem}
+input[type=file]::file-selector-button{cursor:pointer}
+.choose:hover .picker{color:var(--rust)}
+.slot p{margin:.44em 0 0;gap:2px 14px;color:#495d63;font-variant-numeric:tabular-nums}
+.slot.has-file bdi{font-weight:650;color:var(--ink)}
+.slot.over{outline:3px dashed var(--link);outline-offset:4px}
+.controls{margin:18px 0 12px;gap:4px 24px}
+button{font:600 .92rem/1.25 "Segoe UI",Arial,sans-serif;text-decoration:underline;cursor:pointer;border:0;background:none;padding:10px 0;min-height:44px}
+button:disabled{color:#5a6568;cursor:default}
+#compare,#stop{padding:12px 20px;border-radius:3px;background:var(--link);color:#fff;text-decoration:none}
+#compare:disabled{color:#485b61;background:#dce1de}
+#stop{background:var(--rust)}
+#compare:enabled:hover,#stop:hover{background:var(--ink)}
+#clear{margin-left:auto}
+progress{width:100%;height:12px;accent-color:var(--link)}
+#verdict{margin-top:20px}
+#result:not(:empty){margin:20px 0 7px;font-size:clamp(1.75rem,3.7vw,2.55rem)}
+#result:empty{display:none}
+#detail{margin:0;color:#374d57;font-variant-numeric:tabular-nums}
+#verdict[data-state=different] h2,#verdict[data-state=error] h2{color:var(--rust)}
+#verdict[data-state=same] h2{color:var(--link)}
+#values{margin:0;font-variant-numeric:tabular-nums}
+#example{margin-top:16px;border-top:1px solid var(--rule)}
+#example p{font-size:.91rem;margin-bottom:.5rem}
+#example .pair{font-size:1.22rem}
+mark{color:var(--rust);font-weight:700;background:#f9debc;padding:1px}
+article{border-top:2px solid var(--ink);padding:32px 0 14px;gap:6%;font-size:.95rem}
+article h2:not(:first-child){margin-top:1.45rem}
+pre,code{font-family:Consolas,"Courier New",monospace}
+pre{white-space:pre-wrap;padding:8px 0;border-block:1px solid var(--rule);color:var(--link)}
+aside{padding:26px 0 16px;border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 2fr;gap:4%}
+aside p{margin-top:0}
+@media(max-width:800px){
+ :root{font-size:17px}
+ article,aside{display:block}
+ article h2,aside h2{margin-bottom:14px}
+ article div+div{margin-top:1.5rem}
+ #checker{padding:24px 0 28px}
+}
+@media(max-width:620px){
+ :root{font-size:16px}
+ .lead{margin-bottom:19px}
+ header,footer{gap:7px 12px;padding:14px 0}
+ .pair{grid-template-columns:1fr;gap:0}
+ .slot{padding:4px 0 12px}
+ .slot+.slot{border-top:0}
+ .slot p{margin:0}
+ .choose{min-height:43px}
+ #example .pair{gap:3px}
+ .controls{margin:15px 0 0;gap:5px 15px}
+ #sample{order:3}
+ #verdict{margin-top:10px}
+ #result:not(:empty){margin-top:14px}
+ article{padding-top:24px}
+}
+@media(max-width:360px){header{font-size:.84rem;column-gap:6px}}
+@media print{.skip,.controls,#show,input,header,footer,.picker{display:none}body{width:100%}#checker,article div,aside{break-inside:avoid}}

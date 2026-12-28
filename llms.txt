@@ -10,6 +10,7 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 - [3D printing batch calculator for two sliced plates](https://brianandtegan.com/tools/filament/)
 - [Single bag tag maker for initials and jersey numbers, personal use STL](https://brianandtegan.com/tools/initials/)
 - [Practice restoring the missing card reader record](https://brianandtegan.com/tools/homelab/)
+- [Compare two local files byte by byte without uploading them](https://brianandtegan.com/tools/compare-two-files/)
 - [Find repeated Instagram, Facebook, TikTok and YouTube post links by ID](https://brianandtegan.com/tools/post-links/)
 
 ## Worked examples and downloadable tools
