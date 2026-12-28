@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Find duplicate Instagram, TikTok, YouTube and Facebook links | Free post checker</title>
+<meta name="description" content="Paste a column of direct post links. Compare post IDs, remove repeated links and copy a clean list. Free, runs in the browser and never opens the addresses.">
+<link rel="canonical" href="https://brianandtegan.com/tools/post-links/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/post-links/">
+<meta property="og:title" content="How many different posts are in this list?">
+<meta property="og:description" content="Two forms of the same link can hide a repeated post. Compare a column of social links in your browser.">
+<meta property="og:image" content="https://brianandtegan.com/tools/post-links/example.png">
+<meta property="og:image:alt" content="A worked example of two post addresses sharing an Instagram ID.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="stylesheet" href="links.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Duplicate post link checker","url":"https://brianandtegan.com/tools/post-links/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern browser","description":"Find repeated social post IDs in a list of direct Instagram, Facebook, TikTok and YouTube links.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script src="links.js" defer></script>
+</head>
+<body>
+<header><a class="home" href="/shop/">Workshop</a><a href="/shop/social-media-deliverables/">Monthly client reports →</a></header>
+<main>
+  <p class="label">Free tool &nbsp; / &nbsp; Social media</p>
+  <h1>Find duplicate post links</h1>
+  <p class="lead">An Instagram Reel can turn up as both <code>/reel/</code> and <code>/p/</code>. Compare the IDs before you count it twice.</p>
+  <noscript>Enable JavaScript in your browser to use this tool.</noscript>
+  <section class="checker" aria-label="Compare social media links">
+    <div>
+      <label for="input">One direct post link per line</label>
+      <textarea id="input" rows="8" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" aria-describedby="limit"></textarea>
+      <div class="row"><button type="button" id="check" class="fill">Check links</button><button type="button" id="try">Try an example</button><button type="button" id="reset">Clear</button></div>
+      <p class="small" id="limit">Up to 500 links. Use public links only. The page processes the list in this tab. It never opens or uploads the links. No analytics here.</p>
+    </div>
+    <div class="result">
+      <p id="count" role="status">No links checked yet</p>
+      <label for="output">One address per supported post ID</label>
+      <textarea id="output" readonly rows="4" spellcheck="false" placeholder="Your list will appear here."></textarea>
+      <div class="row"><button type="button" id="copy" disabled>Copy results</button><span id="msg" role="status"></span></div>
+      <p class="small" id="help">The first recognized version of each link is kept. Check the result before sending it.</p>
+    </div>
+  </section>
+  <section id="review" hidden>
+    <h2>Lines to check</h2>
+    <ol id="issues"></ol>
+  </section>
+  <section class="work">
+    <div><h2>Need to show what each client got?</h2><p>A repeated link can look like a sixth post on a monthly report. See how one freelancer could reconcile the list and keep private notes out of the client copy.</p></div>
+    <a href="/shop/social-media-deliverables/">See the six-row example and $19 app →</a>
+  </section>
+  <section class="faq" aria-label="How this checker works">
+    <details><summary>Which links will work?</summary>
+    <p>Use a direct HTTPS address. For Instagram, use a Reel or a /p/ post. For Facebook, use a /reel/ link or an /account/posts/ address. For TikTok, use a profile’s /video/ or /photo/ link. YouTube watch, Shorts and youtu.be links work with a single video ID.</p>
+    <p>The tool does not resolve redirects, shortened share codes, Stories or channel links. Get the original post address from the platform. Unsupported lines stay out of the copied list.</p></details>
+    <details><summary>Does it check that a post is live?</summary><p>No. It compares IDs within the list you paste, even if an address is broken. Two separate uploads of the same footage can have different IDs and will count separately. Check visibility, account and post date yourself.</p></details>
+    <details><summary>What changes in the links?</summary><p>Standard direct addresses lose tracking parameters, fragments and timestamps. YouTube watch links keep the video ID. Some paths still show the posting account. Do not rely on this to anonymize links or remove private access details. Check the result before sharing it.</p></details>
+    <details><summary>Where does my list go?</summary><p>This page runs in your browser. It does not save your list. Clear removes the text on this page. If you copy the results, they stay on your clipboard until you replace them. Your browser, sync preferences and extensions may have their own behavior.</p></details>
+  </section>
+</main>
+<footer><a href="/shop/">All tools and downloads</a><a href="/visits/">Site privacy</a></footer>
+</body>
+</html>

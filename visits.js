@@ -2,7 +2,7 @@
 (() => {
   'use strict'
   if (location.protocol !== 'https:' || location.hostname !== 'brianandtegan.com') return
-  const pages = new Set(["/","/shop/","/shop/3d-printing-costs/","/shop/homelab-disaster-recovery/","/shop/cat-sitter-templates/","/shop/cat-gifts/","/shop/roster-tags/","/shop/backup-folder-check/"])
+  const pages = new Set(["/","/shop/","/shop/3d-printing-costs/","/shop/homelab-disaster-recovery/","/shop/cat-sitter-templates/","/shop/cat-gifts/","/shop/roster-tags/","/shop/backup-folder-check/","/shop/social-media-deliverables/"])
   if (!pages.has(location.pathname) || document.querySelector('form, input, textarea, [contenteditable]')) return
   if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return
   if (navigator.webdriver || document.querySelector('script[data-cf-beacon]')) return
