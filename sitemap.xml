@@ -10,6 +10,9 @@
       <image:loc>https://brianandtegan.com/tools/initials/example.jpg</image:loc>
     </image:image>
     <image:image>
+      <image:loc>https://brianandtegan.com/tools/3mf-to-stl/three-tags.png</image:loc>
+    </image:image>
+    <image:image>
       <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
     </image:image>
     <image:image>
@@ -17,6 +20,13 @@
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/tools/3mf-to-stl/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/3mf-to-stl/three-tags.png</image:loc>
     </image:image>
   </url>
   <url>

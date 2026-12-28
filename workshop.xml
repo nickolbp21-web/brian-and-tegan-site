@@ -5,12 +5,22 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:57:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:29:42 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to save just one STL from a 3MF plate</title>
+      <link>https://brianandtegan.com/tools/3mf-to-stl/</link>
+      <description>Three tags sit on the plate. Only Avery needs a reprint. Tap the middle tag, check that it measures 97.28 by 22 by 3.40 mm and download its STL. Try a 3MF project or open an STL to measure a model without uploading it.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/3mf-to-stl/</guid>
+      <category>3D printing</category>
+      <category>File conversion</category>
+      <category>STL</category>
+      <pubDate>Mon, 28 Dec 2026 10:29:42 GMT</pubDate>
+    </item>
     <item>
       <title>Do two 9.2 gram prints cost $1 or $2?</title>
       <link>https://brianandtegan.com/tools/library-3d-printing-cost/</link>

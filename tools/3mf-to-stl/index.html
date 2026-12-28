@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>3MF to STL converter and STL viewer | Save one part or all</title>
+<meta name="description" content="Open a 3MF, preview each object and save one STL or a ZIP of separate parts. Check dimensions in mm and rotate STL files. Free in your browser, no upload.">
+<link rel="canonical" href="https://brianandtegan.com/tools/3mf-to-stl/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:title" content="3MF to STL converter and STL viewer">
+<meta property="og:description" content="Only need the middle tag? Pick it from a three-object 3MF and save just that STL. Try it on a model of your own without uploading it.">
+<meta property="og:url" content="https://brianandtegan.com/tools/3mf-to-stl/">
+<meta property="og:image" content="https://brianandtegan.com/tools/3mf-to-stl/three-tags.png">
+<meta property="og:image:alt" content="Three bag tags in the viewer. Avery 12 is the middle piece, 97.28 mm wide.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="viewer.css">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebApplication",
+ "name":"3MF to STL converter and STL viewer",
+ "url":"https://brianandtegan.com/tools/3mf-to-stl/",
+ "image":"https://brianandtegan.com/tools/3mf-to-stl/three-tags.png",
+ "description":"Inspect 3MF build items, open individual STL files and export millimetre geometry. Save one object or a ZIP of separate STLs.",
+ "applicationCategory":"UtilitiesApplication",
+ "operatingSystem":"Any",
+ "browserRequirements":"Current browser with JavaScript, Web Workers and raw DEFLATE support",
+ "isAccessibleForFree":true,
+ "inLanguage":"en",
+ "mainEntityOfPage":{"@type":"WebPage","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[
+  {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+  {"@type":"ListItem","position":2,"name":"3MF to STL converter","item":"https://brianandtegan.com/tools/3mf-to-stl/"}
+ ]}}
+}
+</script>
+<script src="viewer.js" defer></script>
+</head>
+<body>
+<a href="#inspect" class="skip">Skip to the file viewer</a>
+<header><a href="/tools/">Free workshop tools</a><nav aria-label="On this page"><a href="#how">How it works</a><a href="#limits">File limits</a></nav></header>
+<main>
+  <h1>3MF to STL converter</h1>
+  <p class="lead">Choose one part from a 3MF, or save them all as separate STLs. You can also open an STL to check its size.</p>
+  <noscript><p>For the interactive viewer, enable JavaScript in your browser. You can still read the example and download the original 3MF below.</p><img class="poster" src="three-tags.png" width="1200" height="630" alt="Three sample tags in the 3MF viewer with Avery in the middle."></noscript>
+  <section class="bench" id="inspect" aria-label="STL viewer and 3MF converter" hidden>
+    <div class="pick">
+      <button id="choose" type="button">Open 3MF or STL</button>
+      <input type="file" id="file" accept=".3mf,.stl" aria-label="Choose a 3MF or STL file" hidden>
+      <span class="local"><span class="drop-info">Or drop one file here. </span>Up to 32 MiB. Stays on this device.</span>
+      <button id="example" type="button" class="text-btn">Load example</button>
+      <button id="clear" type="button" class="text-btn" hidden>Clear file</button>
+    </div>
+    <p role="alert" id="problem" hidden></p>
+    <div class="layout">
+      <div class="viewport">
+        <div class="topline">
+          <span id="filename" dir="auto">Example · three-tags.3mf</span>
+          <span id="count"></span>
+        </div>
+        <div id="stage">
+          <canvas tabindex="0" role="img" id="model" aria-describedby="gesture" aria-label="3D model preview"></canvas>
+          <p id="wait">Reading the example…</p>
+        </div>
+        <div class="views" aria-label="Preview controls">
+          <button type="button" data-view="angle" aria-pressed="true">Angle</button>
+          <button type="button" data-view="top" aria-pressed="false">Top</button>
+          <button type="button" data-view="front" aria-pressed="false">Front</button>
+          <span class="expander"></span>
+          <button type="button" id="less" aria-label="Zoom out">−</button>
+          <button type="button" id="fit">Fit</button>
+          <button type="button" id="more" aria-label="Zoom in">+</button>
+        </div>
+        <p id="gesture">Tap a part to isolate it, then tap it again to go back. Drag or use arrow keys to rotate. Colors are for preview only.</p>
+      </div>
+      <div class="parts">
+        <div class="list-head"><h2>Objects</h2><span>Width, mm</span></div>
+        <div id="items" role="group" aria-label="Choose geometry for preview and download"></div>
+        <p class="selection" id="selection" aria-live="polite"></p>
+        <div id="stats">
+          <div class="measure">Size in <span id="units">mm</span> <span>· X × Y × Z</span></div>
+          <strong id="dimensions">—</strong>
+          <p id="facts"></p>
+        </div>
+        <div id="exports">
+          <button type="button" id="save" disabled>Download STL</button>
+          <button type="button" id="zip" disabled>Separate STLs (.zip)</button>
+        </div>
+        <p id="notice">STL keeps the shape only. Check the scale in your slicer.</p>
+        <p role="status" id="result"></p>
+      </div>
+    </div>
+  </section>
+  <div class="notes" id="how">
+    <section>
+      <h2>Just the middle tag</h2>
+      <p>Three names are on one plate. Avery’s tag needs a reprint. Here’s how to take just that one.</p>
+      <ol>
+        <li>Load the example and choose <b>Avery 12</b>. The view zooms to that piece.</li>
+        <li>Check the size. The tag measures <b>97.28 × 22 × 3.40 mm</b> including raised letters.</li>
+        <li>Download the selected STL. Open it in your slicer in millimetres and check the first layer and the lettering.</li>
+      </ol>
+      <p>Compare with the <a href="three-tags.3mf" download>original three-tag 3MF</a> or the <a href="/shop/roster-tags/sample.zip" download>complete example</a>, which includes Avery’s original STL. The fictional tags are for evaluation only.</p>
+      <h3>If the name itself changed</h3>
+      <p>This converter extracts the shapes you have. To make new tags, try the <a href="/tools/initials/">free initials maker</a>. For a team, <a href="/shop/roster-tags/">Roster Tags ($12)</a> compares two lists and lays out the missing pieces on a new plate.</p>
+    </section>
+    <section id="limits">
+      <h2>What survives conversion?</h2>
+      <p>The converter applies the 3MF placements and converts lengths to millimetres. Each row represents one printable build item, including its components. The width is the X span in the source layout. A tilted part can measure differently once you lay it flat.</p>
+      <details><summary>One file, separate parts or a full layout?</summary>
+        <p>Select a row to export that item. The ZIP gives every item its own STL with the original coordinates. The full layout puts the triangles in one file without merging intersecting solids. Slicers may recenter them. Plate assignments, colors, materials, supports generated during slicing and printer settings do not travel with the STL.</p></details>
+      <details><summary>Can I use a Bambu Studio file?</summary>
+        <p>Try a project that contains meshes. The reader follows linked 3MF submodels inside the project, including the layout used in the Bambu Studio examples tested here. It cannot recreate parts from G-code. If a file uses slicer cuts or modifiers, export a finished solid from the original slicer instead.</p></details>
+      <details><summary>What can the STL viewer open?</summary>
+        <p>Binary and ASCII STL files appear as one mesh. STL does not record a unit. The viewer assumes millimetres. If the intended width is one inch and the viewer shows 1 mm, check the export scale before printing.</p></details>
+      <details><summary>Limits and privacy</summary>
+        <p>Use a current browser and one file up to 32 MiB. The reader handles standard 3MF ZIP packages with UTF-8 model data, up to 80 MiB of expanded data read, 512 build items, 500,000 source vertices and 400,000 triangles after placement. Encrypted packages, outside references, G-code alone and advanced extensions that change geometry are unsupported.</p>
+        <p>The viewer reads your file in browser memory. It does not upload it or create a cloud copy. Clear the file or close the tab to release it. Downloads remain on your device. Inspect the result in your slicer. A preview cannot certify a solid or a successful print.</p></details>
+      <p class="refs"><a href="https://3mf.io/resources/faq/">3MF format notes</a> · <a href="https://www.loc.gov/preservation/digital/formats/fdd/fdd000505.shtml">Binary STL format</a> · <a href="sax-LICENSE.txt">XML parser license</a></p>
+    </section>
+  </div>
+</main>
+<footer><a href="/shop/">Workshop downloads</a><a href="/tools/3d-print-cost-calculator/">Estimate print cost</a><a href="/tools/library-3d-printing-cost/">Library print fees</a></footer>
+</body>
+</html>
