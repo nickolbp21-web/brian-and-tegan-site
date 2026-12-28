@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; worker-src 'self'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Compare Excel Files by ID or SKU | Free XLSX and CSV Diff</title>
+<meta name="description" content="Compare two Excel files, sheets or CSVs by ID. Find changed cells, missing rows and duplicates, even after sorting. Download an Excel report. No upload.">
+<link rel="canonical" href="https://brianandtegan.com/tools/compare-excel-files/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:title" content="Compare Excel files by ID, even when rows move">
+<meta property="og:description" content="Two orders, eight tags each. See how matching by ID finds a spelling correction, a substitution and two quantity changes.">
+<meta property="og:url" content="https://brianandtegan.com/tools/compare-excel-files/">
+<meta property="og:image" content="https://brianandtegan.com/tools/compare-excel-files/roster-changes.png">
+<meta property="og:image:alt" content="The roster comparison shows AVERI in B3 changing to AVERY in A2 for ID T02, plus two quantity edits.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="sheets.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Compare Excel files by ID",
+  "url":"https://brianandtegan.com/tools/compare-excel-files/",
+  "description":"Match spreadsheet rows using one or two ID columns. Compare selected fields, check uncertain matches and download an Excel change report in the browser.",
+  "image":"https://brianandtegan.com/tools/compare-excel-files/roster-changes.png",
+  "applicationCategory":"BusinessApplication",
+  "operatingSystem":"Any",
+  "browserRequirements":"A current browser with JavaScript",
+  "isAccessibleForFree":true,
+  "inLanguage":"en",
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "breadcrumb":{
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Free workshop tools","item":"https://brianandtegan.com/tools/"},
+        {"@type":"ListItem","position":2,"name":"Compare Excel files by ID","item":"https://brianandtegan.com/tools/compare-excel-files/"}
+      ]
+    }
+  }
+}
+</script>
+<script src="sheets.js" type="module"></script>
+</head>
+<body>
+<a href="#files" class="skip">Skip to file selection</a>
+<nav aria-label="Workshop"><a href="/tools/"><span aria-hidden="true">← </span>Free workshop tools</a><a href="#how">How to compare</a></nav>
+<main>
+  <header>
+    <h1>Compare Excel files by ID</h1>
+    <p>Find changes after someone sorts a list, inserts rows or moves a column. Match by ID or SKU and download the differences in Excel.</p>
+  </header>
+  <noscript>Turn on JavaScript to compare your files. You can still download the example and check the answers below.</noscript>
+  <section id="files" aria-label="Local spreadsheet comparison" hidden>
+    <div class="modes">
+      <div class="switch" role="group" aria-label="Where are your tables?">
+        <button type="button" id="two" aria-pressed="true">Two files</button>
+        <button type="button" id="one" aria-pressed="false">Two sheets in one file</button>
+      </div>
+      <button type="button" id="clear" hidden>Clear files</button>
+    </div>
+    <p id="helpMode" hidden>Choose one XLSX workbook. Pick a different worksheet on each side.</p>
+    <div class="sides">
+        <section id="aPane" class="side" aria-labelledby="aTitle">
+          <h3 id="aTitle">Before</h3>
+          <div id="aDrop" class="drop">
+            <input type="file" id="aFile" hidden accept=".xlsx,.csv,.tsv" aria-label="Select original file">
+            <button id="aChoose" type="button">Choose original</button>
+            <span id="aName">or drop a file here</span>
+          </div>
+          <div id="aOptions" hidden>
+            <label id="aSheetBox">Worksheet <select id="aSheet" aria-label="Before worksheet"></select></label>
+            <label id="aSepBox">Separator <select id="aSep" aria-label="Before separator"><option value="auto">Auto</option><option value="comma">Comma</option><option value="semicolon">Semicolon</option><option value="tab">Tab</option></select></label>
+            <div class="rowLine"><label>Header row <input id="aHeader" type="number" min="1" max="1048576" step="1" inputmode="numeric" placeholder="Auto" aria-label="Before header row"></label>
+            <button type="button" id="aRead">Read rows</button></div>
+          </div>
+          <p class="read" id="aInfo" role="status"></p>
+        </section>
+        <section id="bPane" class="side" aria-labelledby="bTitle">
+          <h3 id="bTitle">After</h3>
+          <div id="bDrop" class="drop">
+            <input type="file" id="bFile" hidden accept=".xlsx,.csv,.tsv" aria-label="Select updated file">
+            <button id="bChoose" type="button">Choose updated</button>
+            <span id="bName">or drop a file here</span>
+          </div>
+          <div id="bOptions" hidden>
+            <label id="bSheetBox">Worksheet <select id="bSheet" aria-label="After worksheet"></select></label>
+            <label id="bSepBox">Separator <select id="bSep" aria-label="After separator"><option value="auto">Auto</option><option value="comma">Comma</option><option value="semicolon">Semicolon</option><option value="tab">Tab</option></select></label>
+            <div class="rowLine"><label>Header row <input id="bHeader" type="number" min="1" max="1048576" step="1" inputmode="numeric" placeholder="Auto" aria-label="After header row"></label>
+            <button type="button" id="bRead">Read rows</button></div>
+          </div>
+          <p class="read" id="bInfo" role="status"></p>
+        </section>
+    </div>
+    <div class="limits"><span>XLSX, CSV or TSV · 6 MiB per file · <a href="#limits">Table limits</a></span><strong>Files stay on this device.</strong></div>
+    <p id="hint" role="status" hidden></p>
+    <div id="match" hidden>
+      <h2>Match rows using</h2>
+      <div class="keys">
+        <label>Before ID<select id="aKey"></select></label>
+        <label>After ID<select id="bKey"></select></label>
+        <label class="check"><input type="checkbox" id="extra"> Use two columns</label>
+      </div>
+      <div class="keys" id="second" hidden>
+        <label>Second before ID<select id="aKey2"></select></label>
+        <label>Second after ID<select id="bKey2"></select></label>
+        <p>For example, use SKU and size together.</p>
+      </div>
+      <details id="mapping">
+        <summary>Choose columns to compare <span id="fieldCount"></span></summary>
+        <p>Changing the ID resets these pairs. Headings match after removing outer spaces. Choose another heading to compare renamed columns. Choose Skip for fields you don’t need.</p>
+        <div class="pairs"><button id="auto" type="button">Match headings</button><button id="none" type="button">Skip all</button></div>
+        <div id="mapList"></div>
+      </details>
+      <p class="read" id="matchNote"></p>
+      <button class="main" type="button" id="go">Compare rows</button>
+    </div>
+    <div id="samples">
+      <span>Try a worked example</span>
+      <button class="plain" type="button" id="roster" aria-pressed="true">Team order</button>
+      <button class="plain" type="button" id="catalog" aria-pressed="false">Price list</button>
+    </div>
+  </section>
+
+  <p id="error" role="alert" hidden></p>
+  <section id="log" aria-labelledby="resultTitle" hidden>
+    <div id="proof">
+      <div class="overline"><span id="kind"></span><span id="matchBy"></span></div>
+      <h2 id="resultTitle" tabindex="-1"></h2>
+      <p class="summary" id="conclusion"></p>
+      <div id="warnings" hidden></div>
+      <div id="counts" role="group" aria-label="Show results"></div>
+      <div id="grid" role="table" aria-label="Comparison details"></div>
+      <div id="paging" hidden>
+        <button id="prev" type="button">Previous</button>
+        <span id="page" role="status"></span>
+        <button id="next" type="button">Next</button>
+      </div>
+    </div>
+    <div class="export">
+      <div><b>Excel report</b><p id="exportNote">Includes IDs and values for changes and unmatched records. Check the file before sharing it.</p></div>
+      <div><button id="full" class="main" type="button">Download report</button><button id="refs" type="button">Row references only</button></div>
+    </div>
+    <p class="read" id="saved" role="status"></p>
+  </section>
+
+  <section class="guide" id="how">
+    <h2>How to compare two Excel sheets when rows move</h2>
+    <ol>
+      <li><strong>Choose two files or two tabs.</strong> Use a table with a heading for each column. If a title sits above the table, enter the row containing the headings and choose Read rows.</li>
+      <li><strong>Pick a stable ID.</strong> A name can change. A roster ID such as T02 stays with the person. In a price list where a SKU repeats for each size, use SKU and size together.</li>
+      <li><strong>Check the column pairs.</strong> Match <em>Qty</em> to <em>Quantity</em> if the heading changed. Skip fields like the export time. To find IDs missing from one list, skip all fields.</li>
+      <li><strong>Compare rows.</strong> Check any rows marked Review first. The report lists the old and new cell addresses. The row reference version leaves out IDs, headings, filenames and cell values.</li>
+    </ol>
+  </section>
+  <aside id="case">
+    <div>
+      <p class="cap">Worked example</p>
+      <h2>Eight tags in both orders. Which three need printing?</h2>
+      <p>On the Before tab, <strong>AVERI</strong> is in B3. After the coach sorts by name, <strong>AVERY</strong> is in A2. Both rows have ID T02. Matching by row would compare AVERI to DÍAZ.</p>
+      <p>REED needs one extra. O’NEIL needs one fewer. PARKER joins and JORDAN leaves. Keep five pieces. Make one each for AVERY, REED and PARKER.</p>
+      <a href="sample-roster.xlsx" download>Download the two-tab example (.xlsx)</a>
+      <details class="still"><summary>View the three edited cells</summary>
+        <a href="roster-changes.png"><img src="roster-changes.png" loading="lazy" width="1200" height="630" alt="ID T02 changes from AVERI to AVERY. T03 goes from one to two and T04 from two to one."></a>
+      </details>
+    </div>
+    <div>
+      <h3>For a print order</h3>
+      <p>Open the three replacements together in a slicer. The free sample includes a 3MF file, a proof and the order changes.</p>
+      <a href="/shop/roster-tags/sample.zip" download>Get the three replacement tags (.zip)</a>
+      <p>Roster Tags makes the replacement files from your own order. The offline tool costs $12.</p>
+      <a href="/shop/roster-tags/">See Roster Tags and the proof <span aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+
+  <section class="help" id="limits">
+    <h2>What the comparison checks</h2>
+    <details>
+      <summary>Which files and tables work?</summary>
+      <p>Use an unencrypted XLSX workbook or UTF-8 text with commas, semicolons or tabs. Pick a visible worksheet. The tool trims the outside edges of headings only. It includes hidden and filtered rows and hidden columns on that sheet. Remove merged cells within the table and any notes or totals below it.</p>
+      <p>Each file can be up to 6 MiB. Each table can contain up to 10,000 data rows, 100 columns, 100,000 populated cells, 8,192 characters in a cell and 6,291,456 characters overall. Expanded workbook parts have separate size limits. For a large or heavily formatted file, export just the table.</p>
+    </details>
+    <details>
+      <summary>What happens with duplicate IDs or lost leading zeros?</summary>
+      <p>Rows with blank or repeated IDs go to Review. If one list has <code>007</code> and the other has <code>7</code>, both go to Review. The same applies to near matches that differ only in capitalization or outer spaces. Add another ID column or correct the source.</p>
+      <p>Excel can <a href="https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers">drop zeros or round long numbers</a>. Import identifiers as text. If both files have already lost digits, this tool cannot recover them.</p>
+    </details>
+    <details>
+      <summary>Does it compare formulas, formatting and dates?</summary>
+      <p>It compares stored values in selected fields, including case and spaces. A blank differs from zero. Numeric Excel values use their underlying number. A percentage shown as 5% may read as 0.05. Text typed as 5.00 differs from the number 5.</p>
+      <p>Rows with formulas, cell errors or recognized dates in a selected field go to Review. For dates use matching plain text such as 2026-04-18. The tool does not recalculate workbooks, check formatting, run macros or follow external links. Unrecognized custom formats may appear as raw numbers.</p>
+    </details>
+    <details>
+      <summary>Where do my files go?</summary>
+      <p>Your browser processes both selections locally. This page has no upload, account, advertising or analytics script. Clear files to remove the working copies from the page. Downloads remain on your device until you remove them.</p>
+      <p>A reference report still reveals row counts and the location of changes. Check it before sharing. For text documents, <a href="/tools/compare-text/">compare lines and spaces</a>. For an exact match across any two files, <a href="/tools/compare-two-files/">compare the bytes</a>.</p>
+    </details>
+  </section>
+</main>
+<footer><a href="/tools/">All free tools</a><a href="/shop/">Shop</a><a href="/workshop.xml">Workshop RSS</a></footer>
+</body>
+</html>

@@ -17,6 +17,7 @@ The free tools use the visitor’s browser. The workshop examples use sample dat
 - [Single bag tag maker for initials and jersey numbers, personal use STL](https://brianandtegan.com/tools/initials/)
 - [Draw a home network and trace the local route to a printer during a simulated outage](https://brianandtegan.com/tools/home-network-diagram/)
 - [Practice restoring the missing card reader record](https://brianandtegan.com/tools/homelab/)
+- [Compare two Excel files, sheets or CSVs by ID or SKU and export a change report with cell addresses](https://brianandtegan.com/tools/compare-excel-files/)
 - [Compare text and UTF-8 files line by line, including CRLF, hidden spaces and a leading byte order mark](https://brianandtegan.com/tools/compare-text/)
 - [Compare two local files byte by byte without uploading them](https://brianandtegan.com/tools/compare-two-files/)
 - [Find repeated Instagram, Facebook, TikTok and YouTube post links by ID](https://brianandtegan.com/tools/post-links/)

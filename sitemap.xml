@@ -24,6 +24,9 @@
     <image:image>
       <image:loc>https://brianandtegan.com/tools/library-3d-printing-cost/two-jobs.png</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/compare-excel-files/roster-changes.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/3mf-to-stl/</loc>
@@ -77,6 +80,13 @@
   <url>
     <loc>https://brianandtegan.com/tools/compare-two-files/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/tools/compare-excel-files/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/compare-excel-files/roster-changes.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/compare-text/</loc>

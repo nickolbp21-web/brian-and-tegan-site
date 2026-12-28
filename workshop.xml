@@ -3,14 +3,25 @@
   <channel>
     <title>Brian &amp; Tegan workshop</title>
     <link>https://brianandtegan.com/tools/</link>
-    <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
+    <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:09:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:02:00 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
+    <category>Spreadsheets</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Compare Excel files by ID after a list gets sorted</title>
+      <link>https://brianandtegan.com/tools/compare-excel-files/</link>
+      <description>Both orders add up to eight. AVERY has moved to row 2 and the spelling has changed. Find the other edits in the free two-tab workbook, then try your own XLSX or CSV files. Match by one or two columns and save the changed cells or just their addresses.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/compare-excel-files/</guid>
+      <category>File comparison</category>
+      <category>Spreadsheets</category>
+      <category>3D printing</category>
+      <pubDate>Mon, 28 Dec 2026 13:02:00 GMT</pubDate>
+    </item>
     <item>
       <title>One plate of ten or two of five?</title>
       <link>https://brianandtegan.com/tools/3d-print-batch-times/</link>
