@@ -9,6 +9,16 @@
     <image:image>
       <image:loc>https://brianandtegan.com/tools/initials/example.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://brianandtegan.com/tools/home-network-diagram/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/3d-print-cost-calculator/</loc>
@@ -92,12 +102,15 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/shop/homelab-disaster-recovery/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/assets/catalog/a-homelab-you-can-rebuild-68-page-guide-and-18-quick-starts.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/assets/catalog/home-outage-rehearsal-offline-homelab-planner.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/home-network-diagram/printer-path.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/assets/catalog/home-tech-inventory-and-maintenance-log-fillable-pdfs.jpg</image:loc>

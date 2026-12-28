@@ -5,12 +5,21 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:08:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:04:29 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Can the laptop still reach the printer?</title>
+      <link>https://brianandtegan.com/tools/home-network-diagram/</link>
+      <description>The printer still has a local path when internet service drops. Try the desk switch instead. Edit the diagram in your browser and keep a printable copy.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/home-network-diagram/</guid>
+      <category>Homelab</category>
+      <category>Network diagrams</category>
+      <pubDate>Mon, 28 Dec 2026 08:04:29 GMT</pubDate>
+    </item>
     <item>
       <title>What does one failed 3D print cost?</title>
       <link>https://brianandtegan.com/tools/3d-print-cost-calculator/</link>

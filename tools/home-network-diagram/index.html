@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Home Network Diagram Maker | Try a Wi-Fi or Internet Outage</title>
+<meta name="description" content="Draw a home network with a router, switches and Wi-Fi. See if a laptop still has a path to the printer during an outage. Save your map locally or print it.">
+<link rel="canonical" href="https://brianandtegan.com/tools/home-network-diagram/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brian &amp; Tegan">
+<meta property="og:url" content="https://brianandtegan.com/tools/home-network-diagram/">
+<meta property="og:title" content="Will the printer work if the internet goes down?">
+<meta property="og:description" content="Trace a local path, take a switch out of the diagram and try it again. Save a diagram of your own without uploading network details.">
+<meta property="og:image" content="https://brianandtegan.com/tools/home-network-diagram/printer-path.png">
+<meta property="og:image:alt" content="A laptop can reach the printer through the router and desk switch while internet service is offline.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml" sizes="any">
+<link rel="alternate" type="application/rss+xml" title="Workshop examples" href="/workshop.xml">
+<link rel="stylesheet" href="map.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"WebApplication",
+  "name":"Home network diagram maker",
+  "url":"https://brianandtegan.com/tools/home-network-diagram/",
+  "image":"https://brianandtegan.com/tools/home-network-diagram/printer-path.png",
+  "description":"Draw a single home network, test a missing device on paper and save or print the diagram. No login or upload.",
+  "applicationCategory":"UtilitiesApplication","operatingSystem":"Web browser","isAccessibleForFree":true,
+  "browserRequirements":"JavaScript for editing and export",
+  "mainEntityOfPage":{"@type":"WebPage","url":"https://brianandtegan.com/tools/home-network-diagram/","breadcrumb":{
+    "@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Brian & Tegan","item":"https://brianandtegan.com/"},
+      {"@type":"ListItem","position":2,"name":"Workshop tools","item":"https://brianandtegan.com/tools/"},
+      {"@type":"ListItem","position":3,"name":"Home network diagram maker","item":"https://brianandtegan.com/tools/home-network-diagram/"}
+    ]}}
+}
+</script>
+<script defer src="model.js"></script><script defer src="drawing.js"></script><script defer src="map.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to the diagram</a>
+<header class="shell"><a class="brand" href="/">Brian &amp; Tegan</a><nav aria-label="Workshop"><a href="/tools/">Free tools</a><a href="#example">How it works</a><a href="#handoff">Recovery guide</a></nav></header>
+<main class="shell">
+<div class="intro"><h1>Home network diagram<span class="screen-only"> maker</span></h1>
+<p>The internet is out. Can the laptop still reach the printer? Try the desk switch next, then draw your own setup.</p></div>
+<div id="fallback">
+<figure><img src="printer-path.png" width="1200" height="630" alt="Internet service is down. The laptop’s route goes through the Wi-Fi router and desk switch to the printer."><figcaption>In this example, the laptop and printer can still reach one another across the home network.</figcaption></figure>
+<p>Turn on JavaScript to edit a diagram. The <a href="#example">paper exercise</a> works without it.</p>
+</div>
+<section id="work" aria-label="Diagram work area" hidden>
+<div class="bench">
+<aside class="controls" aria-labelledby="route-heading">
+<h2 id="route-heading">Trace a connection</h2>
+<div class="choose">
+<label>From<select id="from"></select></label>
+<label>To<select id="to"></select></label>
+<label class="off">Offline in the diagram<select id="down"></select></label>
+</div>
+<div class="result" role="status" aria-live="polite" aria-atomic="true">
+<p id="finding"></p><p id="route"></p><p id="internet"></p>
+</div>
+<p class="explain" id="explain"></p>
+<p class="tools"><a href="#edit" id="go-edit">Edit devices</a><a href="#save">Save or print</a></p>
+</aside>
+<div class="plan">
+<div class="planhead"><span id="count">Example</span><span id="case">Simulated outage</span></div>
+<figure id="network"><div id="drawing"></div>
+<figcaption>Follow the line from <strong>START</strong> to <strong>END</strong>. <strong>OFF</strong> marks the simulated outage.</figcaption></figure>
+</div>
+</div>
+<p class="limit">One home network with one path per device. This checks the drawing only. It assumes the other equipment has power and usable addresses. It cannot test Wi-Fi range, login, DNS, firewall rules or cloud services.</p>
+<section class="paper" aria-label="Location notes"><h2>Where to find the equipment</h2>
+<p>Router location</p><p>Other boxes and cable labels</p></section>
+<div id="save" class="save">
+<div><h2>Keep a copy</h2><p>There’s no autosave. Save the editable file before closing this tab. The diagram and printout include your device names.</p></div>
+<div class="buttons"><button id="json" type="button">Save map (.json)</button><button id="svg" type="button">Save diagram (.svg)</button><button id="print" type="button">Print or save PDF</button></div>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div id="edit" class="edit">
+<div class="headrow"><h2 tabindex="-1" id="edit-title">Your equipment</h2><a href="#work">See the diagram ↑</a></div>
+<p>Use short nicknames. Leave out addresses, passwords and keys. This page never scans your network. Your changes stay in this tab until you save a file.</p>
+<div class="editcols">
+<div>
+<h3>Connections</h3>
+<div id="list"></div>
+<p id="edit-note" role="status"></p>
+</div>
+<div class="changes">
+<form id="deviceForm" autocomplete="off" novalidate>
+<h3 id="formLabel">Add a device</h3>
+<label>Device name<input id="name" type="text" placeholder="e.g. Hall printer" maxlength="28" required spellcheck="false" autocapitalize="words"></label>
+<label id="typeLabel">Type<select id="type"><option value="end">Device</option><option value="box">Ethernet switch</option><option value="ap">Wired access point</option></select></label>
+<label id="parentLabel">Connect to<select id="parent"></select></label>
+<p id="fixed" class="micro" hidden></p>
+<p id="error" class="error" role="alert"></p>
+<div class="buttons"><button type="submit" class="primary" id="apply">Add device</button><button id="cancel" type="button" hidden>Cancel</button></div>
+</form>
+<button type="button" id="undo" disabled>Undo last edit</button>
+<section class="openmap">
+<h3>Change the map</h3>
+<label>Starting example<select id="sample"><option value="desk">Desk switch and printer</option><option value="flat">One Wi-Fi router</option><option value="lab">Home file server</option></select></label>
+<div class="buttons"><button id="load-example" type="button">Load example</button><button id="pick" type="button">Open saved map</button></div>
+<input id="local" type="file" accept=".json,application/json" hidden>
+<p class="micro">Open a JSON file from this tool. You can undo a replacement.</p>
+<p id="file-note" role="status"></p>
+</section>
+</div>
+</div>
+</div>
+</section>
+<section id="example" class="lesson">
+<div><h2>Can a local printer work without internet?</h2>
+<p>Yes, if the laptop has a local path and the printer supports local printing. In the desk example the laptop uses Wi-Fi, and the printer plugs into a switch. A job sent through a cloud service can still fail.</p>
+<p>To try this on paper, draw the laptop, router, desk switch and printer in order. Draw the internet line above the router. Cross out one box at a time and trace the remaining path.</p></div>
+<div><table><caption>Desk example</caption><thead><tr><th>Offline</th><th>Printer path</th><th>Internet path</th></tr></thead>
+<tbody><tr><td>Nothing</td><td>Open</td><td>Open</td></tr><tr><td>Internet service</td><td>Open</td><td>Blocked</td></tr><tr><td>Desk switch</td><td>Blocked</td><td>Open</td></tr><tr><td>Wi-Fi router</td><td>Blocked</td><td>Blocked</td></tr></tbody></table>
+<p class="micro">The file server example behaves differently. Two wired devices on the same powered switch can still have a local path when the router goes offline.</p></div>
+</section>
+<section id="handoff" class="lesson">
+<div><h2>What should you leave by the router?</h2>
+<p>Print the map and write down which room holds each switch. Ask someone else to point to the box that serves the printer. If they can’t find it, change its label and print the map again.</p>
+<p><a href="/tools/homelab/">Try a free backup and restore exercise</a></p></div>
+<div class="books"><h3>Plan a recovery</h3>
+<p><a href="/shop/homelab-disaster-recovery/">A Homelab You Can Rebuild · $19</a><br>Read the 68-page book and 18 quick starts. <a href="/tools/homelab/sample.pdf">Open the sample PDF</a>.</p>
+<p><a href="/tools/homelab/#book">Home Outage Rehearsal · $39</a><br>Map household routines to equipment and print a handoff in the Windows planner. The book is included, so pick one edition.</p></div>
+</section>
+</main>
+<footer class="shell"><a href="/shop/">Shop</a><a href="/workshop.xml">Workshop RSS</a><a href="/visits/">Visitor privacy</a></footer>
+</body></html>
