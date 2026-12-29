@@ -61,3 +61,75 @@ footer{padding:1.45rem 0;border-top:1px solid var(--line);flex-wrap:wrap;font-si
   .goal label{border:0!important;padding:0}#explain{min-height:0}
 }
 aside a.case{display:inline;background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:0;font-size:inherit;line-height:inherit;margin:0}
+[hidden]{display:none!important}
+.samplePrompt{font-size:.97rem;color:var(--muted);margin-top:.45rem}
+.samplePrompt button,#againNine,.jump{color:#1734c9;text-decoration:underline;text-underline-offset:3px}
+.samplePrompt button{text-align:left}
+#againNine{padding:.55rem 0;text-align:left}
+.goal{grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+.goal label{min-height:3.15rem;font-size:.86rem;overflow-wrap:anywhere}
+#rates{margin:1rem 0 .5rem;border-top:1px solid var(--line);scroll-margin-top:1.2rem}
+#rates:focus,#plan:focus{outline:none}
+#rates .pair{margin:.9rem 0}
+.setupRow{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:.9rem;margin-bottom:.75rem}
+.quick{display:flex;gap:.32rem}
+.quick button{border:1px solid var(--line);padding:.62rem .08rem;min-height:2.72rem;flex:1;font-size:.92rem}
+.quick button[aria-pressed=true]{color:#122dae;background:#edf1ff;border-color:var(--blue)}
+#job,#plan,#order{scroll-margin-top:1rem}
+.jump{display:none}
+.bill{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:.35rem .95rem;font-size:.94rem;overflow-wrap:anywhere;border-top:1px solid #58667d;padding:.9rem 0}
+.bill span{color:#dae2f5}.bill b{text-align:right}
+.due{display:flex;align-items:baseline;justify-content:space-between;gap:.7rem;color:var(--cool);font-size:1.04rem;font-weight:700;border-top:1px solid #58667d;padding-top:.53rem;flex-wrap:wrap}
+.due strong{font-size:clamp(1.62rem,2.7vw,2.12rem);letter-spacing:-.04em;overflow-wrap:anywhere}
+#perPart{font-size:.87rem;color:#dce5fa;line-height:1.4;margin:.19rem 0 .85rem}
+#invoice:not([hidden])+#explain{min-height:0}
+#priceOffer p{max-width:67ch}#priceOffer p+p{font-size:.94rem}
+.notes table{margin:1.2rem 0 1rem;font-size:.98rem;text-align:right;font-variant-numeric:tabular-nums}
+.notes td,.notes th{border-bottom:1px solid var(--line);font-size:inherit;padding:.42rem 0 .42rem .6rem}
+.notes th:first-child{text-align:left;width:44%;padding-left:0}
+.notes strong{color:var(--ink)}
+.notes table strong{color:#1436bf}
+.notes h2:not(:first-child){margin-top:2.2rem}
+@media(max-width:880px){
+  .jump{display:block;padding:.52rem 0 .08rem;font-size:.94rem;margin-top:.38rem}
+  #backToJob{color:#c2f4fa}
+}
+@media(max-width:520px){
+  .setupRow{gap:.5rem}.quick button{font-size:.85rem}
+  .goal label{justify-content:start;text-align:left;font-size:.79rem;gap:.33rem}
+  #rates label{font-size:.83rem}.notes table{font-size:.87rem}
+  .bill{font-size:.87rem}
+}
+@media(max-width:395px){
+  .goal{grid-template-columns:1fr 1fr}
+  .goal label:last-child{grid-column:span 2}
+  .goal label{min-height:2.73rem;padding:.55rem .38rem;justify-content:center}
+}
+@media(max-width:335px){
+  .setupRow{grid-template-columns:1fr;gap:.42rem}.pair{grid-template-columns:1fr}
+  .goal{grid-template-columns:1fr}.goal label:last-child{grid-column:auto}
+}
+@media print{
+  @page{margin:12mm}
+  .jump,.samplePrompt,.intro,.quick,#rates .hint,header,#againNine{display:none!important}
+  .work{margin:0}.title{margin:0 0 .5rem}
+  .inputs,.results{border:0;padding:.48rem 0}.inputs{border-bottom:1px solid #666}
+  label,th,td,legend,.goal label,dt,#count,#alternates,.bill,#perPart,#explain,.kicker{font-size:9pt!important}
+  input[type=number]{padding:0;margin:0;height:1rem;font-size:10pt}
+  .pair,#rates .pair,#rates,fieldset,.setupRow,dl,#alternates{margin:.45rem 0}
+  .goal{display:block}.goal label{min-height:0;justify-content:start;color:#222!important;text-align:left}.goal label:not(:has(:checked)),.goal input{display:none}
+  .setupRow{display:block}.setupRow label{max-width:50%}
+  dl{display:flex;gap:1rem;justify-content:space-between}dd{font-size:11pt}
+  .due,.bill span,#perPart{color:#111}.bill,.due,#alternates td,#alternates tbody th{padding:.22rem 0}
+  .bill{gap:.14rem .6rem}.due strong{font-size:13pt}
+  #perPart{margin:.1rem 0 .3rem}#chosen{margin:.2rem 0;font-size:14pt}
+  .bill,.due,#alternates td,#alternates tbody th{border-color:#aaa}
+}
+.printLabel{display:none}
+@media print{
+ .title .kicker{display:none}
+ .printLabel{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #777;padding-bottom:.7rem;margin:0 0 .85rem;font-size:10pt;font-weight:680}
+ .printNote{font-weight:480;font-size:9pt;line-height:1.42;border-bottom:0;border-top:1px solid #777;padding-top:.75rem;margin:1rem 0 0;max-width:82ch}
+ #alternates th,#alternates td{font-variant-numeric:tabular-nums}
+ #alternates tr, .due, .printLabel{break-inside:avoid}
+}

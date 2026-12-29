@@ -191,7 +191,7 @@
       "title": "What does one failed 3D print cost?",
       "content_text": "At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.",
       "date_published": "2026-12-28T07:08:15Z",
-      "date_modified": "2026-12-28T15:57:09Z",
+      "date_modified": "2026-12-29T06:18:17Z",
       "image": "https://brianandtegan.com/tools/3d-print-cost-calculator/example.png",
       "tags": [
         "3D printing",
@@ -254,7 +254,7 @@
       "title": "Can a $24 order absorb one failed plate?",
       "content_text": "Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.",
       "date_published": "2026-12-27T23:26:46Z",
-      "date_modified": "2026-12-28T09:37:40Z",
+      "date_modified": "2026-12-29T06:18:17Z",
       "image": "https://brianandtegan.com/shop/3d-printing-costs/offer.png",
       "tags": [
         "3D printing",
@@ -306,7 +306,7 @@
       "title": "When the seventh piece costs an extra plate",
       "content_text": "Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.",
       "date_published": "2026-12-27T07:40:49Z",
-      "date_modified": "2026-12-28T15:57:09Z",
+      "date_modified": "2026-12-29T06:18:17Z",
       "image": "https://brianandtegan.com/tools/filament/plate-plan.png",
       "tags": [
         "3D printing",

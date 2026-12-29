@@ -5,7 +5,7 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-29T05:45:28Z</updated>
+  <updated>2026-12-29T06:18:17Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
@@ -157,7 +157,7 @@
     <title>What does one failed 3D print cost?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-cost-calculator/" type="text/html"/>
     <published>2026-12-28T07:08:15Z</published>
-    <updated>2026-12-28T15:57:09Z</updated>
+    <updated>2026-12-29T06:18:17Z</updated>
     <summary type="text">At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -210,7 +210,7 @@
     <title>Can a $24 order absorb one failed plate?</title>
     <link rel="alternate" href="https://brianandtegan.com/shop/3d-printing-costs/" type="text/html"/>
     <published>2026-12-27T23:26:46Z</published>
-    <updated>2026-12-28T09:37:40Z</updated>
+    <updated>2026-12-29T06:18:17Z</updated>
     <summary type="text">Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.</summary>
     <media:thumbnail url="https://brianandtegan.com/shop/3d-printing-costs/offer.png" width="1200" height="1200"/>
     <category term="3D printing"/>
@@ -254,7 +254,7 @@
     <title>When the seventh piece costs an extra plate</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/filament/" type="text/html"/>
     <published>2026-12-27T07:40:49Z</published>
-    <updated>2026-12-28T15:57:09Z</updated>
+    <updated>2026-12-29T06:18:17Z</updated>
     <summary type="text">Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
     <category term="3D printing"/>

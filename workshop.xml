@@ -5,7 +5,7 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:45:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:18:17 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
@@ -165,7 +165,7 @@
       <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T15:57:09Z</atom:updated>
+      <atom:updated>2026-12-29T06:18:17Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>
@@ -218,7 +218,7 @@
       <description>Six cable guides leave $4.55 after costs in this example. A failed plate adds $9.36. Change the offer or switch on the reprint and see which number belongs on a customer quote.</description>
       <guid isPermaLink="true">https://brianandtegan.com/shop/3d-printing-costs/</guid>
       <media:thumbnail url="https://brianandtegan.com/shop/3d-printing-costs/offer.png" width="1200" height="1200"/>
-      <atom:updated>2026-12-28T09:37:40Z</atom:updated>
+      <atom:updated>2026-12-29T06:18:17Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Sun, 27 Dec 2026 23:26:46 GMT</pubDate>
@@ -262,7 +262,7 @@
       <description>Compare one full plate plus a single with two full plates. The sample order uses 171 g instead of 252 g. Enter your own slicer times and weights to compare the quickest and lightest plans.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/filament/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/filament/plate-plan.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T15:57:09Z</atom:updated>
+      <atom:updated>2026-12-29T06:18:17Z</atom:updated>
       <category>3D printing</category>
       <category>Filament</category>
       <pubDate>Sun, 27 Dec 2026 07:40:49 GMT</pubDate>

@@ -24,7 +24,7 @@ Use these free tools without an account.
 - [Library 3D printing cost calculator for fees by material, time and minimum per job](https://brianandtegan.com/tools/library-3d-printing-cost/)
 - [3D print cost calculator for one plate, including labor, selling fees and a full reprint](https://brianandtegan.com/tools/3d-print-cost-calculator/)
 - [Video with text transcript and a price table for six cable guides after one failed plate](https://brianandtegan.com/watch/3d-print-pricing/)
-- [3D printing batch calculator for two sliced plates](https://brianandtegan.com/tools/filament/)
+- [3D print batch planner for filament, time and setup cost](https://brianandtegan.com/tools/filament/)
 - [Check a full name against three bag tag sizes and print a paper template](https://brianandtegan.com/tools/bag-tag-size/)
 - [Single bag tag maker for initials and jersey numbers, personal use STL](https://brianandtegan.com/tools/initials/)
 - [Draw a home network and trace the local route to a printer during a simulated outage](https://brianandtegan.com/tools/home-network-diagram/)

@@ -5,23 +5,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3D print batch calculator • Compare slicer plates | Brian &amp; Tegan</title>
-<meta name="description" content="Compare two sliced plates. Find the mix that uses the fewest grams or the least printer time. See spare parts and filament costs. Free, no sign-up.">
+<meta name="description" content="Compare two 3D print layouts by filament, machine time or cost. Include setup for each plate and see what a batch costs per ordered part. Free, no signup.">
 <link rel="canonical" href="https://brianandtegan.com/tools/filament/">
 <meta property="og:image" content="https://brianandtegan.com/tools/filament/plate-plan.png">
 <meta name="theme-color" content="#152447">
-<meta property="og:title" content="Which mix of 3D print plates uses less filament?">
+<meta property="og:title" content="Which mix of 3D print plates costs less?">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://brianandtegan.com/tools/filament/">
-<meta property="og:description" content="Compare two slicer runs for the same part. Get a full-plate plan with material cost, spares and time on one printer.">
-<link rel="stylesheet" href="style.css">
-<script defer src="plan.js"></script>
-<script defer src="app.js"></script>
+<meta property="og:description" content="One more minute of setup can change the cheapest layout. Try the nine-part order or compare two plates of your own.">
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="plan.js?v=2"></script>
+<script defer src="app.js?v=2"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3D print batch calculator",
-  "description": "Compare two sliced plates. Find the mix that uses the fewest grams or the least printer time. See spare parts and filament costs. Free, no sign-up.",
+  "description": "Compare two 3D print layouts by filament, machine time or cost. Include setup for each plate and see what a batch costs per ordered part. Free, no signup.",
   "url": "https://brianandtegan.com/tools/filament/",
   "image": "https://brianandtegan.com/tools/filament/plate-plan.png",
   "isAccessibleForFree": true,
@@ -50,7 +50,7 @@
     "@type": "WebApplication",
     "name": "3D print batch calculator",
     "url": "https://brianandtegan.com/tools/filament/",
-    "description": "Compare two sliced plates. Find the mix that uses the fewest grams or the least printer time. See spare parts and filament costs. Free, no sign-up.",
+    "description": "Compare two 3D print layouts by filament, machine time or cost. Include setup for each plate and see what a batch costs per ordered part. Free, no signup.",
     "image": "https://brianandtegan.com/tools/filament/plate-plan.png",
     "isAccessibleForFree": true,
     "inLanguage": "en",
@@ -88,12 +88,14 @@
 <a href="/#workshop">The workshop ↗</a>
 </header>
 <main id="main">
+<div class="printLabel">Internal run plan <span>Order ref. __________________</span></div>
 <div class="title"><div><p class="kicker">3D printing &nbsp;/&nbsp; Free calculator</p><h1>Which plates should I run?</h1></div>
 <svg class="diagram" viewBox="0 0 208 84" aria-hidden="true"><defs><g id="rail" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 24L39 3L88 29L51 51Z M2 24v6l49 27l37-22v-6M51 51v6"/></g><g id="part" fill="#ef9373" stroke="#14223f" stroke-width="1.45"><path d="M0 0L8-5L20 1L12 6L0 0v6l12 6l8-5V1M12 6v6"/></g></defs><use href="#rail" x="0" y="13"/><use href="#part" x="35" y="35"/><use href="#rail" x="117" y="13"/><g fill="#2045f3"><use href="#part" x="150" y="22"/><use href="#part" x="165" y="30"/><use href="#part" x="179" y="38"/><use href="#part" x="133" y="32"/><use href="#part" x="148" y="40"/><use href="#part" x="163" y="48"/></g><path d="M95 41h14m-7-7v14" stroke="#14223f" stroke-width="2"/></svg></div>
-<p class="intro">Slice the same part two ways. Enter each plate’s total weight and time, including support and purge material. Get a mix of whole plates that fills the order.</p>
+<p class="intro">Slice the same part two ways. Enter the grams and minutes for each full plate. Find the lightest, fastest or cheapest way to fill the order.</p>
+<p class="samplePrompt">How much does one extra minute of setup cost? <button type="button" id="loadNine" hidden>Load the nine-part example</button><noscript><a href="#nine">See the nine-part example</a></noscript></p>
 <noscript>This tool needs JavaScript for local calculations. It never uploads a print file.</noscript>
 <div class="work">
-<section class="inputs" aria-labelledby="orderTitle">
+<section class="inputs" aria-labelledby="orderTitle" id="job" tabindex="-1">
 <div class="cap"><h2 id="orderTitle">Your order</h2><button id="example" type="button">Reset example</button></div>
 <div class="pair">
 <label>Pieces needed<input id="order" type="number" min="1" max="10000" step="1" inputmode="numeric" value="7" required></label>
@@ -105,10 +107,20 @@
 <tr><th scope="row">Total grams</th><td><input id="aG" aria-label="Plate A grams" type="number" min=".001" max="20000" step=".001" inputmode="decimal" value="45" required></td><td><input id="bG" aria-label="Plate B grams" type="number" min=".001" max="20000" step=".001" inputmode="decimal" value="126" required></td></tr>
 <tr><th scope="row">Total minutes</th><td><input id="aMin" aria-label="Plate A minutes" type="number" min="1" max="100000" step="1" inputmode="numeric" value="74" required></td><td><input id="bMin" aria-label="Plate B minutes" type="number" min="1" max="100000" step="1" inputmode="numeric" value="315" required></td></tr>
 </tbody></table>
-<fieldset><legend>Optimize for</legend><div class="goal"><label><input name="goal" value="mg" type="radio" checked>Least filament</label><label><input name="goal" value="min" type="radio">Shortest time</label></div></fieldset>
-<p class="hint">Use the total for the entire plate once. If your slicer already counts purge or a prime tower, leave those grams in the total.</p>
+<fieldset><legend>Optimize for</legend><div class="goal"><label><input name="goal" value="mg" type="radio" checked>Least filament</label><label><input name="goal" value="min" type="radio">Shortest time</label><label><input name="goal" value="run" type="radio">Lowest cost</label></div></fieldset>
+<div id="rates" role="group" aria-label="Run cost assumptions" tabindex="-1" hidden>
+  <div class="pair">
+    <label>Printer, USD/h<input id="machine" type="number" min="0" max="1000" step="0.01" inputmode="decimal" value="0.80" required disabled></label>
+    <label>Labor, USD/h<input id="labor" type="number" min="0" max="1000" step="0.01" inputmode="decimal" value="25" required disabled></label>
+  </div>
+  <div class="setupRow"><label>Setup, min per plate<input id="setup" type="number" min="0" max="1440" step="1" inputmode="numeric" value="1" required disabled></label>
+  <div class="quick" role="group" aria-label="Set minutes per plate"><button type="button" data-setup="1">1 min</button><button type="button" data-setup="2">2 min</button></div></div>
+  <p class="hint">Use your own rates. Include wear and power in the printer rate. Enter hands-on time for each plate, including the first. Leave packing out.</p>
+</div>
+<p class="hint">Include supports and purge in the plate weight once.</p>
+<button type="button" id="seePlan" class="jump" hidden>See run plan ↓</button>
 </section>
-<section class="results" aria-labelledby="resultTitle">
+<section class="results" aria-labelledby="resultTitle" id="plan" tabindex="-1">
 <p class="kicker" id="resultTitle">Run plan</p>
 <div id="error" role="alert" hidden></div>
 <div id="out" hidden>
@@ -116,20 +128,44 @@
 <div id="bar" aria-hidden="true"><div id="barA"></div><div id="barB"></div></div>
 <div class="legend"><span id="aa"></span><span id="bb"></span></div>
 <dl><div><dt>Filament</dt><dd id="grams"></dd></div><div><dt>Printer time</dt><dd id="time"></dd></div><div><dt>Material cost</dt><dd id="cost"></dd></div></dl>
+<div id="invoice" hidden>
+  <div class="bill"><span>Printer time</span><b id="wear"></b><span id="minutesDue">Setup</span><b id="workCost"></b></div>
+  <div class="due" aria-live="polite" aria-atomic="true"><span>Run cost</span><strong id="runCost"></strong></div>
+  <p id="perPart"></p>
+</div>
 <p id="explain"></p>
-<table aria-label="Other ways to fill your order" id="alternates"><thead><tr><th>Plan</th><th>Extra</th><th>Time</th><th>Material</th></tr></thead>
-<tbody><tr id="onlyA"></tr><tr id="onlyB"></tr></tbody></table>
+<table aria-label="Other ways to fill your order" id="alternates"><thead><tr><th>Plan</th><th>Extra</th><th>Time</th><th id="resultCost">Material</th></tr></thead>
+<tbody><tr id="onlyA"></tr><tr id="onlyB"></tr><tr id="altFast" hidden></tr><tr id="altLight" hidden></tr></tbody></table>
+<p class="printLabel printNote">Keep this sheet with the job. It shows production costs. Add finishing, packing, fees and margin separately before quoting a customer.</p>
 <div class="actions"><button id="copy" type="button">Copy run plan</button><button id="print" type="button">Print or save PDF</button></div>
 <div id="status" role="status"></div><textarea hidden readonly id="fallback" aria-label="Select this plan and copy"></textarea>
 </div>
+<button type="button" class="jump" id="backToJob" hidden>Change the inputs ↑</button>
 </section>
 </div>
-<aside><div><h2>Would you take $24 for six parts?</h2>
+<aside><div id="sampleOffer"><h2>Would you take $24 for six parts?</h2>
 <p>In a separate example, a $24 offer for six cable guides leaves $4.55 after labor and fees. <a class="case" href="/shop/3d-printing-costs/">See what happens if a plate fails.</a></p></div>
+<div id="priceOffer" hidden>
+<h2 id="quoteHead">Quoting this batch?</h2>
+<p id="handoff"></p>
+<p>The offline calculator adds fees and a margin, tests a repeat and keeps costs off the customer copy. <a class="case" href="estimate-109.pdf">See a nine-piece estimate (PDF)</a> · <a class="case" href="/shop/3d-printing-costs/">Try a counteroffer</a></p>
+</div>
 <a href="https://brianandtegan-shop.fourthwall.com/products/3d-print-quote-calculator-offline-usd-estimates?utm_source=brianandtegan&amp;utm_medium=tool&amp;utm_campaign=filament">Get the $12 quote calculator ↗</a></aside>
-<section class="notes"><h2>How to read your results</h2>
-<p>This calculator tries all useful combinations of the two full plates. If two plans tie, it favors fewer extra pieces, then the other measurement, then fewer plates. It assumes repeatable runs on one printer, with no changeover time.</p>
-<p>For multicolor jobs, use an average price per kilogram across the materials. A single rate is an estimate if the two layouts use different proportions. Material cost includes any spare pieces. Labor, electricity, fees, shipping and tax are outside this comparison.</p>
+<section class="notes" id="nine">
+<h2>When two extra setups cost more</h2>
+<p>Suppose you owe a customer nine pieces. A single takes 74 minutes and 45 g. Six take 315 minutes and 126 g. Use $22/kg for the spool, $0.80 an hour for the printer and $25 an hour for setup.</p>
+<table aria-label="Nine pieces with one or two setup minutes per plate"><thead><tr><th scope="col">Run plan</th><th scope="col">1 min each</th><th scope="col">2 min each</th></tr></thead>
+<tbody><tr><th scope="row">Three singles and a six</th><td><strong>$14.57</strong></td><td>$16.23</td></tr>
+<tr><th scope="row">Two sixes</th><td>$14.77</td><td><strong>$15.61</strong></td></tr></tbody></table>
+<p>Four runs save 93 minutes of printer time. They also need two more setups. At one minute per plate you save 20¢ with four runs. At two minutes you save 62¢ with two runs and finish with three spares.</p>
+<button id="againNine" type="button" hidden>Load nine pieces and try both times ↑</button>
+<h2>From a $14.57 run to a $22.95 quote</h2>
+<p>Take the four-run example with one minute of setup. Suppose the payment fee is 5% plus 30¢ and you want a 30% margin. At $2.54 each, nine pieces bring in $22.86. After $1.44 in fees and $14.57 in costs, $6.85 falls just short of 30%.</p>
+<p>At $2.55 each, you keep $6.93 of $22.95 before tax. The customer sees nine cable guides and the price. <a href="estimate-109.pdf">Open the sample from the $12 quote calculator (PDF)</a>. This example assumes local pickup and no extra work after setup.</p>
+<h2>How to read your results</h2>
+<p>The planner checks combinations of full plates on one printer. Ties go to fewer extras, then shorter printer time, less filament and fewer plates. Printer time comes from the slicer. It excludes hands-on work and idle time.</p>
+<p>For multicolor jobs, use an average price per kilogram across the materials. A single rate is an estimate if the two layouts use different proportions. You pay for any spares. The cost per ordered piece divides the entire run cost by the number requested.</p>
+<p>Lowest cost adds three amounts, each rounded to cents across the whole batch. Multiply total grams by the price per kilogram and divide by 1,000. Multiply printer hours by the printer rate. For setup, multiply the number of plates by hands-on minutes and the labor rate, then divide by 60. The total excludes packing, delivery, selling fees, taxes, failed prints and profit.</p>
 <p><strong>Example.</strong> A seven-piece order can use a six-piece plate and a single. With the sample values, that uses 171 g instead of the 252 g needed for two six-piece plates.</p>
 <p>For a single plate, <a href="/tools/3d-print-cost-calculator/">calculate the cost per part with labor, power and selling fees</a>. You can also check the price of repeating the whole plate.</p>
 <p>How much time can a full plate save? <a href="/tools/3d-print-batch-times/">Compare ten separate jobs with a single batch.</a> Try the A1 mini, A1 and X1 Carbon examples.</p>

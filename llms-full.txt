@@ -66,7 +66,7 @@ The A1 mini test slice estimated 4.45 g and about 15 minutes for one color. Chec
 
 Slice a single part and a plate of six. Enter each whole plate's weight and time once. Count any supports and purge included by your slicer. In the example a plate of six and a single use 171 g. Two full plates of six use 252 g and leave five spares.
 
-Compare the fastest mix with the lightest one. Include a spare in the requested quantity only when you need it. A partial plate can have a different overhead, so give it its own slice.
+Use Lowest cost to include a printer rate and hands-on minutes for every plate. At $22/kg, $0.80 per printer hour and $25 per labor hour, the nine-piece example favors a six and three singles at one minute of setup per plate ($14.57). At two minutes, two sixes cost less ($15.61 versus $16.23). The cost per ordered part includes the expense of making any extras. Selling fees and margin are separate. In the [nine-piece estimate (PDF)](https://brianandtegan.com/tools/filament/estimate-109.pdf), a 5% fee plus $0.30 and a 30% target margin give a $22.95 quote for the $14.57 run.
 
 ## [One plate of ten or two of five?](https://brianandtegan.com/tools/3d-print-batch-times/)
 
