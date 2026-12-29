@@ -64,7 +64,7 @@
 .blanket-pair a:focus-visible{outline:3px solid #1738b5;outline-offset:3px}
 .blanket-links b{font-weight:800}.blanket-pair .budget-link{border-left:1px solid #c7ceda;padding-left:clamp(.7rem,2.1vw,1.7rem);color:#122748}
 .blanket-pair .budget-link span{font-size:1.2em}
-#follow+.work-choices{margin-top:1.5rem;margin-bottom:1.5rem}
+#workshop .work-choices{width:100%;margin:0}
 @media(max-width:68rem){
   .blanket-offer{display:block;padding-top:.4rem}
   .blanket-offer strong{display:block;font-size:1.52rem}
