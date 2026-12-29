@@ -13,6 +13,20 @@
   "language": "en-US",
   "items": [
     {
+      "id": "https://brianandtegan.com/tools/bag-tag-size/",
+      "url": "https://brianandtegan.com/tools/bag-tag-size/",
+      "title": "Will the longest name fit the team bag tag?",
+      "content_text": "Anderson 12 needs 127.63 mm for full lettering. A 115 mm tag fits the name at 84%. Try your own label and print a paper template with a 50 mm scale check.",
+      "date_published": "2026-12-29T05:45:28Z",
+      "date_modified": "2026-12-29T05:45:28Z",
+      "image": "https://brianandtegan.com/tools/bag-tag-size/anderson.png",
+      "tags": [
+        "3D printing",
+        "Bag tags",
+        "Paper templates"
+      ]
+    },
+    {
       "id": "https://brianandtegan.com/tools/3d-print-finish-time/",
       "url": "https://brianandtegan.com/tools/3d-print-finish-time/",
       "title": "Can a failed plate still make a 5 pm pickup?",
@@ -253,7 +267,7 @@
       "title": "Make one bag tag with initials and a number",
       "content_text": "Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.",
       "date_published": "2026-12-27T16:31:14Z",
-      "date_modified": "2026-12-28T14:50:25Z",
+      "date_modified": "2026-12-29T05:45:28Z",
       "image": "https://brianandtegan.com/tools/initials/example.jpg",
       "tags": [
         "3D printing",
@@ -266,7 +280,7 @@
       "title": "A revised team order only needs three replacement tags",
       "content_text": "Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.",
       "date_published": "2026-12-27T16:04:14Z",
-      "date_modified": "2026-12-28T13:05:01Z",
+      "date_modified": "2026-12-29T05:45:28Z",
       "image": "https://brianandtegan.com/shop/roster-tags/team-tags.jpg",
       "tags": [
         "3D printing",

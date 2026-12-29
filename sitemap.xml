@@ -1,6 +1,13 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://brianandtegan.com/tools/bag-tag-size/</loc>
+    <lastmod>2026-12-29T05:45:28Z</lastmod>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/bag-tag-size/anderson.png</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://brianandtegan.com/tools/3d-print-finish-time/</loc>
     <lastmod>2026-12-28T15:57:09Z</lastmod>
   </url>
@@ -27,9 +34,12 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/</loc>
-    <lastmod>2026-12-28T15:58:16Z</lastmod>
+    <lastmod>2026-12-29T05:45:28Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/initials/example.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://brianandtegan.com/tools/bag-tag-size/anderson.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://brianandtegan.com/tools/3d-print-finish-time/deadline.png</image:loc>
@@ -128,7 +138,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/initials/</loc>
-    <lastmod>2026-12-28T14:50:25Z</lastmod>
+    <lastmod>2026-12-29T05:45:28Z</lastmod>
   </url>
   <url>
     <loc>https://brianandtegan.com/tools/filament/</loc>
@@ -172,7 +182,7 @@
   </url>
   <url>
     <loc>https://brianandtegan.com/shop/roster-tags/</loc>
-    <lastmod>2026-12-28T13:05:01Z</lastmod>
+    <lastmod>2026-12-29T05:45:28Z</lastmod>
     <image:image>
       <image:loc>https://brianandtegan.com/shop/roster-tags/team-tags.jpg</image:loc>
     </image:image>

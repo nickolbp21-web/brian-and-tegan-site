@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bag tag size checker | Print a full-size name template</title>
+<meta name="description" content="Try a name and number on a 3D printed bag tag. Compare 90, 115 and 130 mm limits. Print a free paper template at actual size before you slice a team order.">
+<link rel="canonical" href="https://brianandtegan.com/tools/bag-tag-size/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://brianandtegan.com/tools/bag-tag-size/">
+<meta property="og:title" content="Will Anderson fit on the team’s bag tag?">
+<meta property="og:description" content="Check the longest name first. Compare three tag lengths and print one paper template to check against the bag.">
+<meta property="og:image" content="https://brianandtegan.com/tools/bag-tag-size/anderson.png">
+<meta property="og:image:alt" content="Two paper outlines for Anderson 12. The 115 mm version uses smaller letters. The longer tag measures 127.63 mm.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/cat-mark.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Brian &amp; Tegan workshop updates" href="/workshop.xml">
+<link rel="describedby" type="text/plain" href="/llms.txt">
+<link rel="stylesheet" href="paper.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Bag tag size checker",
+  "url": "https://brianandtegan.com/tools/bag-tag-size/",
+  "description": "Try a name and number on a 3D printed bag tag. Compare 90, 115 and 130 mm limits. Print a free paper template at actual size before you slice a team order.",
+  "image": "https://brianandtegan.com/tools/bag-tag-size/anderson.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web browser",
+  "browserRequirements": "Current browser with JavaScript. Use print at 100% for the paper template.",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://brianandtegan.com/#publisher",
+    "name": "Brian & Tegan",
+    "url": "https://brianandtegan.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD",
+    "url": "https://brianandtegan.com/tools/bag-tag-size/",
+    "description": "Free paper templates for sizing. Production files for a team order are sold separately."
+  },
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Free workshop tools",
+          "item": "https://brianandtegan.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bag tag size checker",
+          "item": "https://brianandtegan.com/tools/bag-tag-size/"
+        }
+      ]
+    }
+  }
+}
+</script>
+<script src="letters.js" defer></script>
+<script src="measure.js" defer></script>
+<script src="proof.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the size checker</a>
+<header>
+  <a href="/tools/" class="back">← Free workshop tools</a>
+  <nav aria-label="Bag tags"><a href="/tools/initials/">Initials to STL</a><a href="/shop/roster-tags/">Roster Tags · $12</a></nav>
+</header>
+<main id="main">
+  <section class="intro">
+    <h1>Bag tag size checker</h1>
+    <p>Try the longest name on the team. Hold a free paper template against the bag before printing in plastic.</p>
+  </section>
+  <section id="work" aria-label="Compare three length limits" hidden>
+    <div class="entry">
+      <div class="fields">
+        <label for="name">Name on tag<input type="text" id="name" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" value="Anderson" aria-describedby="characters"></label>
+        <label for="num">Number<input type="text" id="num" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="Optional" value="12" aria-describedby="characters"></label>
+      </div>
+      <p class="hint" id="characters">Up to 24 characters. Leave the number blank or use up to three digits. 07 stays 07.</p>
+      <fieldset>
+        <legend>Attachment</legend>
+        <label><input type="radio" name="opening" value="loop" checked><span>Round hole <small>6.3 mm across</small></span></label>
+        <label><input type="radio" name="opening" value="slot"><span>Strap slot <small>5.1 × 11.9 mm</small></span></label>
+      </fieldset>
+      <div class="examples"><span>Try</span><button type="button" data-name="Anderson" data-number="12">Anderson 12</button><button type="button" data-name="Avery" data-number="12">Avery 12</button><button type="button" data-name="Díaz" data-number="02">Díaz 02</button></div>
+      <p class="privacy">Your entry stays in this tab. <button id="clear" type="button">Clear it</button></p>
+      <div class="quick"><button type="button" aria-controls="preview">Check sizes ↓</button><button type="button" aria-controls="files">3D files ↓</button></div>
+    </div>
+    <div id="preview" tabindex="-1">
+      <div class="topline"><h2>Top view</h2><span>All tags are 22 mm tall</span></div>
+      <div id="rows"></div>
+      <div class="result"><p id="notice" role="status" aria-live="polite" aria-atomic="true"></p><button id="print" type="button" disabled>Print template</button></div>
+      <p class="printer">For a free PDF, choose <strong>Save as PDF</strong> in Print. Use portrait at 100%. Check the 50 mm line with a ruler.</p>
+    </div>
+  </section>
+  <div id="static"><p>Allow JavaScript to check your own name. The example below works on paper.</p>
+    <img loading="lazy" src="anderson.png" width="1200" height="630" alt="Comparison of two sizes of Anderson 12 with a round hole.">
+  </div>
+  <section id="compare">
+    <div>
+      <h2>Why 115 mm can be enough</h2>
+      <p>With a round hole, <strong>Anderson 12</strong> is too long for the 90 mm limit. At 115 mm, the name shrinks to 84% of full size. A 130 mm limit gives you full lettering on a 127.63 mm tag.</p>
+      <p>Try <strong>Avery 12</strong>. The two larger settings give the same 97.28 mm tag. The limit is a ceiling. A short name never stretches just to fill it.</p>
+      <a class="textlink" href="anderson.pdf">See the paper example (PDF)</a>
+    </div>
+    <div id="files" tabindex="-1">
+      <h2>Ready for the whole roster?</h2>
+      <p>The free template checks one name on paper. <a href="/shop/roster-tags/">Roster Tags</a> makes STLs, arranged 3MF plates and a roster proof. If the list changes, export just the replacements.</p>
+      <p>One shop can sell its physical prints. The $12 download runs offline in desktop Brave, Chrome or Edge.</p>
+      <a class="buy" href="https://brianandtegan-shop.fourthwall.com/products/roster-tags-team-bag-tag-generator-for-3d-printing?utm_source=brianandtegan&amp;utm_medium=website&amp;utm_campaign=tag_size">Get Roster Tags · $12</a>
+      <a class="textlink" href="/shop/roster-tags/#sample">Try the free three-tag plate</a>
+    </div>
+  </section>
+  <section class="notes" aria-label="Printing details">
+    <details><summary>How do I check the size on paper?</summary><p>Choose <b>Print template</b>. Print at actual size in portrait on Letter or A4. Turn off headers, footers and “Fit to page.” If the reference line is not exactly 50 mm, fix the print scale and try again. Cut around a tag and check the length, lettering and opening against the bag. The screen view scales to fit your device.</p></details>
+    <details><summary>What does the paper tell me?</summary><p>The top view uses the Roster Tags letter shapes and length limits. Only the name changes size. Widths shown are rounded to 0.01 mm. Identical sizes print once. Plastic adds thickness and may shrink. The model has a 2.6 mm base and raised letters to 3.4 mm total. Check one physical print with the real fastener before making a batch.</p></details>
+    <details><summary>Which characters can I use?</summary><p>Use A–Z, 0–9 and the accents Á À Ä Â Ã É È Ë Ê Í Ì Ï Î Ó Ò Ö Ô Õ Ú Ù Ü Û Ñ Ç Ý Ÿ. After the first letter or digit, you can add spaces, hyphens, apostrophes, periods, slashes and plus signs. The typeface uses capitals. No logos or custom fonts.</p></details>
+  </section>
+</main>
+<footer><a href="/tools/initials/">Make a free initials STL</a><a href="/tools/compare-excel-files/">Check a revised roster</a><a href="/tools/filament/">Plan the print run</a><a href="/printing.xml">Printing RSS</a><a href="/about/">About the workshop</a></footer>
+<section id="paper" aria-hidden="true"></section>
+</body>
+</html>

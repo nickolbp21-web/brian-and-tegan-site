@@ -5,13 +5,25 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:57:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:45:28 GMT</lastBuildDate>
     <category>3D printing</category>
     <category>Backups</category>
     <category>Homelab</category>
     <category>Spreadsheets</category>
     <category>Social media reporting</category>
     <atom:link href="https://brianandtegan.com/workshop.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Will the longest name fit the team bag tag?</title>
+      <link>https://brianandtegan.com/tools/bag-tag-size/</link>
+      <description>Anderson 12 needs 127.63 mm for full lettering. A 115 mm tag fits the name at 84%. Try your own label and print a paper template with a 50 mm scale check.</description>
+      <guid isPermaLink="true">https://brianandtegan.com/tools/bag-tag-size/</guid>
+      <media:thumbnail url="https://brianandtegan.com/tools/bag-tag-size/anderson.png" width="1200" height="630"/>
+      <atom:updated>2026-12-29T05:45:28Z</atom:updated>
+      <category>3D printing</category>
+      <category>Bag tags</category>
+      <category>Paper templates</category>
+      <pubDate>Tue, 29 Dec 2026 05:45:28 GMT</pubDate>
+    </item>
     <item>
       <title>Can a failed plate still make a 5 pm pickup?</title>
       <link>https://brianandtegan.com/tools/3d-print-finish-time/</link>
@@ -217,7 +229,7 @@
       <description>Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/initials/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/initials/example.jpg" width="1200" height="630"/>
-      <atom:updated>2026-12-28T14:50:25Z</atom:updated>
+      <atom:updated>2026-12-29T05:45:28Z</atom:updated>
       <category>3D printing</category>
       <category>Bag tags</category>
       <pubDate>Sun, 27 Dec 2026 16:31:14 GMT</pubDate>
@@ -228,7 +240,7 @@
       <description>Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</description>
       <guid isPermaLink="true">https://brianandtegan.com/shop/roster-tags/</guid>
       <media:thumbnail url="https://brianandtegan.com/shop/roster-tags/team-tags.jpg" width="1320" height="880"/>
-      <atom:updated>2026-12-28T13:05:01Z</atom:updated>
+      <atom:updated>2026-12-29T05:45:28Z</atom:updated>
       <category>3D printing</category>
       <category>Bag tags</category>
       <pubDate>Sun, 27 Dec 2026 16:04:14 GMT</pubDate>

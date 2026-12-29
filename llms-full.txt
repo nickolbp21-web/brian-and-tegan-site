@@ -24,6 +24,12 @@ Look at Review first. Repeated and blank keys need a decision. A formula, cell e
 
 Use unencrypted XLSX or UTF-8 CSV or TSV. Each file can be up to 6 MiB. A table can have up to 10,000 data rows, 100 columns and 100,000 populated cells. See Table limits for text length and expanded workbook limits.
 
+## [Will a long name fit the tag?](https://brianandtegan.com/tools/bag-tag-size/)
+
+For Anderson 12 with a round hole, the 90 mm setting is too short. At the 115 mm limit the name uses 84% lettering. At 130 mm the full lettering fits on a 127.63 mm tag. Both tags are 22 mm tall. The free checker runs locally, keeps leading zeros and prints identical sizes once.
+
+Print the [two-size paper sample](https://brianandtegan.com/tools/bag-tag-size/anderson.pdf) at 100% in portrait. Measure the 50 mm line before cutting. Check a physical print separately. The paper proof does not export production files.
+
 ## [Which physical tags should the shop replace?](https://brianandtegan.com/shop/roster-tags/)
 
 In the eight-tag example, keep five. Make one each for Avery, Reed and Parker. The evaluation pack includes a proof, a change list, a three-part 3MF and an individual STL. Bambu Studio estimated 16.32 g and about 37 minutes for all three on an A1 mini at 0.20 mm layers, with a 0.4 mm nozzle and one PLA color. Check hole clearance and margins in the slicer. Physical fit has not been tested.

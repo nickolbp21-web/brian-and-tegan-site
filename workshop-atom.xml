@@ -5,11 +5,23 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-28T15:57:09Z</updated>
+  <updated>2026-12-29T05:45:28Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
   </author>
+  <entry>
+    <id>https://brianandtegan.com/tools/bag-tag-size/</id>
+    <title>Will the longest name fit the team bag tag?</title>
+    <link rel="alternate" href="https://brianandtegan.com/tools/bag-tag-size/" type="text/html"/>
+    <published>2026-12-29T05:45:28Z</published>
+    <updated>2026-12-29T05:45:28Z</updated>
+    <summary type="text">Anderson 12 needs 127.63 mm for full lettering. A 115 mm tag fits the name at 84%. Try your own label and print a paper template with a 50 mm scale check.</summary>
+    <media:thumbnail url="https://brianandtegan.com/tools/bag-tag-size/anderson.png" width="1200" height="630"/>
+    <category term="3D printing"/>
+    <category term="Bag tags"/>
+    <category term="Paper templates"/>
+  </entry>
   <entry>
     <id>https://brianandtegan.com/tools/3d-print-finish-time/</id>
     <title>Can a failed plate still make a 5 pm pickup?</title>
@@ -209,7 +221,7 @@
     <title>Make one bag tag with initials and a number</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/initials/" type="text/html"/>
     <published>2026-12-27T16:31:14Z</published>
-    <updated>2026-12-28T14:50:25Z</updated>
+    <updated>2026-12-29T05:45:28Z</updated>
     <summary type="text">Try a jersey number with a leading zero. Download a personal-use STL, open it in millimetres and check the hole against your cord. The model preview shows the lettering before you slice it.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/initials/example.jpg" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -220,7 +232,7 @@
     <title>A revised team order only needs three replacement tags</title>
     <link rel="alternate" href="https://brianandtegan.com/shop/roster-tags/" type="text/html"/>
     <published>2026-12-27T16:04:14Z</published>
-    <updated>2026-12-28T13:05:01Z</updated>
+    <updated>2026-12-29T05:45:28Z</updated>
     <summary type="text">Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</summary>
     <media:thumbnail url="https://brianandtegan.com/shop/roster-tags/team-tags.jpg" width="1320" height="880"/>
     <category term="3D printing"/>
