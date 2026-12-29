@@ -18,3 +18,34 @@
 @media(max-width:60rem){.merch-showcase{grid-template-columns:1fr}.merch-intro{gap:.72rem}.merch-art-card span{font-size:1rem}.merch-art-grid{gap:.8rem}}
 @media(max-width:40rem){.site-header nav{gap:.7rem 1.1rem;flex-wrap:wrap}.site-header nav .merch-nav{white-space:nowrap}.merch-art-grid{gap:.35rem}.merch-art-card{padding:.22rem .22rem .55rem}.merch-art-card span{font-size:.83rem;margin:.2rem .2rem 0}.merch-art-card small{font-size:.70rem;margin:0 .2rem}.merch-showcase{padding:1.1rem .85rem}.merch-cta{width:100%;justify-content:space-between}}
 @media(max-width:22rem){.site-header nav{gap:.45rem .78rem}.merch-art-grid{grid-template-columns:1fr}.merch-design{max-width:16rem;margin:auto}.merch-art-card span,.merch-art-card small{font-size:.95rem}}
+
+/* The main shop link stays outside the automatically refreshed film cover. */
+.site-header .channel .shop-everything{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.65rem 1.08rem;background:#2045f3;color:white;min-height:2.85rem;font-weight:790;border-radius:.24rem;line-height:1.3}
+.site-header .channel .shop-everything:hover{background:#102da9;text-decoration:none}
+.site-header .channel .shop-everything:focus-visible{outline:3px solid #142c72;outline-offset:4px}
+.site-header .watch-short{display:none}
+.site-header .channel{gap:clamp(.8rem,2vw,1.6rem)}
+@media(max-width:65rem){
+  .site-header .channel{font-size:.92rem;gap:.88rem}
+}
+@media(max-width:58rem){
+  header.site-header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.18rem .25rem;padding:.58rem 0 .26rem;align-items:center}
+  .site-header .brand{grid-column:1;grid-row:1}
+  .site-header .channel{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;gap:.2rem .4rem;flex-wrap:wrap;font-size:clamp(.75rem,3.28vw,.97rem)}
+  header.site-header{position:relative}
+  .site-header .brand{min-height:2.85rem;width:fit-content}
+  .site-header .channel .shop-everything{position:absolute;right:0;top:.58rem;min-height:2.85rem;padding:.58rem .9rem;font-size:clamp(.84rem,3.7vw,1rem)}
+}
+@media(max-width:30rem){
+  .site-header .watch-full{display:none}
+  .site-header .watch-short{display:inline}
+  .site-header .channel .shop-everything{padding-inline:.72rem;gap:.34rem}
+}
+@media(max-width:22.5rem){
+  .site-header .channel .shop-everything svg{display:none}
+  .site-header .channel{font-size:clamp(.676rem,3.38vw,.75rem);gap:.1rem .19rem}
+}
+@media(max-width:19.9rem){
+  header.site-header{display:flex;flex-wrap:wrap}
+  .site-header .channel .shop-everything{position:static;width:100%}
+}
