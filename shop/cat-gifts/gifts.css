@@ -49,8 +49,9 @@ h2{font-size:clamp(2.15rem,3.75vw,3.25rem);line-height:1.12;letter-spacing:-.04e
 .items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(18px,2.4vw,34px);row-gap:40px;align-items:start}
 .gift{min-width:0}
 .item{display:block}
-.photo{display:block;background:var(--photo);margin-bottom:15px}
+.photo{display:block;overflow:hidden;background:var(--photo);margin-bottom:15px}
 .photo img{height:auto;aspect-ratio:1.14;mix-blend-mode:multiply}
+.photo img.landscape-card{transform:rotate(90deg)}
 .kind{font-size:.87rem;line-height:1.35}
 h3{font-size:clamp(1.45rem,2.1vw,1.82rem);line-height:1.16;letter-spacing:-.03em;margin:4px 0}
 .cost{font-size:1.01rem;font-weight:650;font-variant-numeric:tabular-nums}

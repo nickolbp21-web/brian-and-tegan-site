@@ -9,6 +9,7 @@ Prices are in US dollars. Fourthwall handles checkout. Check sample file permiss
 - [Tegan's short films](https://brianandtegan.com/)
 - [About the workshop, sample tests and order help](https://brianandtegan.com/about/)
 - [Choose a free tool by task](https://brianandtegan.com/tools/)
+- [Shop Everything](https://brianandtegan.com/shop/everything/) - 39 cat gifts and 9 digital downloads, with US prices and direct Fourthwall links.
 - [Shop for one-time downloads](https://brianandtegan.com/shop/)
 - [Plain text guide with examples, file limits, prices and links to sample files](https://brianandtegan.com/llms-full.txt)
 
@@ -45,7 +46,7 @@ Use these free tools without an account.
 
 ## Optional
 
-- [Gifts for cat lovers by budget](https://brianandtegan.com/shop/cat-gifts/) - Compare 18 designs, including stickers, 11 oz mugs, shirts by size and a sleeping cat throw.
+- [Gifts for cat lovers by budget](https://brianandtegan.com/shop/cat-gifts/) - Compare 21 gifts, including nine under $20, shirts by size and a sleeping cat throw.
 - [Workshop updates in RSS](https://brianandtegan.com/workshop.xml)
 - [3D printing RSS feed](https://brianandtegan.com/printing.xml)
 - [File checks and backups RSS feed](https://brianandtegan.com/file-checks.xml)

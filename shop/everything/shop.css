@@ -125,3 +125,11 @@ summary:focus-visible{outline:3px solid var(--royal);outline-offset:2px}
 dl{margin:.25rem 0 0}
 dl div{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding:.36rem .06rem}
 dd{font-variant-numeric:tabular-nums;margin:0;font-weight:730}
+.budget-note{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.4rem;padding-top:.5rem}
+.budget-note a{color:#1637b6;font-weight:770;min-height:2.75rem;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.2em;gap:.4rem}
+.budget-note .note{margin:0;max-width:58ch}
+.budget-note+section{margin-top:1.6rem}
+@media(max-width:42rem){
+ .budget-note{padding-top:0}.budget-note+section{margin-top:1.25rem}
+ .section-head a{min-height:2.75rem;display:inline-flex;align-items:center;gap:.25rem}
+}

@@ -180,15 +180,19 @@ Prices in this guide are in US dollars as of December 28, 2026. Check the curren
 
 The home page collects short films of Tegan the cat and links to the original posts. The workshop is a separate part of the same site.
 
+## [What is in the full shop?](https://brianandtegan.com/shop/everything/)
+
+The catalog links to 39 physical designs and 9 digital downloads. Choose clothing to compare prices by size. On a budget, see [all nine gifts under $20](https://brianandtegan.com/shop/cat-gifts/#under-20), from the $4.50 postcard to the $18 mugs. Prices exclude tax and shipping.
+
 ## [Which items feature the cat?](https://brianandtegan.com/shop/cat-gifts/)
 
-The gift guide covers 18 designs. There are stickers, 11 oz ceramic mugs, shirts and a 50 by 60 inch throw. Open a size link for a specific shirt. Fourthwall shows current availability and calculates shipping at checkout.
+The gift guide covers 21 designs. There are stickers, 11 oz ceramic mugs, shirts and a 50 by 60 inch throw. Open a size link for a specific shirt. Fourthwall shows current availability and calculates shipping at checkout.
 
 ## [What leaves my browser?](https://brianandtegan.com/visits/)
 
 Loading a page requests it from the host. The free tools work on the files or text you select in your browser. Cloud storage may fetch a copy when you open a file. Saved reports and clipboard history can keep personal information after you leave the page.
 
-The homepage and shopping guides use Cloudflare Web Analytics for aggregate visits and performance. They skip that script when your browser signals Global Privacy Control or Do Not Track. The free tools and offline downloads leave the script out.
+The homepage, shop catalog and shopping guides use Cloudflare Web Analytics for aggregate visits and performance. They skip that script when your browser signals Global Privacy Control or Do Not Track. The free tools and offline downloads leave the script out.
 
 ## [How can I follow a single subject?](https://brianandtegan.com/tools/#follow)
 
