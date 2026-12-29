@@ -138,3 +138,23 @@ dd{font-variant-numeric:tabular-nums;margin:0;font-weight:730}
  .budget-note{padding-top:0}.budget-note+section{margin-top:1.25rem}
  .section-head a{min-height:2.75rem;display:inline-flex;align-items:center;gap:.25rem}
 }
+/* Use the prices on the cards, including each size break. */
+#price-options:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.78rem;min-width:0;width:min(24rem,100%)}
+#price-options label{display:block;font-size:.84rem;line-height:1.2;font-weight:680;color:var(--muted);min-width:0}
+#price-options select{width:100%;min-height:2.75rem;padding:.4rem .52rem;margin-top:.28rem;border:1px solid #a9b5ca;border-radius:.26rem;background:white;font:590 1rem/1.25 system-ui,sans-serif;color:var(--ink);cursor:pointer}
+#price-options select:hover{border-color:var(--ink)}
+#price-options select:focus-visible,#clear-budget:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
+#tegan [hidden]{display:none}
+#tegan .section-head{flex-wrap:wrap}
+.in-budget{color:#184b45;display:block;margin-top:.28rem;font-size:.9rem;font-weight:690;line-height:1.32}
+#no-results{padding-block:.54rem;border-block:1px solid var(--rule);line-height:1.45}
+#clear-budget{background:none;border:0;min-height:2.75rem;padding:.35rem .18rem;color:#1637b6;cursor:pointer;text-decoration:underline;text-underline-offset:.2em;font:inherit;font-weight:700}
+@media(max-width:45rem){
+ #price-options:not([hidden]){width:100%;gap:.5rem}
+ #tegan .section-head{align-items:baseline;gap:.74rem;margin-bottom:.75rem}
+ #tegan .section-head>div:first-child{display:flex;align-items:baseline;gap:.22rem .64rem;flex-wrap:wrap}
+ #merch-count{margin:0;font-size:.84rem}
+ #price-options select{padding-inline:.31rem}
+ .in-budget{font-size:.85rem}
+}
+@media(max-width:20rem){#price-options:not([hidden]){grid-template-columns:1fr}}
