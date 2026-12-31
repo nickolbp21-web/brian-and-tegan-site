@@ -11,7 +11,8 @@
     ['once', 'once.tools'], ['nosub', 'no-subscription.com'],
     ['printboard', '3dprintboard.com'], ['printables', 'printables.com'],
     ['skip', 'skipthecad.com'], ['3dtools', '3dprintingtools.org'],
-    ['listed', 'listedstartups.com'], ['checkshop', 'checkshop.io']
+    ['listed', 'listedstartups.com'], ['checkshop', 'checkshop.io'],
+    ['tech', 'techtools.cz'], ['open', 'openupvote.com']
   ])
   const tools = new Set(['duplicate', 'text', 'stl'])
   let via = new URLSearchParams(location.search).get('via')
