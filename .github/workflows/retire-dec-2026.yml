@@ -1,0 +1,97 @@
+name: Retire December 2026 entry page
+on:
+  schedule:
+    # Eastern midnight is 05:00 UTC. The browser and entry API enforce the exact cutoff.
+    - cron: "3,33 5,6 1 1 *"
+  workflow_dispatch:
+permissions: {}
+concurrency: retire-dec-2026
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      retired: ${{ steps.verify.outputs.retired }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Prepare and validate the site without the promotion
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          landing = Path("stickers/index.html")
+          if 'id="entry"' in landing.read_text():
+              assert "2027-01-01T05:00:00Z" in Path("stickers/deadline.js").read_text()
+              assert "December 31, 2026" in landing.read_text()
+              for filename in ("index.html", "shop/everything/index.html"):
+                  page = Path(filename)
+                  lines = page.read_text().splitlines(keepends=True)
+                  targets = ('<link rel="stylesheet" href="/stickers/invite.css">',
+                             '<script src="/stickers/deadline.js?v=2" defer></script>',
+                             '<a hidden id="sticker-invite" href="/stickers/">')
+                  assert all(sum(line.startswith(t) for line in lines) == 1 for t in targets)
+                  page.write_text("".join(line for line in lines if not line.startswith(targets)))
+              landing.write_text('<!doctype html>\n<html lang="en"><head><meta charset="utf-8">\n'
+                                 '<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/">\n'
+                                 '<link rel="canonical" href="https://brianandtegan.com/"><title>Brian and Tegan</title>\n'
+                                 '</head><body><a href="/">Brian and Tegan</a></body></html>\n')
+              for name in ("entry-live.js", "deadline.js", "invite.css", "playful.png"):
+                  (landing.parent / name).unlink()
+          assert 'content="0;url=/"' in landing.read_text()
+          for file in Path(".").rglob("*.html"):
+              text = file.read_text().lower()
+              assert not any(word in text for word in ('/stickers/', 'sticker-invite', 'giveaway', 'id="entry"')), file
+          PY
+          git diff --check
+          git diff --stat
+      - name: Publish only from the scheduled run after the cutoff
+        id: publish
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(date -u +%F)" = 2027-01-01
+          test "$(date +%s)" -ge "$(date -d '2027-01-01 05:00:00 UTC' +%s)"
+          if ! git diff --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -u -- index.html shop/everything/index.html stickers/
+            git commit -m "Retire the December entry page and send old links home"
+            git push origin HEAD:main
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Checking publication independently"
+      - name: Confirm the public site is clean
+        id: verify
+        if: steps.publish.outcome == 'success'
+        run: |
+          for n in {1..16}; do
+            clean=yes
+            for path in / /shop/everything/ /stickers/; do
+              if ! curl -fsS --max-time 8 "https://brianandtegan.com$path?verify=$GITHUB_RUN_ID-$n" -o "$RUNNER_TEMP/site"; then
+                clean=no
+                break
+              fi
+              if grep -Eiq 'sticker-invite|/stickers/|giveaway|id="entry"' "$RUNNER_TEMP/site"; then clean=no; break; fi
+              if [[ "$path" == /stickers/ ]]; then grep -q 'content="0;url=/"' "$RUNNER_TEMP/site" || clean=no; fi
+            done
+            if [[ "$clean" == yes ]]; then echo 'retired=yes' >> "$GITHUB_OUTPUT"; exit 0; fi
+            sleep 12
+          done
+          exit 1
+  stop:
+    needs: cleanup
+    if: needs.cleanup.outputs.retired == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Disable this one-time schedule once verified
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method PUT "repos/$GITHUB_REPOSITORY/actions/workflows/retire-dec-2026.yml/disable"

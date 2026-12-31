@@ -5,11 +5,17 @@ const rules=byId('rules');
 document.querySelectorAll('.showRules').forEach(button=>button.onclick=()=>rules.showModal());
 byId('close').onclick=()=>rules.close();
 const closed=()=>{
- form.hidden=true;
- byId('ended').hidden=done.hidden;
+ document.body.hidden=true;
+ document.body.replaceChildren();
+ document.title='Brian and Tegan';
+ window.location.replace('/');
 };
 document.addEventListener('giveawayClosed',closed);
 if(Date.now()>=Date.parse('2027-01-01T05:00:00Z'))closed();
+else {
+ document.title='Win Tegan’s sticker sheet | Brian and Tegan';
+ document.body.hidden=false;
+}
 const clearError=()=>{error.hidden=true;field.removeAttribute('aria-invalid')};
 field.addEventListener('input',()=>{
  clearError();
@@ -43,7 +49,7 @@ form.addEventListener('submit',async event=>{
   if(res.status===400){showError('Check your TikTok username and try again.',true);return}
   if(!res.ok||(await res.json()).status!=='accepted')throw Error('unconfirmed');
   byId('entrant').textContent='@'+name;
-  field.value='';form.hidden=true;byId('ended').hidden=true;
+  field.value='';form.hidden=true;
   done.hidden=false;done.focus({preventScroll:true});done.scrollIntoView({block:'nearest'});
  }catch{
   showError('We couldn’t confirm your entry. Please try again. Repeat entries count only once.');

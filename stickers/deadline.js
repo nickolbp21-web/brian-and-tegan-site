@@ -4,7 +4,10 @@
  function refresh(){
   clearTimeout(timer);
   const left=end-Date.now(),banner=document.getElementById('sticker-invite');
-  if(banner)banner.hidden=left<=0;
+  if(banner){
+   banner.hidden=left<=0;
+   if(left<=0)banner.remove();
+  }
   if(left<=0)document.dispatchEvent(new Event('giveawayClosed'));
   else timer=setTimeout(refresh,Math.min(2147483647,left));
  }
