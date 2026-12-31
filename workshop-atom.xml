@@ -5,7 +5,7 @@
   <link rel="alternate" href="https://brianandtegan.com/tools/" type="text/html"/>
   <title>Brian &amp; Tegan workshop</title>
   <subtitle>Free tools and worked examples for planning 3D prints, comparing spreadsheets, checking backups and counting published posts.</subtitle>
-  <updated>2026-12-29T06:18:17Z</updated>
+  <updated>2026-12-31T03:00:43Z</updated>
   <author>
     <name>Brian &amp; Tegan</name>
     <uri>https://brianandtegan.com/tools/</uri>
@@ -27,7 +27,7 @@
     <title>Can a failed plate still make a 5 pm pickup?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-finish-time/" type="text/html"/>
     <published>2026-12-28T15:57:09Z</published>
-    <updated>2026-12-28T15:57:09Z</updated>
+    <updated>2026-12-31T03:00:43Z</updated>
     <summary type="text">One plate of ten is faster on the first try. Two plates of five leave 25 minutes 51 seconds to spare after a full repeat. Try the A1 mini slices or use your own time.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-finish-time/deadline.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -39,7 +39,7 @@
     <title>Can a 220 mm rail fit on a 180 mm bed?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/stl-viewer/" type="text/html"/>
     <published>2026-12-28T15:16:22Z</published>
-    <updated>2026-12-28T15:16:23Z</updated>
+    <updated>2026-12-31T02:52:35Z</updated>
     <summary type="text">Two STLs have the same dimensions. At 45 degrees, the one with round ends leaves 8.70 mm per edge. The square ends leave 3.73 mm. Try both or check your own part.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/stl-viewer/rail.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -51,7 +51,7 @@
     <title>Which of these three 27-byte files is the copy?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/duplicate-file-finder/" type="text/html"/>
     <published>2026-12-28T14:20:07Z</published>
-    <updated>2026-12-28T14:50:25Z</updated>
+    <updated>2026-12-31T02:52:35Z</updated>
     <summary type="text">Two files called Labels.csv disagree about a name. A third file called June.csv has the original caption. Find both matching groups in the six-file example and export a numbered report without filenames.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/duplicate-file-finder/matches.png" width="1200" height="630"/>
     <category term="File comparison"/>
@@ -135,7 +135,7 @@
     <title>The line breaks changed. So did the screw length.</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/compare-text/" type="text/html"/>
     <published>2026-12-28T09:11:35Z</published>
-    <updated>2026-12-28T14:50:25Z</updated>
+    <updated>2026-12-31T02:52:35Z</updated>
     <summary type="text">A Windows parts list uses CRLF and the revision uses LF. Hide the differences that only affect line endings and one change remains. The third line now calls for a 16 mm screw instead of 12 mm. Try both lists, then compare two local texts or UTF-8 files.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/compare-text/parts-list.png" width="1200" height="630"/>
     <category term="File comparison"/>
@@ -157,7 +157,7 @@
     <title>What does one failed 3D print cost?</title>
     <link rel="alternate" href="https://brianandtegan.com/tools/3d-print-cost-calculator/" type="text/html"/>
     <published>2026-12-28T07:08:15Z</published>
-    <updated>2026-12-29T06:18:17Z</updated>
+    <updated>2026-12-31T03:00:43Z</updated>
     <summary type="text">At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</summary>
     <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
     <category term="3D printing"/>
@@ -232,7 +232,7 @@
     <title>A revised team order only needs three replacement tags</title>
     <link rel="alternate" href="https://brianandtegan.com/shop/roster-tags/" type="text/html"/>
     <published>2026-12-27T16:04:14Z</published>
-    <updated>2026-12-29T05:45:28Z</updated>
+    <updated>2026-12-31T02:52:35Z</updated>
     <summary type="text">Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</summary>
     <media:thumbnail url="https://brianandtegan.com/shop/roster-tags/team-tags.jpg" width="1320" height="880"/>
     <category term="3D printing"/>

@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="printables:app" content="https://www.printables.com/app/nNYpMZb">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; worker-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>3D print finish time calculator | Latest start with a retry</title>
-<meta name="description" content="Calculate when your 3D print will finish and how late you can start. Compare two batch sizes with a full retry. Type a time or open a Bambu slice locally.">
+<title>3D printer time estimator | Finish time and latest start</title>
+<meta name="description" content="Will a failed plate push pickup past 5 pm? Enter your slicer time or open a sliced Bambu file. Compare two schedules and allow for a reprint. Free, no login.">
 <link rel="canonical" href="https://brianandtegan.com/tools/3d-print-finish-time/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -51,7 +52,7 @@
 <main>
  <div class="intro">
   <h1>3D print finish time calculator</h1>
-  <p>When can you promise pickup if a whole plate goes wrong? Compare two ways to run the same order on one printer. Free, no login. Files stay on your device.</p>
+  <p>Enter the time from your slicer to find out when the order will be ready. Compare two ways to run it on one printer, including a failed plate. Free, no login. Files stay on your device.</p>
  </div>
  <section id="work" aria-label="Print schedule" tabindex="-1">
   <p id="fallback">Turn on JavaScript to calculate a schedule, or use the <a href="#example">worked example and formula</a>.</p>
@@ -134,6 +135,7 @@
       </div>
       <p class="hint">24-hour local time. The text file includes every start and stop. Estimates assume someone can change the plate on time. Allow extra time for delays.</p>
       <p id="saved" role="status"></p>
+      <p class="hint">Can you afford the extra plate? <a href="/shop/3d-printing-costs/?via=finish#example">Try a $24 offer with and without a reprint.</a></p>
      </div>
     </section>
    </div>
@@ -164,7 +166,7 @@
  <section class="cost">
   <h2>What does a restart cost?</h2>
   <div><p>The cost example uses four minutes of paid work on the first plate and two on a repeat. At those rates, ten spacers cost $4.31 before selling fees, or $7.78 with a full repeat. <a href="/tools/3d-print-cost-calculator/#ten-spacers">Change the rates</a> or <a href="/tools/filament/">compare two plates by weight and time</a>.</p>
-  <p>Need a price to send a customer? <a href="/shop/3d-printing-costs/">See a $28.08 quote for a different six-part job</a> in the $12 offline quote tool.</p></div>
+  <p>Ready to quote a job? <a href="/shop/3d-printing-costs/?via=finish#customer">See the customer’s copy of a $28.08 estimate</a> for six cable guides. The $12 offline calculator keeps your costs private.</p></div>
  </section>
  <section class="details" id="files">
   <h2>Using a sliced file</h2>

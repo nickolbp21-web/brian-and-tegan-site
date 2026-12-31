@@ -14,7 +14,7 @@
     ['listed', 'listedstartups.com'], ['checkshop', 'checkshop.io'],
     ['tech', 'techtools.cz'], ['open', 'openupvote.com']
   ])
-  const tools = new Set(['duplicate', 'text', 'stl'])
+  const tools = new Set(['duplicate', 'text', 'stl', 'finish', 'cost', 'library'])
   let via = new URLSearchParams(location.search).get('via')
   if (!directories.has(via) && !tools.has(via)) {
     if (!document.referrer) return

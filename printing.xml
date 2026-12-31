@@ -5,7 +5,7 @@
     <link>https://brianandtegan.com/tools/</link>
     <description>Compare print times, fix model dimensions and price a job. Includes sample models and slicer estimates.</description>
     <language>en-US</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:18:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:00:43 GMT</lastBuildDate>
     <category>3D printing</category>
     <atom:link href="https://brianandtegan.com/printing.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -26,7 +26,7 @@
       <description>One plate of ten is faster on the first try. Two plates of five leave 25 minutes 51 seconds to spare after a full repeat. Try the A1 mini slices or use your own time.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-finish-time/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-finish-time/deadline.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T15:57:09Z</atom:updated>
+      <atom:updated>2026-12-31T03:00:43Z</atom:updated>
       <category>3D printing</category>
       <category>Scheduling</category>
       <category>Bambu Studio</category>
@@ -38,7 +38,7 @@
       <description>Two STLs have the same dimensions. At 45 degrees, the one with round ends leaves 8.70 mm per edge. The square ends leave 3.73 mm. Try both or check your own part.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/stl-viewer/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/stl-viewer/rail.png" width="1200" height="630"/>
-      <atom:updated>2026-12-28T15:16:23Z</atom:updated>
+      <atom:updated>2026-12-31T02:52:35Z</atom:updated>
       <category>3D printing</category>
       <category>Fit check</category>
       <category>STL</category>
@@ -128,7 +128,7 @@
       <description>At $24, six cable guides leave $4.55 after costs. A full repeat turns that into a $4.81 loss. Enter your grams, printer time and rates to find the break-even price for one plate.</description>
       <guid isPermaLink="true">https://brianandtegan.com/tools/3d-print-cost-calculator/</guid>
       <media:thumbnail url="https://brianandtegan.com/tools/3d-print-cost-calculator/example.png" width="1200" height="630"/>
-      <atom:updated>2026-12-29T06:18:17Z</atom:updated>
+      <atom:updated>2026-12-31T03:00:43Z</atom:updated>
       <category>3D printing</category>
       <category>Cost estimation</category>
       <pubDate>Mon, 28 Dec 2026 07:08:15 GMT</pubDate>
@@ -161,7 +161,7 @@
       <description>Compare the two rosters and see why five tags can stay. Download the evaluation plate and proof, then check the new names in your slicer. The files were test-sliced. Physical fit remains unverified.</description>
       <guid isPermaLink="true">https://brianandtegan.com/shop/roster-tags/</guid>
       <media:thumbnail url="https://brianandtegan.com/shop/roster-tags/team-tags.jpg" width="1320" height="880"/>
-      <atom:updated>2026-12-29T05:45:28Z</atom:updated>
+      <atom:updated>2026-12-31T02:52:35Z</atom:updated>
       <category>3D printing</category>
       <category>Bag tags</category>
       <pubDate>Sun, 27 Dec 2026 16:04:14 GMT</pubDate>
