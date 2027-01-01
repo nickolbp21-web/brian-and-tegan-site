@@ -118,7 +118,10 @@
   print.addEventListener('click',()=>{paint();if(!print.disabled)window.print()})
   addEventListener('beforeprint',paint)
   addEventListener('pageshow',paint)
-  paint()
+  // Only the fixed public example can be selected by a link. Keep edited drafts on back navigation.
+  if(location.hash==='#avery-12' && text.value===text.defaultValue && num.value===num.defaultValue){
+    example('Avery','12')
+  }else paint()
   $('work').hidden=false
   $('static').hidden=true
 })()
