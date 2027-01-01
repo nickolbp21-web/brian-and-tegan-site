@@ -1,7 +1,0 @@
-#sticker-invite[hidden]{display:none!important}
-#sticker-invite:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.22rem 1.3rem;padding:.9rem 1.15rem;margin:0 0 1rem;color:#162c4b;background:#ffedbc;font:500 .94rem/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;text-align:center}
-#sticker-invite strong{font-size:1.04rem;font-weight:820}
-#sticker-invite b{color:#153fa8;text-decoration:underline;text-underline-offset:.18em}
-#sticker-invite:hover b{text-decoration-thickness:2px}
-#sticker-invite:focus-visible{outline:3px solid #153fa8;outline-offset:3px}
-@media(max-width:760px){#sticker-invite:not([hidden]){flex-direction:column;font-size:.86rem;padding:.85rem 1rem}}
